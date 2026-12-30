@@ -1,0 +1,4 @@
+build	model	codename	product	android	api	home_version	home_code	vault_version	vault_code	acquisition_date	ota_url
+OS4.0.1.0.XOGMIXM	Redmi Note 14 4G	tanzanite	miodm_tanzanite	17	37	RELEASE-8.01.03.338-261102-11302144-R	801030338	13.33.61	20260937	2026-12-30	https://cdnorg.d.miui.com/OS4.0.1.0.XOGMIXM/tanzanite_global-ota_full-OS4.0.1.0.XOGMIXM-user-17.0-c605ff6805.zip
+OS4.0.6.0.XPCMIXM	Xiaomi 17	pudding	pudding_global	17	37	RELEASE-8.01.03.339-261102-12021927-R	801030339	13.33.61	20260937	2026-12-30	https://cdnorg.d.miui.com/OS4.0.6.0.XPCMIXM/pudding_global-ota_full-OS4.0.6.0.XPCMIXM-user-17.0-b2b5e3d132.zip
+OS4.0.2.0.XNEMIXM	Xiaomi 14T	degas	degas_global	17	37	RELEASE-8.01.03.348-261102-12142154-R	801030348	13.33.61	20260937	2026-12-30	https://cdnorg.d.miui.com/OS4.0.2.0.XNEMIXM/degas_global-ota_full-OS4.0.2.0.XNEMIXM-user-17.0-39b29c3332.zip

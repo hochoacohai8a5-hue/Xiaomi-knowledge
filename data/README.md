@@ -6,7 +6,7 @@ Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as t
 
 ## Software Tier Gates
 
-[Study](../docs/software-tier-gates/README.md) · [Reproduction](../docs/software-tier-gates/reproduction.md) · [English offline explorer](../reports/en/Software-Tier-Gates.html)
+[Study](../docs/software-tier-gates/README.md) · [Global services](#global-services) · [Graphics reproduction](../docs/software-tier-gates/reproduction.md) · [English offline explorer](../reports/en/Software-Tier-Gates.html)
 
 | Files | What to look up |
 | --- | --- |
@@ -17,6 +17,20 @@ Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as t
 | [native.json](software-tier-gates/native.json) | Seven function records, ELF addresses, static callers, getter fallbacks, initial properties and requested writes. |
 | [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
 | [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
+
+### Global services
+
+[Google Revenue Share](../docs/software-tier-gates/google-revenue-share.md) · [Replay and DEX verification](../docs/software-tier-gates/service-reproduction.md)
+
+| Files | What to look up |
+| --- | --- |
+| [builds.tsv](software-tier-gates/services/builds.tsv) | Three MIXM OTAs, product names, package identities and download URLs. |
+| [firmware.tsv](software-tier-gates/services/firmware.tsv) | Client ID line, active RSA file, search and feature tiers, client IDs, hashes and Dart file offsets. |
+| [app-vault-calls.tsv](software-tier-gates/services/app-vault-calls.tsv) | 37 selected call sites in two DEX files. Duplicate rows preserve separate invocations in one method. |
+| [switch.tsv](software-tier-gates/services/switch.tsv) | 1,080 ARM64 trials for permission to switch provider. |
+| [routing.tsv](software-tier-gates/services/routing.tsv) | 324 ARM64 trials for Google routing, with ordered reads and intercepted Settings writes. |
+
+For the two trial tables, blank inputs represent empty strings and blank write lists mean no intercepted request. Group by library SHA-256. Two Launcher packages contain the same Rust build. Synthetic cross-device and conflicting-property cases do not describe shipped defaults.
 
 ## Launcher
 

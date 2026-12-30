@@ -1,6 +1,6 @@
 # Advanced textures from Settings to a View
 
-[Software Tier Gates](README.md) · [Native writer](surfaceflinger.md) · [14T vs Pro and the FAQ](../devices/advanced-textures.md) · [Method descriptors](../../data/software-tier-gates/methods.tsv)
+[Software Tier Gates](README.md) · [Blur by surface](blur.md) · [Native writer](surfaceflinger.md) · [14T vs Pro and the FAQ](../devices/advanced-textures.md) · [Method descriptors](../../data/software-tier-gates/methods.tsv)
 
 **Showing a switch, enabling an effect and allowing a material on a particular View are separate decisions.** The paths below use the Global Xiaomi 14T `OS4.0.2.0.XNEMIXM` unless a comparison is specified. The method index identifies classes and signatures on that build. [File hashes](../../data/software-tier-gates/files.tsv) define the coverage of each comparison.
 

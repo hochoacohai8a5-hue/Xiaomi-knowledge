@@ -14,6 +14,8 @@ This checks the hash manifest, bilingual catalog IDs and build sets, branch coun
 
 To inspect the most important change by hand, find row 21 in each `white_list_device` and `white_list_device_level` array for OS1.0.8.0 and OS2.0.2.0 in [the resource table](../data/roms/resource-items.tsv). The position column starts at one. The XML line is a location in Apktool output.
 
+For Global services, [verify the bundled APKs and replay the two provider helpers](software-tier-gates/service-reproduction.md). The offline verifier checks the saved traces against their input grids. [On-device checks](software-tier-gates/service-reproduction.md#check-a-running-phone) inspect the installed packages and active user separately.
+
 For graphics, [replay the isolated ARM64 writer](software-tier-gates/reproduction.md#replay-the-arm64-function) with two hash-matched files per build, or [check the static extracts](software-tier-gates/reproduction.md#verify-static-artifacts). These optional checks require local firmware files.
 
 ## 2. Check the actual APKs

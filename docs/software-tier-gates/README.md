@@ -1,10 +1,35 @@
 # Software Tier Gates
 
-[Project](../../README.md) · [SurfaceFlinger](surfaceflinger.md) · [Advanced textures](advanced-textures.md) · [Reproduction](reproduction.md)
+[Project](../../README.md) · [Service evidence](service-reproduction.md) · [Graphics evidence](reproduction.md) · [Launcher catalog](../launcher/catalog.md)
 
-A **software tier gate** is a decision a component makes using a device rating, a capability, a saved preference or a policy exception. The same phone can pass a Launcher animation check, fail the Advanced textures support check and receive yet another decision for a particular app.
+A **software tier gate** is a decision a component makes using a device rating, a capability, a saved preference or a policy exception. To explain a missing feature, identify the component, the build and the inputs it actually reads.
 
-The most useful question is **which component made this decision on this build, with which inputs?** This section follows the decision from the firmware to a particular View. The [Launcher catalog](../launcher/catalog.md) retains its own G001–G146 identifiers.
+## Find your topic
+
+| Topic | Question |
+| --- | --- |
+| [Animation](animation.md) | Did Launcher accept the event and which transition did it choose? |
+| [Blur](blur.md) | Why can the dock be blurred while Recents lacks three layers? |
+| [Advanced textures](advanced-textures.md) | Does Settings expose the control, and can this View use the material? |
+| [SurfaceFlinger and Computility](surfaceflinger.md) | What does the native writer request on HyperOS 3 and 4? |
+| [Google Revenue Share V3/V4](google-revenue-share.md) | Which init file sets the service tier, and what happens when two generations coexist? |
+| [Google Discover](google-discover.md) | Can a saved provider override a Google default? |
+| [App Vault and widgets](app-vault.md) | How can an app lose its icon while keeping the widget picker? |
+| [Ads and recommendations](ads.md) | When does `highEndPhone` apply, and which ad request is skipped? |
+
+## One phone can pass different checks
+
+On Global `OS4.0.2.0.XNEMIXM` the Xiaomi 14T illustrates why the reader matters. Each row below uses a different definition of eligibility.
+
+| Decision | 14T observation | Evidence |
+| --- | --- | --- |
+| Legacy CPU/GPU | Missing-key reconstruction gives 2/2. A retained value can differ | [Ten Global OTAs](../devices/xiaomi-14t.md) |
+| Service policy | The same search and feature tiers as Xiaomi 17. App Vault takes its high-end branch | [Init and DEX](google-revenue-share.md#how-the-rom-selects-a-tier) |
+| Google provider | The tier3 path skips the saved choice in the ordinary Global replay | [ARM64 routes](google-discover.md#default-versus-enforced-routing) |
+| Widget catalog | App Vault declares compatibility version 1, meeting the Launcher's threshold | [Dart and manifest](app-vault.md#why-home-can-still-add-widgets) |
+| Graphics | Computility V2 device level 2. No startup writes in the isolated test below | [Native writer](surfaceflinger.md#native-writer) |
+
+The service study compares three Global OTAs on Android 17. Two overlap the 13-build graphics study. The [Launcher catalog](../launcher/catalog.md) retains its G001–G146 IDs and its own set of standalone samples.
 
 ## Start with one discrepancy
 
@@ -20,7 +45,7 @@ These runs use the getter fallback when a key is missing. All three runs use ove
 
 [Product lines](../../data/software-tier-gates/properties.tsv) · [Native records](../../data/software-tier-gates/native.json) · [Interactive offline explorer](../../reports/en/Software-Tier-Gates.html) · [All 1,750 traces](../../data/software-tier-gates/cases.tsv)
 
-## Identify the gate
+## Identify the graphics gate
 
 | Question | Deciding component | Evidence |
 | --- | --- | --- |
@@ -36,6 +61,7 @@ These runs use the getter fallback when a key is missing. All three runs use ove
 
 | Input | Consumer in this research | What its value means |
 | --- | --- | --- |
+| `ro.com.miui.rsa.search` and `ro.com.miui.rsa.feature` | Launcher and App Vault | Service policy for a specific consumer. A value of `tier3` says nothing about V2 device level 3. |
 | `Settings.System.deviceLevelList` | Legacy consumers, including Launcher paths | In `v:1,c:3,g:3`, `v:1` selects a record. The raw 3/3 is a legacy rating. |
 | `persist.sys.computility.cpulevel` and `.gpulevel` | SurfaceFlinger on the seven sampled HyperOS 3 and 4 builds | The lower of the two V1 ratings. A 4/4 pair gives a minimum of 4. |
 | `persist.sys.computilityV2.devicelevel` | The sampled HyperOS 4 writer | A separate input. Neither V2 CPU nor V2 GPU is read directly by this function. |
@@ -46,6 +72,6 @@ Launcher 1383 has property validation and runtime API paths of its own. The Surf
 
 ## Evidence boundary
 
-The sample includes [13 OTA builds](../../data/software-tier-gates/roms.tsv) across `fuxi`, `degas`, `rothko` and `pudding`. Two MIUI 14 controls and four HyperOS 1–2 builds provide historical evidence. Four HyperOS 3 and three HyperOS 4 builds supply the executable tests. This sample overlaps earlier firmware studies. Counts across studies cannot simply be added.
+The graphics study includes [13 OTA builds](../../data/software-tier-gates/roms.tsv) across `fuxi`, `degas`, `rothko` and `pudding`. Two MIUI 14 controls and four HyperOS 1–2 builds provide historical evidence. Four HyperOS 3 and three HyperOS 4 builds supply the executable tests. This sample overlaps earlier firmware studies. Counts across studies cannot simply be added.
 
-[Reproduce the checks](reproduction.md) to distinguish shipped text, static references, isolated execution, predicted behavior and observations on a device. The data does not establish who chose each device rating, battery or frame-time costs, factory interventions or an OEM motive.
+[Reproduce the graphics checks](reproduction.md) to distinguish shipped text, static references, isolated execution, predicted behavior and observations on a device. The data does not establish who chose each device rating, battery or frame-time costs, factory interventions or an OEM motive.

@@ -1,6 +1,6 @@
-# Reproduce the Software Tier Gates study
+# Reproduce the Software Tier Gates graphics study
 
-[Overview](README.md) · [SurfaceFlinger](surfaceflinger.md) · [Framework](advanced-textures.md) · [Evidence index](../../data/README.md#software-tier-gates)
+[Overview](README.md) · [Global service study](service-reproduction.md) · [SurfaceFlinger](surfaceflinger.md) · [Framework](advanced-textures.md) · [Evidence index](../../data/README.md#software-tier-gates)
 
 ## Check the published snapshot
 

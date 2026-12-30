@@ -1,0 +1,1081 @@
+library_sha256	search	legacy_rsa	device	saved_choice	can_switch	keys_read
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73			plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73		tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier0	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier1_5	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier2	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+b8a877d7d0b96cc3f52cb6dce2e2c08b809cf6544f8d25e866c8e0e8c0d27f73	tier3	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea			plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea		tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier0	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier1_5	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier2	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3		plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier0	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier1_5	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	tanzanite		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	tanzanite	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	tanzanite	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	pudding		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	pudding	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	pudding	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	degas		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	degas	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	degas	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	diting		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	plato		1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier2	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	tanzanite		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	tanzanite	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	tanzanite	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	pudding		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	pudding	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	pudding	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	degas		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	degas	personal_assistant_app_vault	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	degas	personal_assistant_google	0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	diting		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	diting	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	diting	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	plato		0	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	plato	personal_assistant_app_vault	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant
+d4dd03033422e97272fd7b28bbba87911cb6ad23a2af8172ce9f5d8460aed2ea	tier3	tier3	plato	personal_assistant_google	1	ro.com.miui.rsa.search|ro.com.miui.rsa|ro.product.device|switch_personal_assistant

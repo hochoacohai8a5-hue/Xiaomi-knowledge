@@ -6,15 +6,22 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 ## Software Tier Gates
 
-**Why does a 14T Pro ship visual release 2 but request release 6 at startup?** On the sampled HyperOS 4 EEA build, Xiaomi's SurfaceFlinger reads Computility V2 device level 3 and requests three property writes. On 14T Global the same function requests none. On Xiaomi 17 Global it also requests a true default. A stored property, a requested write and a running phone's state are three different observations.
+**Why can the 14T add Xiaomi widgets while offering only a Google Discover switch?** On three HyperOS 4 Global builds the App Vault APK is byte-identical. Two service properties govern different decisions. The Launcher can select Google, App Vault can hide its own icon, and Home can still open the widget picker. The 14T and Xiaomi 17 share that policy even though their graphics capabilities differ.
 
-The [Software Tier Gates section](docs/software-tier-gates/README.md) follows Advanced textures from MIUI 14 controls through HyperOS 1–4 across four models and 13 firmware builds.
+[Browse Software Tier Gates](docs/software-tier-gates/README.md) by the behavior you want to explain.
 
-| Read | What you can check |
+| Topic | What to check |
 | --- | --- |
-| [SurfaceFlinger and Computility V1/V2](docs/software-tier-gates/surfaceflinger.md) | Early Skia readers, seven native libraries, exact comparisons, overlay behavior and call addresses |
-| [Advanced textures and app filters](docs/software-tier-gates/advanced-textures.md) | Switch visibility, Secure settings, WindowManager, SystemUI and 29 package masks |
-| [Interactive explorer](reports/en/Software-Tier-Gates.html) · [Reproduction](docs/software-tier-gates/reproduction.md) | Download the HTML to browse 1,750 captured ARM64 trials offline, or replay them with matching binaries |
+| [Animation and gestures](docs/software-tier-gates/animation.md) | Separate a rejected event, a simplified transition and missing icon artwork |
+| [Blur](docs/software-tier-gates/blur.md) | Dock, folders, Recents, widgets and WindowManager state |
+| [Advanced textures](docs/software-tier-gates/advanced-textures.md) | Switch visibility, user choice, glass and 29 package masks |
+| [SurfaceFlinger and Computility V1/V2](docs/software-tier-gates/surfaceflinger.md) | Why the 14T Pro EEA sample ships release 2 and requests 6 at startup |
+| [Google Revenue Share V3/V4](docs/software-tier-gates/google-revenue-share.md) | Init rules, legacy compatibility and conflicting properties |
+| [Google Discover](docs/software-tier-gates/google-discover.md) | A selectable default versus Google-only routing |
+| [App Vault and widgets](docs/software-tier-gates/app-vault.md) | Icon suppression, overlay service and Xiaomi picker compatibility |
+| [Ads and highEndPhone](docs/software-tier-gates/ads.md) | Feature tier, remote fallback, GetApps and a specific ad placement |
+
+**Reproduce the results** · [1,404 Launcher trials](docs/software-tier-gates/service-reproduction.md) · [1,750 SurfaceFlinger trials](docs/software-tier-gates/reproduction.md) · [Offline graphics explorer](reports/en/Software-Tier-Gates.html)
 
 ## Explore the research
 
@@ -38,6 +45,7 @@ On the Xiaomi 14T Global `OS4.0.2.0.XNEMIXM`, the bundled Launcher is **8.01.03.
 | Computility V1 | CPU 4, GPU 4, version 2025 | The V1 property path returns 4. Each consumer chooses a threshold. |
 | Computility V2 | CPU 2, GPU 2, device 2, version 2026 | The device value falls below the stacked Recents threshold in 348. |
 | Settings | No background blur support declaration in six inspected property files | With a false runtime support flag, Settings removes the Advanced textures switch. |
+| Service policy | `ro.com.miui.rsa.search` and `ro.com.miui.rsa.feature` both set to `tier3` by init | With ordinary Global inputs, route to Google and skip a specific ad card. The widget picker has its own compatibility check. |
 
 The table describes static findings on this build. The [isolated SurfaceFlinger run](docs/software-tier-gates/surfaceflinger.md#what-changes-between-releases) also leaves all four graphics properties untouched on these inputs. Neither check establishes the persistent state, frame rate or thermal behavior of a particular phone.
 
