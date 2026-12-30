@@ -10,9 +10,11 @@ Use Python 3.11 or later from the repository root.
 python3 tools/verify.py
 ```
 
-This checks the hash manifest, bilingual catalog IDs and build sets, branch counts, 6/7 class comparison, recorded OTA metadata dates, paired resource lists, missing-key reconstruction and the FAQ/texture tables. It reads local files only. The commands do not recreate an OTA, authenticate an entire firmware release or run the Launcher.
+This checks the hash manifest, bilingual catalog IDs and build sets, branch counts, 6/7 class comparison, recorded OTA metadata dates, paired resource lists, missing-key reconstruction, the FAQ/texture tables and the [Software Tier Gates traces](software-tier-gates/reproduction.md). It reads local files only. The commands do not recreate an OTA, authenticate an entire firmware release or run the Launcher.
 
 To inspect the most important change by hand, find row 21 in each `white_list_device` and `white_list_device_level` array for OS1.0.8.0 and OS2.0.2.0 in [the resource table](../data/roms/resource-items.tsv). The position column starts at one. The XML line is a location in Apktool output.
+
+For graphics, [replay the isolated ARM64 writer](software-tier-gates/reproduction.md#replay-the-arm64-function) with two hash-matched files per build, or [check the static extracts](software-tier-gates/reproduction.md#verify-static-artifacts). These optional checks require local firmware files.
 
 ## 2. Check the actual APKs
 

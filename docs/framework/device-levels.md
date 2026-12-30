@@ -17,6 +17,10 @@ The same number can mean different things in different consumers. Record the sou
 
 Dart initialization reaches V2, V1, then V0 at `0x1f5b49c`, `0x1f5b4d0` and `0x1f5b504`. This order does not make V0 a fallback used only when the others fail. Later callers read different fields. In the 14T Global OS4 MiuiBooster, `updateDeviceLevel` calculates the V1 minimum. `updateDeviceLevelV2` accepts the device level separately. There is no general V1-to-V2 conversion here.
 
+## SurfaceFlinger uses a different policy
+
+[Software Tier Gates](../software-tier-gates/README.md) separates Launcher classification from the graphics writer. In the sampled HyperOS 4 libraries, with the overlay off, `initAdvancedTextureProps` requests support, visual release 6 and bionic material when the lower V1 rating is exactly 6 or the V2 device rating is exactly 3 or 4. Only V1 minimum 6 or V2 device 4 also requests default on. The function never reads the legacy string directly. See [HyperOS 3 and 4 branch tables](../software-tier-gates/surfaceflinger.md#branch-inputs-and-outputs) for the overlay behavior and the earlier rule.
+
 ## The legacy list still has consumers
 
 For a hands-on comparison on `degas`, see [changing the saved 2/2 entry and restoring it](../guides/xiaomi-14t-animation.md). A single-entry write replaces the entire list. Preserve any additional version entries.

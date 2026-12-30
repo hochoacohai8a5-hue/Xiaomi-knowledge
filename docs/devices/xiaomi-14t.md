@@ -1,6 +1,6 @@
 # Xiaomi 14T · the missing device override
 
-[Project](../../README.md) · [Device levels](../framework/device-levels.md) · [Advanced textures](advanced-textures.md)
+[Project](../../README.md) · [Device levels](../framework/device-levels.md) · [Advanced textures](advanced-textures.md) · [Software Tier Gates](../software-tier-gates/README.md)
 
 **The platform classification stays at 2/2 in all ten Global samples. The device exception changes.** In the five HyperOS 1 builds, `degas` overrides both components to 3. In the subsequent five samples, a missing or malformed legacy setting reconstructs as `v:1,c:2,g:2` under the extracted defaults.
 

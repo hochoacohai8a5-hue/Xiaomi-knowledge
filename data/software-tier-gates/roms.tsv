@@ -1,0 +1,14 @@
+model	codename	region	build	android	sdk	metadata_hash_base64	ota_url
+13	fuxi	Global	V14.0.9.0.TMCMIXM	13	33	WtHNMRCV5nYhDjP5n1xNHBc/BbVop25a1dgW+btphGg=	https://cdnorg.d.miui.com/V14.0.9.0.TMCMIXM/miui_FUXIGlobal_V14.0.9.0.TMCMIXM_e156b47e92_13.0.zip
+13	fuxi	Global	V14.0.6.0.UMCMIXM	14	34	dVH+9BjtjMSsGl7+UU9oh7ODXjMwwXjo08/2NY0Waig=	https://cdnorg.d.miui.com/V14.0.6.0.UMCMIXM/miui_FUXIGlobal_V14.0.6.0.UMCMIXM_052c72c9ab_14.0.zip
+13	fuxi	Global	OS1.0.9.0.UMCMIXM	14	34	lHo9f591H4Uz3sbWaoEfVYz29E7o003Jagw2r1S8woE=	https://cdnorg.d.miui.com/OS1.0.9.0.UMCMIXM/miui_FUXIGlobal_OS1.0.9.0.UMCMIXM_ec593dd683_14.0.zip
+14T	degas	Global	OS1.0.8.0.UNEMIXM	14	34	KiLwRg3droToihPZvtve+2D0ahyFoZ0cEtBg0LZsxk4=	https://cdnorg.d.miui.com/OS1.0.8.0.UNEMIXM/miui_DEGASGlobal_OS1.0.8.0.UNEMIXM_ba07561dc0_14.0.zip
+14T	degas	Global	OS2.0.208.0.VNEMIXM	15	35	2acntg0Sok7uqMkVH/IZNfAEFTRSK9wxg0B4uCZ1yvw=	https://cdnorg.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global-ota_full-OS2.0.208.0.VNEMIXM-user-15.0-4434ede5b4.zip
+14T	degas	Global	OS3.0.3.0.WNEMIXM	16	36	L+c2UTZTafo8g+I4+oNmCB2Jd5kt4RqV2owgO3I3LpQ=	https://cdnorg.d.miui.com/OS3.0.3.0.WNEMIXM/degas_global-ota_full-OS3.0.3.0.WNEMIXM-user-16.0-13e8aee979.zip
+14T	degas	Global	OS4.0.2.0.XNEMIXM	17	37	cybGPuf2+YJ1c4vqBmMowFuuUjbaXLn8mBt+ZIItsvo=	https://cdnorg.d.miui.com/OS4.0.2.0.XNEMIXM/degas_global-ota_full-OS4.0.2.0.XNEMIXM-user-17.0-39b29c3332.zip
+14T Pro	rothko	Global	OS1.0.8.0.UNNMIXM	14	34	KL6uhxi4IPacvhEXe8TGvGhGLxZcKjwK8ATYqZoTNPw=	https://cdnorg.d.miui.com/OS1.0.8.0.UNNMIXM/miui_ROTHKOGlobal_OS1.0.8.0.UNNMIXM_b2186be214_14.0.zip
+14T Pro	rothko	Global	OS3.0.304.0.WNNMIXM	16	36	WaZXc5LnJMlIjGytFl1WF/VMrtssRkWhBr2CiJS00oY=	https://cdnorg.d.miui.com/OS3.0.304.0.WNNMIXM/rothko_global-ota_full-OS3.0.304.0.WNNMIXM-user-16.0-1d0be3fc4a.zip
+14T Pro	rothko	EEA	OS4.0.2.0.XNNEUXM	17	37	lfU99maJKIFhzRQYScwspnZM+ZaAEEHTMKiJpCjnXN0=	https://cdnorg.d.miui.com/OS4.0.2.0.XNNEUXM/rothko_eea_global-ota_full-OS4.0.2.0.XNNEUXM-user-17.0-54e42b1ac6.zip
+17	pudding	Global	OS3.0.5.0.WPCMIXM	16	36	RCrwAnPaVVS40UYGUckzVrkuhuyVpSeQpYMk40MkIOc=	https://cdnorg.d.miui.com/OS3.0.5.0.WPCMIXM/pudding_global-ota_full-OS3.0.5.0.WPCMIXM-user-16.0-2632208bfc.zip
+17	pudding	Global	OS3.0.337.0.XPCMIXM	17	37	yqeHY3H8Y0su2laDIJcXjDfhk4Q67RfH0Sgd+TTsGnc=	https://cdnorg.d.miui.com/OS3.0.337.0.XPCMIXM/pudding_global-ota_full-OS3.0.337.0.XPCMIXM-user-17.0-b45e3d5b2b.zip
+17	pudding	Global	OS4.0.6.0.XPCMIXM	17	37	PZw7nbkda9LzukcdIW21j77CGebuO/IvUyyBOJkUFJM=	https://cdnorg.d.miui.com/OS4.0.6.0.XPCMIXM/pudding_global-ota_full-OS4.0.6.0.XPCMIXM-user-17.0-b2b5e3d132.zip

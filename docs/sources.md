@@ -10,6 +10,7 @@ Review date · 30 December 2026. Links can change. The package identifiers, sele
 | --- | --- |
 | [Six APK identities](../data/launcher/builds.tsv) and [native library hashes](../data/launcher/libraries.tsv) | Input identity, manifest SDKs, versions, ABIs and certificate SHA-256. The supplied APKs determine the code findings. |
 | [Ten Xiaomi OTA URLs](../data/roms/ota.tsv) and [file manifest](../data/roms/files.tsv) | Global `degas`. See [operation records](../data/roms/payload-ops.tsv) for the exact verified payload ranges. |
+| [Software Tier Gates OTA set](../data/software-tier-gates/roms.tsv) and [92 extracted file hashes](../data/software-tier-gates/files.tsv) | 13 builds across Xiaomi 13, 14T, 14T Pro and 17. See [Skia call sites](../data/software-tier-gates/skia.tsv), [method descriptors](../data/software-tier-gates/methods.tsv) and [native runs](../data/software-tier-gates/native.json). |
 | [Three paired OTA comparisons](../data/textures/pairs.tsv) | Selected product properties from `degas` and `rothko`, Global and EEA. The OS1 14T build overlaps the ten-ROM set. |
 | [MiCode kernel release table](https://github.com/MiCode/Xiaomi_Kernel_OpenSource) | Cross-check `bsp-degas-u-oss` and historical `dipper` branches. Shared kernel branches can cover multiple products. |
 | Xiaomi [14T](https://www.mi.com/global/product/xiaomi-14t/specs/) and [14T Pro](https://www.mi.com/global/product/xiaomi-14t-pro/specs/) specifications | Dimensity 8300-Ultra vs 9300+. The [POCO X6 Pro specifications](https://www.po.co/global/product/poco-x6-pro/specs/) provide a second 8300-Ultra example. No device-level defaults follow from those pages. |
@@ -43,6 +44,14 @@ The [English](guides/xiaomi-14t-animation.md) and [Vietnamese](guides/xiaomi-14t
 | [4PDA Mi Launcher thread](https://4pda.to/forum/index.php?showtopic=334520&st=12440) | Community precedent for writing the 3/3 string to System. The restricted starting value and rollback checks are specific to this guide. |
 | [GADS issue 284](https://github.com/shamanec/GADS/issues/284) | A Redmi Note 9 report distinguishes a working ADB connection from permission to write a System rotation setting. It does not test the 14T or this key. |
 | [14T transition report](https://www.reddit.com/r/HyperOS/comments/1q8g0v3/) and [14T launch report](https://www.reddit.com/r/Xiaomi/comments/1rgmfsp/) | Partial improvements reported by owners. Neither report isolates the effect on Global OS4 Launcher 348. For the meaning of `v`, use the [version lookup](framework/device-levels.md). |
+
+## Graphics context and external observations
+
+The [native policy tables](software-tier-gates/surfaceflinger.md) derive from the ROMs. The following sources document terminology and observations outside those tests.
+
+- [Xiaomi 14 review, November 2023](https://roy.wang/xiaomi-14-experience/) describes 高级材质 under Display and brightness. [IT之家, August 2024](https://www.ithome.com/0/785/720.htm) reports Xiaomi 12 series battery and smoothness concerns. Those tests cannot explain the 14T rating.
+- [AOSP init property service](https://android.googlesource.com/platform/system/core/+/refs/heads/main/init/property_service.cpp) documents loading persistent properties alongside system defaults. Vendor-specific ordering still requires runtime observation.
+- A [POCO X7 Pro report](https://www.reddit.com/r/PocoPhones/comments/1ycwp5k/) describes release 4 becoming 6 after reboot. That device is outside the seven native samples. [HyperOS3-Rust-Bridge](https://gitlab.com/kakashi1v1/HyperOS3-Rust-Bridge/-/blob/main/docs/how-it-works.md) documents a separate consumer of Computility. Its validation rules cannot be assumed for SurfaceFlinger.
 
 ## Community reports
 

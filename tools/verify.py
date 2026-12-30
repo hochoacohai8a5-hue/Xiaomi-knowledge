@@ -10,6 +10,11 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+if __package__:
+    from .verify_tiers import verify_tiers
+else:
+    from verify_tiers import verify_tiers
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 ROM = DATA / "roms"
@@ -169,6 +174,7 @@ def main():
     check_launcher()
     check_roms()
     check_textures()
+    verify_tiers()
     manifest = DATA / "SHA256SUMS"
     paths = set()
     for line in manifest.read_text().splitlines():

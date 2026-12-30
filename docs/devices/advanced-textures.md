@@ -4,6 +4,12 @@
 
 **The FAQ cannot establish availability on a given build.** Xiaomi's Vietnamese and Global support pages instruct owners of both models to enable Advanced textures. The paired firmware files differ, and the Settings app examined on 14T Global explicitly removes the preference when the support flag resolves to false.
 
+## What the product files cannot tell us
+
+The [Software Tier Gates study](../software-tier-gates/README.md) extends this comparison to the component that can write the properties. On 14T Pro EEA `OS4.0.2.0.XNNEUXM`, the product file starts at release 2. Running `initAdvancedTextureProps` in isolation with those inputs requests release 6 and bionic support while leaving the default false. On 14T Global `OS4.0.2.0.XNEMIXM`, the function requests no writes. This is different from clearing a previous value.
+
+The paired files below and the [seven emulated builds](../software-tier-gates/surfaceflinger.md#native-writer) have different coverage. In particular, the 14T in the HyperOS 4 product pair is EEA. The 14T in the native test is Global. See [user state and package filters](../software-tier-gates/advanced-textures.md) for the other checks.
+
 ## The four FAQ pages
 
 | Locale | Xiaomi 14T | Xiaomi 14T Pro | Body length before model normalization |
@@ -44,7 +50,7 @@ The six inspected property files span `mi_ext`, `odm`, `product`, `system`, `sys
 | `MiuiAdvancedTextureSetter` | 168–189 | Check the support flag again in the setter. |
 | `ViewRootImpl` and `WindowManagerServiceImpl` | 13859–13887 and 733–759 respectively | Read their own blur and material properties. |
 
-The [file manifest](../../data/roms/files.tsv) identifies the exact Settings APK by SHA-256 `66ce8b3556aac1185e56e3b44a16d79c78db578435b0a3f23c79343a9e2eb933`. See [code locations](../../data/roms/locations.tsv). This APK was inspected only on the indicated Global build. Imports, persistent values and services can provide properties outside the six files.
+The [graphics file manifest](../../data/software-tier-gates/files.tsv) identifies the exact Settings APK by SHA-256 `66ce8b3556aac1185e56e3b44a16d79c78db578435b0a3f23c79343a9e2eb933`. See [code locations](../../data/roms/locations.tsv). This digest applies to the indicated Global build. The Xiaomi 17 comparison uses a different APK. Imports, persistent values and services can provide properties outside the six files.
 
 ## Four separate questions
 

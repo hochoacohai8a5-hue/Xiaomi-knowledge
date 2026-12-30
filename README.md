@@ -4,6 +4,18 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 **Why can two Xiaomi 14T phones on the same firmware animate differently?** A valid CPU/GPU rating can survive an update. When the rating is missing, the firmware rebuilds it from platform tables and device exceptions. In the ten Global builds examined here, that reconstruction changes from `3/3` to `2/2` across the HyperOS 1 → 2 boundary. The [Xiaomi 14T case study](docs/devices/xiaomi-14t.md) shows the exact resource entries and the code paths that consume them.
 
+## Software Tier Gates
+
+**Why does a 14T Pro ship visual release 2 but request release 6 at startup?** On the sampled HyperOS 4 EEA build, Xiaomi's SurfaceFlinger reads Computility V2 device level 3 and requests three property writes. On 14T Global the same function requests none. On Xiaomi 17 Global it also requests a true default. A stored property, a requested write and a running phone's state are three different observations.
+
+The [Software Tier Gates section](docs/software-tier-gates/README.md) follows Advanced textures from MIUI 14 controls through HyperOS 1–4 across four models and 13 firmware builds.
+
+| Read | What you can check |
+| --- | --- |
+| [SurfaceFlinger and Computility V1/V2](docs/software-tier-gates/surfaceflinger.md) | Early Skia readers, seven native libraries, exact comparisons, overlay behavior and call addresses |
+| [Advanced textures and app filters](docs/software-tier-gates/advanced-textures.md) | Switch visibility, Secure settings, WindowManager, SystemUI and 29 package masks |
+| [Interactive explorer](reports/en/Software-Tier-Gates.html) · [Reproduction](docs/software-tier-gates/reproduction.md) | Download the HTML to browse 1,750 captured ARM64 trials offline, or replay them with matching binaries |
+
 ## Explore the research
 
 | Question | Where to start |
@@ -27,7 +39,7 @@ On the Xiaomi 14T Global `OS4.0.2.0.XNEMIXM`, the bundled Launcher is **8.01.03.
 | Computility V2 | CPU 2, GPU 2, device 2, version 2026 | The device value falls below the stacked Recents threshold in 348. |
 | Settings | No background blur support declaration in six inspected property files | With a false runtime support flag, Settings removes the Advanced textures switch. |
 
-These are static findings. They do not establish the persistent state, frame rate or thermal behavior of a particular phone.
+The table describes static findings on this build. The [isolated SurfaceFlinger run](docs/software-tier-gates/surfaceflinger.md#what-changes-between-releases) also leaves all four graphics properties untouched on these inputs. Neither check establishes the persistent state, frame rate or thermal behavior of a particular phone.
 
 ## Check the evidence
 

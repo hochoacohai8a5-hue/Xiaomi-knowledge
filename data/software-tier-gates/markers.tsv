@@ -1,0 +1,14 @@
+build	sf_support_literal	sf_init_symbol_name	wm_enable	wm_compute	wm_default
+V14.0.9.0.TMCMIXM	0	0	0	0	0
+V14.0.6.0.UMCMIXM	0	0	0	0	0
+OS1.0.9.0.UMCMIXM	1	0	1	1	1
+OS1.0.8.0.UNEMIXM	1	0	1	1	1
+OS2.0.208.0.VNEMIXM	1	0	-	-	-
+OS3.0.3.0.WNEMIXM	1	1	-	-	-
+OS4.0.2.0.XNEMIXM	1	1	1	1	1
+OS1.0.8.0.UNNMIXM	1	0	1	1	1
+OS3.0.304.0.WNNMIXM	1	1	-	-	-
+OS4.0.2.0.XNNEUXM	1	1	1	1	1
+OS3.0.5.0.WPCMIXM	1	1	-	-	-
+OS3.0.337.0.XPCMIXM	1	1	-	-	-
+OS4.0.6.0.XPCMIXM	1	1	1	1	1

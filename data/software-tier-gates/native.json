@@ -1,0 +1,267 @@
+[
+  {
+    "build": "OS3.0.3.0.WNEMIXM",
+    "lib_sha": "01cf21af3b70d0682ba3a0aa604cfc2bf6dfc0c4a605bddf24ef9e8573cde799",
+    "initial": {
+      "computility.cpulevel": "4",
+      "computility.gpulevel": "4",
+      "computility.version": "2025"
+    },
+    "addr": "0x44b660",
+    "size": 248,
+    "callers": [
+      [
+        "0x44b624",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x44fae0",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {},
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "background_blur_supported_overlay": 0,
+      "advanced_visual_release": 0
+    }
+  },
+  {
+    "build": "OS4.0.2.0.XNEMIXM",
+    "lib_sha": "f30c708e46d95ce185ec4d0ab313b1101696b163d6346eefc411b703bf09cdb8",
+    "initial": {
+      "computility.cpulevel": "4",
+      "computility.gpulevel": "4",
+      "computility.version": "2025",
+      "computilityV2.cpulevel": "2",
+      "computilityV2.gpulevel": "2",
+      "computilityV2.devicelevel": "2",
+      "computilityV2.version": "2026"
+    },
+    "addr": "0x51e880",
+    "size": 252,
+    "callers": [
+      [
+        "0x51e7f0",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x5213c4",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {},
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "computilityV2.devicelevel": -1,
+      "background_blur_supported_overlay": 0
+    }
+  },
+  {
+    "build": "OS3.0.304.0.WNNMIXM",
+    "lib_sha": "582213fa3ba036a6668cbfff0f48f5a633d079870621f22a6a5c75fd9369dcf5",
+    "initial": {
+      "background_blur_supported": "true",
+      "background_blur_status_default": "false",
+      "advanced_visual_release": "2",
+      "computility.cpulevel": "5",
+      "computility.gpulevel": "5",
+      "computility.version": "2025"
+    },
+    "addr": "0x43bf50",
+    "size": 248,
+    "callers": [
+      [
+        "0x43bf14",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x43f664",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {
+      "background_blur_supported": "true",
+      "advanced_visual_release": "4"
+    },
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "background_blur_supported_overlay": 0,
+      "advanced_visual_release": 0
+    }
+  },
+  {
+    "build": "OS4.0.2.0.XNNEUXM",
+    "lib_sha": "b64143b08e071277918933d4e0489ac77bd094e2e6710b3e10b077977f829388",
+    "initial": {
+      "background_blur_supported": "true",
+      "background_blur_status_default": "false",
+      "advanced_visual_release": "2",
+      "computility.cpulevel": "5",
+      "computility.gpulevel": "5",
+      "computility.version": "2025",
+      "computilityV2.cpulevel": "3",
+      "computilityV2.gpulevel": "3",
+      "computilityV2.devicelevel": "3",
+      "computilityV2.version": "2026"
+    },
+    "addr": "0x51ea80",
+    "size": 252,
+    "callers": [
+      [
+        "0x51e9f0",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x5215c4",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {
+      "background_blur_supported": "true",
+      "advanced_visual_release": "6",
+      "bionic_material_supported": "true"
+    },
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "computilityV2.devicelevel": -1,
+      "background_blur_supported_overlay": 0
+    }
+  },
+  {
+    "build": "OS3.0.5.0.WPCMIXM",
+    "lib_sha": "74e8a3a16b5fd59498262d0575665b3e6cbbcaa794cb33b49dfa275716b73d01",
+    "initial": {
+      "computility.cpulevel": "6",
+      "computility.gpulevel": "6",
+      "computility.version": "2025"
+    },
+    "addr": "0x42cda8",
+    "size": 260,
+    "callers": [
+      [
+        "0x42cd74",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x4307e0",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {
+      "background_blur_supported": "true",
+      "background_blur_status_default": "true",
+      "advanced_visual_release": "4"
+    },
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "background_blur_supported_overlay": 0,
+      "advanced_visual_release": 0
+    }
+  },
+  {
+    "build": "OS3.0.337.0.XPCMIXM",
+    "lib_sha": "2efaaaeca74b0a7375b6ffb3f31729be0b0368bbde96c7308cb8aec6ee677621",
+    "initial": {
+      "computility.cpulevel": "6",
+      "computility.gpulevel": "6",
+      "computility.version": "2025",
+      "computilityV2.cpulevel": "4",
+      "computilityV2.gpulevel": "4",
+      "computilityV2.devicelevel": "4",
+      "computilityV2.version": "2026"
+    },
+    "addr": "0x4958dc",
+    "size": 248,
+    "callers": [
+      [
+        "0x4958c0",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x498444",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {
+      "background_blur_supported": "true",
+      "background_blur_status_default": "true",
+      "advanced_visual_release": "4"
+    },
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "background_blur_supported_overlay": 0
+    }
+  },
+  {
+    "build": "OS4.0.6.0.XPCMIXM",
+    "lib_sha": "14dfd52dcf9aca821e38357f35e6ecbb0999f0bad14dec26194a5520bd1f4ea6",
+    "initial": {
+      "computility.cpulevel": "6",
+      "computility.gpulevel": "6",
+      "computility.version": "2025",
+      "computilityV2.cpulevel": "4",
+      "computilityV2.gpulevel": "4",
+      "computilityV2.devicelevel": "4",
+      "computilityV2.version": "2026"
+    },
+    "addr": "0x4fb524",
+    "size": 260,
+    "callers": [
+      [
+        "0x4fb4a4",
+        [
+          "android::SurfaceFlinger::binderDied(android::wp<android::IBinder> const&)"
+        ]
+      ],
+      [
+        "0x4fddf8",
+        [
+          "android::SurfaceFlinger::init()"
+        ]
+      ]
+    ],
+    "writes": {
+      "background_blur_supported": "true",
+      "advanced_visual_release": "6",
+      "bionic_material_supported": "true",
+      "background_blur_status_default": "true"
+    },
+    "reads": {
+      "computility.cpulevel": -1,
+      "computility.gpulevel": -1,
+      "computilityV2.devicelevel": -1,
+      "background_blur_supported_overlay": 0
+    }
+  }
+]

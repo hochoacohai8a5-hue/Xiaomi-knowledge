@@ -4,6 +4,20 @@
 
 Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as text. Empty fields indicate unrecorded data. [SHA256SUMS](SHA256SUMS) covers data and report files with paths relative to the repository root. It provides a consistency check for this snapshot.
 
+## Software Tier Gates
+
+[Study](../docs/software-tier-gates/README.md) · [Reproduction](../docs/software-tier-gates/reproduction.md) · [English offline explorer](../reports/en/Software-Tier-Gates.html)
+
+| Files | What to look up |
+| --- | --- |
+| [roms.tsv](software-tier-gates/roms.tsv), [files.tsv](software-tier-gates/files.tsv) | 13 OTA identities, region, Android SDK, metadata digests and 92 extraction-relative file records. |
+| [markers.tsv](software-tier-gates/markers.tsv) | Support property literal and writer name in SurfaceFlinger, plus three service DEX markers. 1 means present, 0 means absent and a dash means the JAR was not sampled. |
+| [properties.tsv](software-tier-gates/properties.tsv) | Selected declarations and one-based line numbers in the extracted files. A missing row is scoped to the files and keys inspected. |
+| [skia.tsv](software-tier-gates/skia.tsv) | 21 direct SkiaRenderEngine sites on HyperOS 1 and 2. `arg_va` locates the ADD instruction forming the key address and `call_va` identifies the getter or setter call. |
+| [native.json](software-tier-gates/native.json) | Seven function records, ELF addresses, static callers, getter fallbacks, initial properties and requested writes. |
+| [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
+| [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
+
 ## Launcher
 
 | Files | What to look up |

@@ -92,6 +92,11 @@ class CollectorTests(unittest.TestCase):
                 commands = trace.read_text()
                 self.assertEqual("logcat -d" in commands, bool(args))
                 self.assertIn("system/deviceLevelList", commands)
+                for key in ("persist.sys.background_blur_supported_overlay",
+                            "persist.sys.background_blur_setting",
+                            "persist.sys.enabled_passwindow_blur_filter",
+                            "secure/material_style_selected"):
+                    self.assertIn(key, commands)
                 self.assertNotRegex(commands, r"\b(?:su|setprop|reboot|force-stop|put|delete|reset)\b")
 
 
