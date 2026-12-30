@@ -8,6 +8,8 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 **Why can the 14T add Xiaomi widgets while offering only a Google Discover switch?** On three HyperOS 4 Global builds the App Vault APK is byte-identical. Two service properties govern different decisions. The Launcher can select Google, App Vault can hide its own icon, and Home can still open the widget picker. The 14T and Xiaomi 17 share that policy even though their graphics capabilities differ.
 
+**Why can GetApps be available while Security Center gets no suggestions from it?** On the 14T, a regional rule includes Vietnam and a separate tier check declines the list. The [seven-ROM audit](docs/software-tier-gates/ad-readers.md) traces 27 APK packages and one system JAR. It distinguishes direct ad checks from prompts, preference defaults and reporting fields.
+
 [Browse Software Tier Gates](docs/software-tier-gates/README.md) by the behavior you want to explain.
 
 | Topic | What to check |
@@ -19,9 +21,9 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 | [Google Revenue Share V3/V4](docs/software-tier-gates/google-revenue-share.md) | Init rules, legacy compatibility and conflicting properties |
 | [Google Discover](docs/software-tier-gates/google-discover.md) | A selectable default versus Google-only routing |
 | [App Vault and widgets](docs/software-tier-gates/app-vault.md) | Icon suppression, overlay service and Xiaomi picker compatibility |
-| [Ads and highEndPhone](docs/software-tier-gates/ads.md) | Feature tier, remote fallback, GetApps and a specific ad placement |
+| [Ads and recommendations](docs/software-tier-gates/ads.md) | Mi Browser, App Vault, App Finder, GetApps, Security Center and the `highEndPhone` fallback |
 
-**Reproduce the results** · [1,404 Launcher trials](docs/software-tier-gates/service-reproduction.md) · [1,750 SurfaceFlinger trials](docs/software-tier-gates/reproduction.md) · [Offline graphics explorer](reports/en/Software-Tier-Gates.html)
+**Reproduce the results** · [RSA reader audit](docs/software-tier-gates/ad-reproduction.md) · [1,404 Launcher trials](docs/software-tier-gates/service-reproduction.md) · [1,750 SurfaceFlinger trials](docs/software-tier-gates/reproduction.md) · [Offline graphics explorer](reports/en/Software-Tier-Gates.html)
 
 ## Explore the research
 

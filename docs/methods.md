@@ -16,6 +16,8 @@ To inspect the most important change by hand, find row 21 in each `white_list_de
 
 For Global services, [verify the bundled APKs and replay the two provider helpers](software-tier-gates/service-reproduction.md). The offline verifier checks the saved traces against their input grids. [On-device checks](software-tier-gates/service-reproduction.md#check-a-running-phone) inspect the installed packages and active user separately.
 
+For ads, [check the seven-ROM audit](software-tier-gates/ad-reproduction.md) and optionally verify the feature-bearing members in local APKs or JARs. Separate the code that decides a placement from code that reports a tier.
+
 For graphics, [replay the isolated ARM64 writer](software-tier-gates/reproduction.md#replay-the-arm64-function) with two hash-matched files per build, or [check the static extracts](software-tier-gates/reproduction.md#verify-static-artifacts). These optional checks require local firmware files.
 
 ## 2. Check the actual APKs

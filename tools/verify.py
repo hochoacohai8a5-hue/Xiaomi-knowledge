@@ -11,9 +11,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 if __package__:
+    from .verify_ads import verify_ads
     from .verify_services import verify_services
     from .verify_tiers import verify_tiers
 else:
+    from verify_ads import verify_ads
     from verify_services import verify_services
     from verify_tiers import verify_tiers
 
@@ -178,6 +180,7 @@ def main():
     check_textures()
     verify_tiers()
     verify_services()
+    verify_ads()
     manifest = DATA / "SHA256SUMS"
     paths = set()
     for line in manifest.read_text().splitlines():

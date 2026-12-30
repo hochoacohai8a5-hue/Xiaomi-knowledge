@@ -1,0 +1,29 @@
+package	reference	version	version_code	filename	degas	pudding	tanzanite	obsidian	malachite	amethyst	amethyst_gl
+com.mi.globalbrowser	degas	14.54.0.10-gn	202604140	MIBrowserGlobal_builtin_before_2021.apk	file	directory	directory	directory	directory	directory	metadata
+com.mi.globalminusscreen	degas	13.33.61	20260937	MIUIGlobalMinusScreenWidget.apk	file	file	file	file	file	file	key
+com.mi.appfinder	degas	1.22.6	20260429	AppFinder.apk	file	file	file	file	file	file	key
+com.xiaomi.mipicks	degas	602-15.2.4.0	6021524	MIUIMiPicks.apk	file	directory	directory	directory	directory	directory	metadata
+com.miui.securitycenter	degas	13.8.1-261023.1.1	40001381	MIUISecurityCenterGlobal.apk	file	crc	metadata	crc	directory	directory	metadata
+com.miui.home	degas	RELEASE-8.01.03.348-261102-12142154-R	801030348	MiuiHome.apk	file	metadata	metadata	metadata	metadata	metadata	metadata
+com.mi.globallayout	degas	3.2.0.23	3020023	MIUIGlobalLayout.apk	file	file	file	file	file	file	key
+com.android.intentresolver	degas	2021-11		MiIntentResolver.apk	file	key	key	file	key	key	key
+com.android.provision	degas	17	37	Provision.apk	file	file	key	file	file	file	key
+com.miui.android.fashiongallery	degas	4.990.6	49906000	MiGalleryLockScreenGlobalOs4.apk	file	crc	crc	crc	directory	directory	unmatched
+com.android.thememanager	degas	3.4.1.34-global	3040134	MIUIThemeManagerGlobal.apk	file	directory	directory	directory	directory	directory	metadata
+com.android.systemui	degas	17.03.260226.r	202602260	MiuiSystemUI.apk	file	metadata	metadata	metadata	crc	metadata	metadata
+com.miui.msa.global	degas	2026.03.25.00-release	2026032500	MSA-Global.apk	file	dex	dex	dex	file	file	key
+com.xiaomi.glgm	degas	3.6.7.27	2024102017	GameCenterGlobal.apk	file	file	file	file	file	file	key
+com.miui.bugreport	degas	18.0.4.6	18000406	MiBugReportOS4Global.apk	file	crc	crc	crc	directory	directory	unmatched
+com.miui.videoplayer	degas	2025060109(MiVideo-GROM)	2025060199	MIUIVideoPlayer.apk	file	directory	metadata	directory	directory	crc	metadata
+com.miui.player	degas	9.41.02.090411i	5551	MIUIMusicGlobal.apk	file	crc	crc	crc	directory	directory	metadata
+com.miui.cleaner	degas	1067.1.261022.release	101067	MIUICleanMasterGlobal-cleaner.apk	file	crc	crc	crc	directory	directory	metadata
+com.miui.securityadd	degas	9.12.15-261113.1.1	91215	MIUISecurityAdd.apk	file	crc	crc	crc	directory	directory	metadata
+com.android.mms	degas	18.0.0.54-gl	180000054	MiuiMmsGlobal.apk	file	directory	directory	directory	directory	unmatched	metadata
+com.xiaomi.xmsf	degas	6.2.42-G	60002042	XiaomiServiceFrameworkGlobal.apk	file	dex	dex	dex	file	file	key
+com.miui.global.packageinstaller	degas	3.8.2	382	GlobalPackageInstaller.apk	file	dex	dex	dex	file	file	key
+com.xiaomi.discover	degas	26.06.29.880	2000880	MIUISystemAppUpdater.apk	file	crc	crc	crc	directory	directory	metadata
+com.android.settings	degas	17	37	Settings.apk	file	metadata	metadata	metadata	metadata	metadata	metadata
+com.android.camera	degas	6.7.000710.0	670007100	MiuiCamera.apk	file	unread	crc	metadata	directory	directory	unread
+com.xiaomi.midrop	amethyst	3.48.05	34805	MIDrop.apk	unmatched	unmatched	directory	directory	directory	file	metadata
+com.miui.virtualsim	obsidian	5.0.9-gl	509	MIUIVirtualSim.apk	unmatched	unmatched	file	file	unmatched	unmatched	unmatched
+miui-services.jar	degas			miui-services.jar	file	key	key	key	key	key	key

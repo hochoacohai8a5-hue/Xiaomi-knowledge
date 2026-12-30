@@ -21,6 +21,8 @@ Review date · 30 December 2026. Links can change. The package identifiers, sele
 
 | Source | Scope |
 | --- | --- |
+| [Seven ROMs and public OTA URLs](../data/software-tier-gates/ads/builds.tsv), [init rules](../data/software-tier-gates/ads/init.tsv) and [method index](../data/software-tier-gates/ads/calls.tsv) | Static RSA audit acquired on 2026-12-30. Six models, including two releases of the Pro+ 5G. See [coverage and limits](software-tier-gates/ad-reproduction.md) before comparing builds. |
+| [Xiaomi 14T ad personalization](https://www.mi.com/global/support/faq/details/KA-507647/) | Describes personalization. The client-side placement and recommendation findings come from the firmware. |
 | [Three Global OTAs](../data/software-tier-gates/services/builds.tsv), [file digests](../data/software-tier-gates/services/firmware.tsv) and [DEX calls](../data/software-tier-gates/services/app-vault-calls.tsv) | Primary evidence for the init rules, installed-by-default packages and branch analysis. The [replay procedure](software-tier-gates/service-reproduction.md) distinguishes firmware inputs from synthetic cases. |
 | Firmware indexes for [Redmi Note 14 4G](https://xmfirmwareupdater.com/hyperos/tanzanite/stable/OS4.0.1.0.XOGMIXM/), [Xiaomi 17](https://xmfirmwareupdater.com/hyperos/pudding/stable/OS4.0.6.0.XPCMIXM/) and [Xiaomi 14T](https://xmfirmwareupdater.com/hyperos/degas/stable/OS4.0.2.0.XNEMIXM/) | Build and region cross-checks. Direct Xiaomi URLs are in the OTA table. |
 | Xiaomi support for [14T](https://www.mi.com/ph/support/faq/details/KA-507683/) and [Redmi 13C](https://www.mi.com/global/support/faq/details/KA-497669/) | Examples of the two UI patterns. The 13C is outside the three-build comparison. |

@@ -32,6 +32,22 @@ Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as t
 
 For the two trial tables, blank inputs represent empty strings and blank write lists mean no intercepted request. Group by library SHA-256. Two Launcher packages contain the same Rust build. Synthetic cross-device and conflicting-property cases do not describe shipped defaults.
 
+### Advertising and recommendations
+
+[Decision paths](../docs/software-tier-gates/ads.md) · [Package catalog](../docs/software-tier-gates/ad-readers.md) · [Reproduction and matrix legend](../docs/software-tier-gates/ad-reproduction.md)
+
+| Table | How to use it |
+| --- | --- |
+| [builds.tsv](software-tier-gates/ads/builds.tsv) and [init.tsv](software-tier-gates/ads/init.tsv) | Join on `rom`. The four additional builds extend the three Global service samples. The expected partition hash is from the manifest. |
+| [coverage.tsv](software-tier-gates/ads/coverage.tsv) | Counts by path. `apk_with_plain_dex` counts APKs with at least one detected DEX. `bytes_read` includes other archives. |
+| [matrix.tsv](software-tier-gates/ads/matrix.tsv) | 27 packages and one JAR. Each reference identifies its build and version. Only `file`, `dex` and `key` count as reads of the property. |
+| [calls.tsv](software-tier-gates/ads/calls.tsv) | Selected class, method, field and ARM64 locations. Join on `file_sha256`. The first column lists samples sharing those exact file bytes. |
+| [getapps-regions.tsv](software-tier-gates/ads/getapps-regions.tsv) | Legacy and V4 group membership and the base enable list for GetApps. The digest covers the raw resource. |
+| [inventory.tsv.xz](software-tier-gates/ads/inventory.tsv.xz) | Archive inventory. Join by `rom`, `partition`, `path`. Directory records describe only ZIP metadata. Blank package IDs are possible, including JARs. |
+| [members.tsv](software-tier-gates/ads/members.tsv) and [dex.tsv.xz](software-tier-gates/ads/dex.tsv.xz) | Member names use `!` as an archive boundary. Member digests cover decompressed bytes. One token row records presence, regardless of occurrence count. |
+
+For each DEX set, sort the triples of member path, integer size and SHA-256. Hash the UTF-8 bytes of Python's default `json.dumps` output. The weaker ZIP comparison uses sorted triples of entry name, uncompressed size and CRC32. A matching central-directory digest alone cannot establish file identity. Read compressed tables with Python's `lzma` module or `xz -dc`.
+
 ## Launcher
 
 | Files | What to look up |

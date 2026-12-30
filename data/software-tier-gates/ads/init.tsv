@@ -1,0 +1,36 @@
+rom	path	line	active_line
+degas	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	2	on property:ro.miui.customized_clientid=2
+degas	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	3	setprop ro.com.miui.rsa.search tier3
+degas	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	4	setprop ro.com.miui.rsa.feature tier3
+degas	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso3
+degas	/mi_ext/etc/build.prop	25	ro.miui.customized_clientid=2
+pudding	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	2	on property:ro.miui.customized_clientid=2
+pudding	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	3	setprop ro.com.miui.rsa.search tier3
+pudding	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	4	setprop ro.com.miui.rsa.feature tier3
+pudding	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier3.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso3
+pudding	/mi_ext/etc/build.prop	27	ro.miui.customized_clientid=2
+tanzanite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	2	on property:ro.miui.customized_clientid=2
+tanzanite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	3	setprop ro.com.miui.rsa.search tier2
+tanzanite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	4	setprop ro.com.miui.rsa.feature tier2
+tanzanite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso2
+tanzanite	/mi_ext/etc/build.prop	18	ro.miui.customized_clientid=2
+obsidian	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	2	on property:ro.miui.customized_clientid=2
+obsidian	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	3	setprop ro.com.miui.rsa.search tier2
+obsidian	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	4	setprop ro.com.miui.rsa.feature tier2
+obsidian	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso2
+obsidian	/mi_ext/etc/build.prop	14	ro.miui.customized_clientid=2
+malachite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	2	on property:ro.miui.customized_clientid=2
+malachite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	3	setprop ro.com.miui.rsa.search tier2
+malachite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	4	setprop ro.com.miui.rsa.feature tier2
+malachite	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso2
+malachite	/mi_ext/etc/build.prop	20	ro.miui.customized_clientid=2
+amethyst	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2_eea.rc	2	on property:ro.miui.customized_clientid=2
+amethyst	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2_eea.rc	3	setprop ro.com.miui.rsa.search tier2
+amethyst	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2_eea.rc	4	setprop ro.com.miui.rsa.feature tier2
+amethyst	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2_eea.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr2-rso2
+amethyst	/mi_ext/etc/build.prop	23	ro.miui.customized_clientid=2
+amethyst_gl	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	2	on property:ro.miui.customized_clientid=2
+amethyst_gl	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	3	setprop ro.com.miui.rsa.search tier2
+amethyst_gl	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	4	setprop ro.com.miui.rsa.feature tier2
+amethyst_gl	/mi_ext/etc/init/init.miui.google_revenue_share_v4_tier2.rc	6	setprop ro.com.google.clientidbase.ms android-xiaomi-terr1-rso2
+amethyst_gl	/mi_ext/etc/build.prop	9	ro.miui.customized_clientid=2

@@ -4,6 +4,8 @@
 
 **Xiaomi 14T and Xiaomi 17 ship the same two service tiers in these Global builds.** Redmi Note 14 4G ships a different pair. The 14T and 17 also differ in [Advanced textures](advanced-textures.md#switch-visibility). A single device ranking cannot explain both outcomes.
 
+The [expanded advertising audit](ad-readers.md#firmware-and-coverage) adds the Pro 4G, Pro 5G and two Pro+ samples. The three-ROM comparison below retains the narrower scope of the Launcher replay.
+
 ## The three Global builds
 
 | Phone | Codename | Android 17 OTA | MiuiHome 8.01.03 | `.search` | `.feature` |
@@ -31,6 +33,7 @@ The two tier3 files match byte for byte. In the Redmi file, the Philippines over
 | --- | --- | --- |
 | `ro.com.miui.rsa` | Launcher and App Vault | Legacy V3 compatibility, with different precedence in each consumer |
 | `ro.com.miui.rsa.search` | Rust, Dart, App Vault `h4.a` and `oa.l` | Provider choice, Google routing, App Vault classification and icon policy |
+| `ro.com.miui.rsa.feature` | [GetApps and Security Center](ads.md#from-region-eligibility-to-a-recommendation) | Provider eligibility for an app recommendation list |
 | `ro.com.miui.rsa.feature` | App Vault `ie.f.i()` and `ie.f.q()` | [High-end branch](ads.md#which-value-wins) for selected search, recommendation and advertising paths |
 | `ro.miui.customized.region` | Launcher | Extra Google routing rules for `mx_telcel` and `lm_cr` |
 | `ro.miui.build.region` | Launcher and App Vault | Default-provider logic and a regional fallback for the feature check |

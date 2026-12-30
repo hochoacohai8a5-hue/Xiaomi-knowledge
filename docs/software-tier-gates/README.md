@@ -15,7 +15,8 @@ A **software tier gate** is a decision a component makes using a device rating, 
 | [Google Revenue Share V3/V4](google-revenue-share.md) | Which init file sets the service tier, and what happens when two generations coexist? |
 | [Google Discover](google-discover.md) | Can a saved provider override a Google default? |
 | [App Vault and widgets](app-vault.md) | How can an app lose its icon while keeping the widget picker? |
-| [Ads and recommendations](ads.md) | When does `highEndPhone` apply, and which ad request is skipped? |
+| [Ads and recommendations](ads.md) | How do Mi Browser, GetApps and App Vault suppress specific requests? |
+| [RSA feature readers](ad-readers.md) | Which of 27 packages make local decisions, and which only record the tier? |
 
 ## One phone can pass different checks
 
@@ -71,6 +72,8 @@ These runs use the getter fallback when a key is missing. All three runs use ove
 Launcher 1383 has property validation and runtime API paths of its own. The SurfaceFlinger function studied here reads neither Computility version year nor the legacy list directly. A relation between *producers* of these inputs remains an open question. Editing the legacy list alone gives no basis for predicting a new visual release.
 
 ## Evidence boundary
+
+The [RSA audit](ad-reproduction.md) covers seven firmware samples including the three Global ROMs used for Discover. It separates APK contents from ZIP metadata and compares 1,580 APK reads. Only App Vault and App Finder contain all three strings `ro.com.miui.rsa.feature`, `tier3` and `highEndPhone` in the examined packages.
 
 The graphics study includes [13 OTA builds](../../data/software-tier-gates/roms.tsv) across `fuxi`, `degas`, `rothko` and `pudding`. Two MIUI 14 controls and four HyperOS 1–2 builds provide historical evidence. Four HyperOS 3 and three HyperOS 4 builds supply the executable tests. This sample overlaps earlier firmware studies. Counts across studies cannot simply be added.
 
