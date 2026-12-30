@@ -1,0 +1,11 @@
+build	post_timestamp_UTC_date	lookup_property	device_count	degas_position_1_based	override	default_for_missing_key
+OS1.0.2.0.UNEMIXM	2024-07-15	ro.product.device	21	21	v:1,c:3,g:3	v:1,c:3,g:3
+OS1.0.4.0.UNEMIXM	2024-07-31	ro.product.device	21	21	v:1,c:3,g:3	v:1,c:3,g:3
+OS1.0.6.0.UNEMIXM	2024-09-12	ro.product.device	21	21	v:1,c:3,g:3	v:1,c:3,g:3
+OS1.0.7.0.UNEMIXM	2024-10-18	ro.product.device	21	21	v:1,c:3,g:3	v:1,c:3,g:3
+OS1.0.8.0.UNEMIXM	2024-11-15	ro.product.device	21	21	v:1,c:3,g:3	v:1,c:3,g:3
+OS2.0.2.0.VNEMIXM	2024-12-18	ro.product.name	21	-	-	v:1,c:2,g:2
+OS2.0.3.0.VNEMIXM	2025-01-23	ro.product.name	22	-	-	v:1,c:2,g:2
+OS2.0.208.0.VNEMIXM	2025-12-17	ro.product.name	21	-	-	v:1,c:2,g:2
+OS3.0.3.0.WNEMIXM	2026-01-07	ro.product.device	22	-	-	v:1,c:2,g:2
+OS4.0.2.0.XNEMIXM	2026-12-17	ro.product.device	27	-	-	v:1,c:2,g:2

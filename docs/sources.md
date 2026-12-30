@@ -1,0 +1,44 @@
+# Source register
+
+[Project](../README.md) · [Methods](methods.md) · [Data index](../data/README.md)
+
+Review date · 30 December 2026. Links can change. The package identifiers, selected line numbers and digests in this repository describe the research snapshot.
+
+## Primary material
+
+| Material | Scope and use |
+| --- | --- |
+| [Six APK identities](../data/launcher/builds.tsv) and [native library hashes](../data/launcher/libraries.tsv) | Input identity, manifest SDKs, versions, ABIs and certificate SHA-256. The supplied APKs determine the code findings. |
+| [Ten Xiaomi OTA URLs](../data/roms/ota.tsv) and [file manifest](../data/roms/files.tsv) | Global `degas`. See [operation records](../data/roms/payload-ops.tsv) for the exact verified payload ranges. |
+| [Three paired OTA comparisons](../data/textures/pairs.tsv) | Selected product properties from `degas` and `rothko`, Global and EEA. The OS1 14T build overlaps the ten-ROM set. |
+| [MiCode kernel release table](https://github.com/MiCode/Xiaomi_Kernel_OpenSource) | Cross-check `bsp-degas-u-oss` and historical `dipper` branches. Shared kernel branches can cover multiple products. |
+| Xiaomi [14T](https://www.mi.com/global/product/xiaomi-14t/specs/) and [14T Pro](https://www.mi.com/global/product/xiaomi-14t-pro/specs/) specifications | Dimensity 8300-Ultra vs 9300+. The [POCO X6 Pro specifications](https://www.po.co/global/product/poco-x6-pro/specs/) provide a second 8300-Ultra example. No device-level defaults follow from those pages. |
+| Xiaomi [HyperOS 4 for China](https://hyperos.mi.com/) | Soft Glass and interactive lighting footnotes name Snapdragon 8 Elite, Dimensity 9500 and XRING O1 3 nm families with product-specific conditions. Regional scope matters. |
+| Vietnamese [14T](https://www.mi.com/vn/support/faq/details/KA-507393/) and [Pro](https://www.mi.com/vn/support/faq/details/KA-507383/) FAQs, Global [14T](https://www.mi.com/global/support/faq/details/KA-503761/) and [Pro](https://www.mi.com/global/support/faq/details/KA-503763/) FAQs | The documentation claim. Compare with the [code and property evidence](devices/advanced-textures.md). |
+
+## Release attribution
+
+APKMirror and community posts provide uploader metadata. Firmware indexes independently map release strings to products and Android versions. Neither step proves that a standalone APK is byte-identical to a specific ROM's bundled copy.
+
+| Sample | Listing or post | Cross-check and limit |
+| --- | --- | --- |
+| 8367 | [APKMirror](https://www.apkmirror.com/apk/xiaomi-inc/miui-launcher/xiaomi-system-launcher-release-4-39-14-8367-02171456-release/xiaomi-system-launcher-release-4-39-14-8367-02171456-android-apk-download/) | The posting date cannot place the source branch in the development timeline. |
+| 10841 | [APKMirror extraction note](https://www.apkmirror.com/apk/xiaomi-inc/miui-launcher/xiaomi-system-launcher-release-5-39-35-10841-03212121-release/xiaomi-system-launcher-release-5-39-35-10841-03212121-android-apk-download/) | [Xiaomi 13 Pro Global, nuwa](https://xmfirmwareupdater.com/hyperos/nuwa/stable/OS2.0.102.0.VMBMIXM/) · [secondary HyperOS 2.1 attribution](https://en.xiaomi-miui.gr/xiaomi-13-pro-nuwa-hyperos-2-global-rom-update-os2-0-102-0-vmbmixm/) |
+| 11718 | [APKMirror extraction note](https://www.apkmirror.com/apk/xiaomi-inc/miui-launcher/xiaomi-system-launcher-release-5-39-40-11718-11261901-release/xiaomi-system-launcher-release-5-39-40-11718-11261901-android-apk-download/) | [Redmi Note 13 5G / 13R Pro China, gold](https://xmfirmwareupdater.com/hyperos/gold/stable/OS2.0.216.0.VNQCNXM/) |
+| 2408 | [APKMirror](https://www.apkmirror.com/apk/xiaomi-inc/miui-launcher/xiaomi-system-launcher-release-6-01-05-2408-07091047-release/xiaomi-system-launcher-release-6-01-05-2408-07091047-android-apk-download/) · [HyperOS System Updates](https://t.me/s/xiaomihsu/7328) | The channel identifies Xiaomi 17 and HyperOS 3.1. No exact ROM hash match. |
+| 2372 | [APKMirror](https://www.apkmirror.com/apk/xiaomi-inc/miui-launcher/xiaomi-system-launcher-release-7-50-06-2372-06261924-release/xiaomi-system-launcher-release-7-50-06-2372-06261924-android-apk-download/) · [Tech Mukul](https://t.me/s/TECH_MUKUL?after=79855) | [Xiaomi 17 China, pudding](https://xmfirmwareupdater.com/hyperos/pudding/stable/OS3.0.330.13.XPCCNXM/) |
+| 1383 | [Local binary identity](../data/launcher/builds.tsv) | No donor ROM asserted. The 14T Global OS4 OTA instead contains 348. |
+
+The [14T Global archive](https://xiaomirom.com/en/rom/xiaomi-14t-degas-global-fastboot-recovery-rom/) and the XM Firmware Updater records for [OS1.0.8.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS1.0.8.0.UNEMIXM/), [OS2.0.2.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS2.0.2.0.VNEMIXM/) and [OS4.0.2.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS4.0.2.0.XNEMIXM/) provide release context. The [Mi 8 archive](https://xmfirmwareupdater.com/archive/miui/dipper/) is useful when separating `dipper`'s update history from its surviving code references.
+
+## Community reports
+
+- [14T animation and saved levels](https://www.reddit.com/r/Xiaomi/comments/1rgmfsp/) discusses 2/2 and manual changes. It supplies no factory records.
+- [Missing 14T Global setting](https://www.reddit.com/r/XiaomiGlobal/comments/1yf57ik/having_advanced_textures_on_xiaomi_14t_hyperos_4/) and [a previously modified device](https://www.reddit.com/r/HyperOS/comments/1ytw16x/news_official_xiaomi_hyper_os_44020_xnemixm_on/) represent different starting states.
+- [POCO X7 Pro Stack report](https://www.reddit.com/r/PocoPhones/comments/1yhpuws/poco_x7_pro_we_unlocked_hidden_hyperos_4_features/) concerns another model. It is a lead for G028.
+- [HyperUnlocked 2.4.0 changelog](https://github.com/ukriu/HyperUnlocked/blob/main/CHANGELOG.md) describes limitations of that module's previous implementation. Launcher 1383 still contains legacy readers and consumers. Tool coverage and platform behavior must be assessed separately.
+
+## Platform references
+
+- Android [manifest SDK semantics](https://developer.android.com/guide/topics/manifest/uses-sdk-element) and [window blur support and runtime state](https://source.android.com/docs/core/display/window-blurs).
+- AOSP [DEX format](https://source.android.com/docs/core/runtime/dex-format), [Dalvik bytecode](https://source.android.com/docs/core/runtime/dalvik-bytecode) and [A/B OTA overview](https://source.android.com/docs/core/ota/ab).

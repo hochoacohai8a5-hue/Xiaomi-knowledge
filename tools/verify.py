@@ -1,0 +1,185 @@
+"""Recompute the published comparisons offline with the Python standard library."""
+
+import ast
+import csv
+import hashlib
+import json
+import lzma
+import re
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+ROM = DATA / "roms"
+LAUNCHER = DATA / "launcher"
+TEXTURES = DATA / "textures"
+
+
+def check(value, context):
+    if not value:
+        raise ValueError(context)
+
+
+def read(folder, name):
+    file = folder / name
+    opener = lzma.open if file.suffix == ".xz" else open
+    with opener(file, "rt", encoding="utf-8", newline="") as fp:
+        reader = csv.DictReader(fp, delimiter="\t")
+        data = list(reader)
+    check(data and all(None not in row and None not in row.values() for row in data), name)
+    return data
+
+
+def check_launcher():
+    samples = read(LAUNCHER, "builds.tsv")
+    ids = {x["version"].split(".")[-1] for x in samples}
+    check(len(ids) == len(samples) == 6 and len({x["sha256"] for x in samples}) == 6, "samples")
+    check(len({x["signer_sha256"] for x in samples}) == 1, "signer")
+    catalog = read(LAUNCHER, "gates.tsv")
+    vi = read(LAUNCHER, "gates.vi.tsv")
+    typ = Counter(x["kind"] for x in catalog)
+    check(typ == {"rule": 106, "trace": 17, "input": 11, "list": 10, "SDK limit": 2}, typ)
+    page = (ROOT / "docs/launcher/catalog.md").read_text(encoding="utf-8")
+    report = (ROOT / "reports/vi/Xiaomi-Launcher-Gates.html").read_text(encoding="utf-8")
+    for n, (x, y) in enumerate(zip(catalog, vi, strict=True), 1):
+        key = f"G{n:03}"
+        check(key == x["id"] == y["ID"] and x["builds"] == y["builds"], key)
+        check(set(x["builds"].split(",")) <= ids and x["finding"] and x["evidence"], key)
+        check(f"### {key}\n" in page and f'id="{key}"' in report, key)
+    pool = {x["offset_x27"]: x["value"] for x in read(LAUNCHER, "Dart-pool.tsv")}
+    for idx, offset in [(137, "0x8e18"), (143, "0xdf50")]:
+        check(ast.literal_eval(pool[offset]) == catalog[idx - 1]["finding"].split(", "), offset)
+
+    dex = read(LAUNCHER, "DEX-calls.tsv")
+    arm = read(LAUNCHER, "ARM64-calls.tsv")
+    check(Counter(x["build"] for x in dex) == {
+        "8367": 402, "10841": 544, "11718": 624, "2408": 788, "2372": 785}, "DEX sites")
+    check(Counter(x["lib"] for x in arm) == {"D": 1285, "R": 163}, "ARM64 sites")
+    check(len({(x["build"], x["dex"], x["caller"], x["line"]) for x in dex}) == len(dex),
+          "duplicate DEX site")
+    check(len({(x["lib"], x["site"]) for x in arm}) == len(arm), "duplicate ARM64 site")
+    scans = read(LAUNCHER, "scan-counts.tsv")
+    check(sum(int(x["invoke_lines"]) for x in scans) == 1716974, "DEX scan count")
+    for x in scans:
+        check(int(x["filtered_sites"]) == sum(r["build"] == x["build"] for r in dex), x)
+    for x in read(LAUNCHER, "native-counts.tsv"):
+        check(int(x["filtered_sites"]) == sum(r["lib"] == x["lib"] for r in arm), x)
+    counts = Counter((x["lib"], x["destination"]) for x in arm)
+    symbols = read(LAUNCHER, "ARM64-symbols.tsv")
+    for x in symbols:
+        check(counts[x["lib"], x["addr"]] == int(x["direct_sites"]), x)
+    check(sum(int(x["direct_sites"]) for x in symbols) == len(arm), "unmatched targets")
+    diffs = read(LAUNCHER, "compare-6-7.tsv.xz")
+    results = Counter(x["result"] for x in diffs if x["path"].startswith("com/miui/home/"))
+    check(results == {"identical": 4985, "diff": 211, "6 only": 15, "7 only": 18}, results)
+    for x in diffs:
+        a, b = x["sha256_smali6"], x["sha256_smali7"]
+        expected = "7 only" if not a else "6 only" if not b else "identical" if a == b else "diff"
+        check(expected == x["result"], x)
+    check(len(read(LAUNCHER, "DEX-bool-index.tsv.xz")) == 30613, "boolean index")
+    print(f"{len(catalog)} aligned catalog entries, {len(dex)} DEX and {len(arm)} ARM64 sites")
+    print("Home classes in 6/7", dict(results))
+
+
+def check_roms():
+    arrays = json.loads((ROM / "arrays.json").read_text(encoding="utf-8"))
+    locations = read(ROM, "resource-items.tsv")
+    records = read(ROM, "builds.tsv")
+    lookups = {r["build"]: r for r in read(ROM, "booster.tsv")}
+    symbols = {(x["build"], x["line_or_va"], x["symbol_or_literal"])
+               for x in read(ROM, "locations.tsv") if x["component"] == "MiuiBooster-DeviceLevelUtils"}
+    ota = {r["build"]: r for r in read(ROM, "ota.tsv")}
+    overlays = {r["build"]: set(r["public_arrays"].split(",")) for r in read(ROM, "overlay-arrays.tsv")}
+    check(len(records) == len(arrays) == len(ota) == 10, "ROM count")
+    check(len(locations) == sum(len(x) for entry in arrays.values() for x in entry.values()), "array lengths")
+    for x in locations:
+        key = x["array"]
+        check(arrays[x["build"]][key][int(x["position_1_based"]) - 1] == x["value"], x)
+    pairs = {}
+    for row in records:
+        build = row["build"]
+        timestamp = datetime.fromtimestamp(int(ota[build]["post_timestamp"]), timezone.utc)
+        check(timestamp.date().isoformat() == row["post_timestamp_UTC_date"], build)
+        key = row["lookup_property"]
+        check((build, lookups[build]["lookup_line"], key) in symbols, build)
+        model = {"ro.product.device": "degas", "ro.product.name": "degas_global"}[key]
+        a = arrays[build]
+        check(not set(a).intersection(overlays[build]), build)
+        platform = []
+        for part in ("cpu", "gpu"):
+            levels = [i for i, level in enumerate(("low", "middle", "high"), 1)
+                      if "mt6897" in a[f"{level}_device_{part}_list"]]
+            check(levels == [2], (build, part, levels))
+            platform.extend(levels)
+        names = a["white_list_device"]
+        values = a["white_list_device_level"]
+        check(len(names) == len(values) == len(set(names)) == int(row["device_count"]), build)
+        pairs[build] = list(zip(names, values))
+        index = str(names.index("degas") + 1) if "degas" in names else "-"
+        check(index == row["degas_position_1_based"], build)
+        fallback = f"v:1,c:{platform[0]},g:{platform[1]}"
+        override = dict(pairs[build]).get(model)
+        check((override or "-") == row["override"], build)
+        result = override or fallback
+        check(result == row["default_for_missing_key"], build)
+        print(build, key, model, fallback, "->", result)
+    before, after = pairs["OS1.0.8.0.UNEMIXM"], pairs["OS2.0.2.0.VNEMIXM"]
+    check(before[:20] == after[:20] and before[-1] == ("degas", "v:1,c:3,g:3")
+          and after[-1] == ("peridot", "v:1,c:2,g:2"), "pair 21")
+    ops = read(ROM, "payload-ops.tsv")
+    check(len(ops) == 345 and all(x["status"] == "match" for x in ops), "operation records")
+    files = read(ROM, "files.tsv")
+    for home in read(ROM, "bundled-launchers.tsv"):
+        check(any(x["build"] == home["build"] and x["path"].endswith("/MiuiHome.apk")
+                  and x["sha256"] == home["sha256"] for x in files), home)
+    print(f"{len(files)} file records, {len(ops)} recorded operation checks")
+
+
+def check_textures():
+    faq = read(TEXTURES, "faq.tsv")
+    check(len(faq) == 4 and len({x["image_sha256"] for x in faq}) == 1, "FAQ image")
+    for locale in ("vn", "global"):
+        pair = [x for x in faq if x["locale"] == locale]
+        check(len(pair) == 2 and pair[0]["normalized_text_sha256"] == pair[1]["normalized_text_sha256"], locale)
+    props = read(TEXTURES, "properties.tsv")
+    pairs = read(TEXTURES, "pairs.tsv")
+    check(len(pairs) == 6 and len({x["build"] for x in pairs}) == 6, "texture sample count")
+    for row in pairs:
+        build = row["build"]
+        values = {x["property"].removeprefix("persist.sys."): x["value"] for x in props if x["build"] == build}
+        pro = row["model"] == "14T Pro"
+        check(values.get("background_blur_supported") == ("true" if pro else None), build)
+        if pro:
+            check(values["background_blur_status_default"] == "false", build)
+        if build.startswith(("OS3.", "OS4.")):
+            for key in ("cpulevel", "gpulevel"):
+                check(values["computility." + key] == ("5" if pro else "4"), build)
+        if build.startswith("OS4."):
+            for key in ("cpulevel", "gpulevel", "devicelevel"):
+                check(values["computilityV2." + key] == ("3" if pro else "2"), build)
+    base = next(x for x in pairs if x["build"] == "OS1.0.8.0.UNEMIXM")
+    check(any(x["build"] == base["build"] and x["path"] == "/product/etc/build.prop"
+              and x["sha256"] == base["product_build_prop_sha256"] for x in read(ROM, "files.tsv")), base)
+    print("Three 14T vs Pro pairs and four FAQ records agree")
+
+
+def main():
+    check_launcher()
+    check_roms()
+    check_textures()
+    manifest = DATA / "SHA256SUMS"
+    paths = set()
+    for line in manifest.read_text().splitlines():
+        digest, name = line.split("  ", 1)
+        check(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, name)
+        paths.add(name)
+    expected = {p.relative_to(ROOT).as_posix() for folder in (DATA, ROOT / "reports")
+                for p in folder.rglob("*") if p.is_file() and p != manifest}
+    check(paths == expected, "Unexpected or missing files in manifest")
+    print(f"Verified {len(paths)} published data and report hashes")
+
+
+if __name__ == "__main__":
+    main()

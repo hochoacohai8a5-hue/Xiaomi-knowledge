@@ -1,0 +1,89 @@
+site	start	caller	version	field_candidate	load	offset
+0x9d4060	0x9d4014	DeviceLevelUtils.isLowLevelDeviceFromFolme	V0	cpu	0x9d4044	0xf
+0x9d408c	0x9d4014	DeviceLevelUtils.isLowLevelDeviceFromFolme	V0	gpu	0x9d4070	0x13
+0x9f3b34	0x9f36d0	ServiceDeliveryLayoutHostImpl.extraTrackParams	V0	Lite	0x9f3b1c	0x1f
+0xa20138	gap_0xa1fee4		V0	Lite	0xa20120	0x1f
+0xa2015c	gap_0xa1fee4		V0	Middle	0xa20144	0x23
+0xa5b158	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled	V2	property	0xa5b13c	0x13
+0xa6214c	0xa62124	DeviceLevelV2.level	V2	property	0xa62130	0x13
+0xa6f53c	0xa6f25c	TrackingComponentParams.buildMiuiWidgetParams	V0	Lite	0xa6f524	0x1f
+0xa716e0	0xa71690	DeviceLevelUtils.isLowLevelOrLiteDevice	V0	Lite	0xa716c8	0x1f
+0xa71704	0xa71690	DeviceLevelUtils.isLowLevelOrLiteDevice	V0	Middle	0xa716ec	0x23
+0xa7177c	0xa71724	DeviceLevelUtils._isLowRamDevice	V0	ram	0xa71754	0x17
+0xa718b0	0xa71888	DeviceLevelV0.level	V0	overall	0xa71894	0xb
+0xa7196c	0xa718c0	DeviceLevelUtils.isUseSimpleAnim	V0	cpu	0xa71950	0xf
+0xa71998	0xa718c0	DeviceLevelUtils.isUseSimpleAnim	V0	gpu	0xa7197c	0x13
+0xa7673c	0xa766f8	DeviceLevelUtils.isMiuiLiteDevice	V0	Lite	0xa76724	0x1f
+0xa76804	0xa767dc	DeviceLevelV0.gpuLevel	V0	gpu	0xa767e8	0x13
+0xa7683c	0xa76814	DeviceLevelV0.cpuLevel	V0	cpu	0xa76820	0xf
+0xa76a84	0xa76a60	DeviceLevelV0.isSceneSupportSimpleOpenClose	V0	simpleOpenClose	0xa76a6c	0x3f
+0xa7d814	0xa7d7ec	DeviceLevelV2.isHighOrAbove	V2	property	0xa7d7f8	0x13
+0xaacc3c	0xaacbf0	DeviceLevelUtils.isHighLevelDeviceFromFolme	V0	cpu	0xaacc20	0xf
+0xaacc68	0xaacbf0	DeviceLevelUtils.isHighLevelDeviceFromFolme	V0	gpu	0xaacc4c	0x13
+0xab5678	0xab53e0	TrackingComponentParams.buildMamlWidgetParams	V0	Lite	0xab5660	0x1f
+0xb7bc58	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	cpu	0xb7bc3c	0xf
+0xb7bc84	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	gpu	0xb7bc68	0x13
+0xb7c4a8	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	cpu	0xb7c48c	0xf
+0xb7c4d4	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	gpu	0xb7c4b8	0x13
+0xb7c660	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	cpu	0xb7c644	0xf
+0xb7c68c	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	gpu	0xb7c670	0x13
+0xb7c850	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	cpu	0xb7c834	0xf
+0xb7c87c	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	V0	gpu	0xb7c860	0x13
+0xbd2b38	0xbd29dc	MiuiWidgetUtil._calcIsMiuiWidgetSupport	V0	Lite	0xbd2b20	0x1f
+0xbd2b64	0xbd29dc	MiuiWidgetUtil._calcIsMiuiWidgetSupport	V0	Middle	0xbd2b4c	0x23
+0xbd2c34	0xbd2bfc	DeviceLevelV0.totalRam	V0	ram	0xbd2c0c	0x17
+0xc6509c	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	V0	cpu	0xc65080	0xf
+0xc650c8	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	V0	gpu	0xc650ac	0x13
+0xc652b4	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	V0	cpu	0xc65298	0xf
+0xc652e0	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	V0	gpu	0xc652c4	0x13
+0xdbdca0	0xdbdbf8	BigIconUtils.isSupportBigIcon	V0	Lite	0xdbdc88	0x1f
+0xdbdccc	0xdbdbf8	BigIconUtils.isSupportBigIcon	V0	Middle	0xdbdcb4	0x23
+0xf8c3a0	0xf8c324	UninstallAppHelper.getDeviceLevel	V0	cpu	0xf8c384	0xf
+0xf8c3cc	0xf8c324	UninstallAppHelper.getDeviceLevel	V0	gpu	0xf8c3b0	0x13
+0x10d26bc	0x10d2674	DeviceLevelUtils.isMiuiLiteV2	V0	Lite	0x10d26a4	0x1f
+0x10d27d0	0x10d2798	DeviceLevelV0.miuiLiteVersion	V0	LiteVersion	0x10d27a8	0x27
+0x1116bd0	0x1116684	FolderClingGetxController.onInit	V2	property	0x1116bb4	0x13
+0x113a484	0x113a44c	DeviceLevelV1.computilityLevelAbi	V1	ABI	0x113a45c	0x1f
+0x114b154	0x114b0fc	RecentsKeyBoardController._isSupportAnimInAT	V1	ABI	0x114b12c	0x1f
+0x14396ac	0x143964c	BlurCapabilityCheckerImpl._isBasicBlurSupported	V0	Lite	0x1439694	0x1f
+0x14396e4	0x143964c	BlurCapabilityCheckerImpl._isBasicBlurSupported	V0	cpu	0x14396c8	0xf
+0x1439710	0x143964c	BlurCapabilityCheckerImpl._isBasicBlurSupported	V0	gpu	0x14396f4	0x13
+0x146a950	0x146a794	WorkspaceGetxController.hideShortcutTitle	V0	cpu	0x146a934	0xf
+0x146a97c	0x146a794	WorkspaceGetxController.hideShortcutTitle	V0	gpu	0x146a960	0x13
+0x146b02c	0x146a794	WorkspaceGetxController.hideShortcutTitle	V0	cpu	0x146b010	0xf
+0x146b058	0x146a794	WorkspaceGetxController.hideShortcutTitle	V0	gpu	0x146b03c	0x13
+0x14d21a4	0x14d20e4	DeviceLevelUtils.isLowMemoryDevice	V0	Lite	0x14d218c	0x1f
+0x14d21d0	0x14d20e4	DeviceLevelUtils.isLowMemoryDevice	V0	Middle	0x14d21b8	0x23
+0x14d6790	0x14d6700	_TaskWidgetState._buildAltTabFocusWrapper	V1	ABI	0x14d6768	0x1f
+0x1548504	0x15484dc	DeviceLevelV2.isHigh	V2	property	0x15484e8	0x13
+0x1548558	0x1548530	DeviceLevelV2.isMidOrBelow	V2	property	0x154853c	0x13
+0x1592d74	0x1592cfc	_NavigationPreferenceWidgetState._buildSideSlideHoldPreference	V2	property	0x1592d58	0x13
+0x1598dbc	0x1598d4c	_FullscreenPreferenceWidgetState._buildSideSlideHoldPreference	V2	property	0x1598da0	0x13
+0x15a3c0c	gap_0x15a3670		V0	Lite	0x15a3bf4	0x1f
+0x15a3c38	gap_0x15a3670		V0	Middle	0x15a3c20	0x23
+0x172e810	0x172e794	StackIndicatorState._onActivityStateChanged	V2	property	0x172e7f4	0x13
+0x1837218	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	V0	cpu	0x18371fc	0xf
+0x1837244	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	V0	gpu	0x1837228	0x13
+0x1837384	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	V0	cpu	0x1837368	0xf
+0x18373b0	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	V0	gpu	0x1837394	0x13
+0x189a974	gap_0x189a8dc		V0	Lite	0x189a95c	0x1f
+0x189a9a0	gap_0x189a8dc		V0	Middle	0x189a988	0x23
+0x189c3a4	gap_0x189c0c4		V0	Lite	0x189c38c	0x1f
+0x189c3d0	gap_0x189c0c4		V0	Middle	0x189c3b8	0x23
+0x18c57ec	0x18c5798	AppState._isLowEndDevice	V2	property	0x18c57d0	0x13
+0x1a06170	0x1a06148	DeviceLevelV2.isUltra	V2	property	0x1a06154	0x13
+0x1a340bc	0x1a33de0	OverlayTransitionController.beginSfSlide	V2	property	0x1a340a0	0x13
+0x1a9216c	0x1a92144	DeviceLevelV1.isNormalOrAbove	V1	property	0x1a92150	0x13
+0x1a921f0	0x1a921c8	DeviceLevelV1.level	V1	property	0x1a921d4	0x13
+0x1b9f274	0x1b9f228	DeviceLevelUtils.shouldSnapshotDesktopWhenNoScaleAnim	V0	cpu	0x1b9f258	0xf
+0x1b9f2a0	0x1b9f228	DeviceLevelUtils.shouldSnapshotDesktopWhenNoScaleAnim	V0	gpu	0x1b9f284	0x13
+0x1ba0a74	gap_0x1ba0a2c		V2	property	0x1ba0a58	0x13
+0x1d08c50	0x1d08bf8	MiuiWidgetManager._refreshPickerBackgroundColor	V0	Lite	0x1d08c38	0x1f
+0x1d08c74	0x1d08bf8	MiuiWidgetManager._refreshPickerBackgroundColor	V0	Middle	0x1d08c5c	0x23
+0x1d21110	0x1d20e80	WidgetTracking._trackDailyAddedIfNeeded	V0	Lite	0x1d210f8	0x1f
+0x1e0ef58	0x1e0ef10	LiteFancyIconConfig._isLiteOrMiddleDevice	V0	Lite	0x1e0ef40	0x1f
+0x1e0ef84	0x1e0ef10	LiteFancyIconConfig._isLiteOrMiddleDevice	V0	Middle	0x1e0ef6c	0x23
+0x1e2ef48	0x1e2ee74	RecentsSuperellipseConfig._resolveEligibility	V0	Lite	0x1e2ef30	0x1f
+0x1e2efa4	0x1e2ee74	RecentsSuperellipseConfig._resolveEligibility	V0	cpu	0x1e2ef88	0xf
+0x1e2efd0	0x1e2ee74	RecentsSuperellipseConfig._resolveEligibility	V0	gpu	0x1e2efb4	0x13
+0x1ee27d8	0x1ee2420	_UnifiedShortcutsController._loadKeyShortcutSettings	V2	property	0x1ee27bc	0x13

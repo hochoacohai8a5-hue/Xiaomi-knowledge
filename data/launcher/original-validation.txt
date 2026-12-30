@@ -1,0 +1,11 @@
+4.39.14.8367 SHA-256 & dex count OK
+5.39.35.10841 SHA-256 & dex count OK
+5.39.40.11718 SHA-256 & dex count OK
+6.01.05.2408 SHA-256 & dex count OK
+7.50.06.2372 SHA-256 & dex count OK
+8.01.03.1383 SHA-256 & dex count OK
+D 1285 B and BL destinations OK
+Dart 10590 prior instruction mnemonics checked, mismatches 0 []
+R 163 B and BL destinations OK
+Rust 4377 prior instruction mnemonics checked, mismatches 0 []
+DEX 3143 line, owner, target, descriptor OK

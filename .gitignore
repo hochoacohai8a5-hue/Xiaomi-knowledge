@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+/work/
+/input/
+/raw/
+/nat/
+*.apk
+*.apks
+*.jar
+*.so
+*.dex
+*.img
+payload.bin
+*.log
+logcat*.txt
+capture*.txt

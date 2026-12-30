@@ -1,2 +1,48 @@
-# Xiaomi-knowledge
-This is a repo about share Xiaomi knowledge about Xiaomi's lifecycles, Xiaomi features, how Xiaomi categorizes its phones into tiers, features that some Xiaomi phones have but others don't, and much more
+# Xiaomi Knowledge
+
+Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This repository tracks how a device gets its software features, which components make those decisions, and how the rules change between releases.
+
+**Why can two Xiaomi 14T phones on the same firmware animate differently?** A valid CPU/GPU rating can survive an update. When the rating is missing, the firmware rebuilds it from platform tables and device exceptions. In the ten Global builds examined here, that reconstruction changes from `3/3` to `2/2` across the HyperOS 1 → 2 boundary. The [Xiaomi 14T case study](docs/devices/xiaomi-14t.md) shows the exact resource entries and the code paths that consume them.
+
+## Explore the research
+
+| Question | Where to start |
+| --- | --- |
+| What changed from Launcher 4.39 to 8.01? | [Version history, DEX comparison and the Dart/Rust transition](docs/launcher/README.md) |
+| Which condition affects a particular feature? | [146 searchable entries with method names and addresses](docs/launcher/catalog.md) |
+| How do `deviceLevelList`, Folme, Computility V1/V2 and Lite interact? | [Device classification and worked examples](docs/framework/device-levels.md) |
+| What happened to the `degas` exception? | [Ten Global OTA builds and three bundled Launchers](docs/devices/xiaomi-14t.md) |
+| Why does the Advanced textures FAQ disagree with the 14T? | [14T vs 14T Pro, Settings code and paired firmware](docs/devices/advanced-textures.md) |
+| How can I check a finding? | [Methods and reproduction](docs/methods.md) · [Data index](data/README.md) · [Sources](docs/sources.md) |
+
+## One phone, several decisions
+
+On the Xiaomi 14T Global `OS4.0.2.0.XNEMIXM`, the bundled Launcher is **8.01.03.348**. The separately studied **8.01.03.1383** has a different APK digest. Addresses and claims below retain their build context.
+
+| Layer | What the Global OTA shows | What it decides |
+| --- | --- | --- |
+| Legacy CPU/GPU | Missing-key default `v:1,c:2,g:2` | A starting point for legacy consumers. A saved value can differ. |
+| Computility V1 | CPU 4, GPU 4, version 2025 | The V1 property path returns 4. Each consumer chooses a threshold. |
+| Computility V2 | CPU 2, GPU 2, device 2, version 2026 | The device value falls below the stacked Recents threshold in 348. |
+| Settings | No background blur support declaration in six inspected property files | With a false runtime support flag, Settings removes the Advanced textures switch. |
+
+These are static findings. They do not establish the persistent state, frame rate or thermal behavior of a particular phone.
+
+## Check the evidence
+
+Run from the repository root with Python 3.11 or later. The first command needs no downloads, phone or third-party packages. The second is optional and uses local copies of the [six matching APKs](data/launcher/builds.tsv).
+
+```sh
+python3 tools/verify.py
+python3 tools/check_apks.py /path/to/apks
+```
+
+The [English catalog](data/launcher/gates.tsv) and [Vietnamese catalog](data/launcher/gates.vi.tsv) share IDs. For interactive filtering and simulations, download [the Vietnamese reports](reports/vi/README.md) and open the HTML files locally.
+
+## Evidence policy
+
+Record the model, codename, region, firmware, package version and source of each result. Separate a value shipped in an OTA from a value read on a running phone. Treat a community report as a lead until a second source or a reproducible observation establishes the mechanism.
+
+See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain firmware and APKs separately. This project is independent of Xiaomi.
+
+Research snapshot · 30 December 2026

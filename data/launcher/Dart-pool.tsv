@@ -1,0 +1,85 @@
+offset_x27	ref	value
+0x66b0	215405	raw unboxed 500000 (timer)
+0x82b8	64792	task_stack_view_layout_style
+0x8460	-9218418077264668262	double? 0.95
+0x8900	214241	global
+0x8948	213956	unknown=-1
+0x8950	214339	secure
+0x8d10	51199	recents_blur_v2_enabled
+0x8d58	214242	secure
+0x8d60	14331	miui_home_recents_blur_mode
+0x8d98	41279	pipa
+0x8da0	85007	dizi
+0x8da8	18151	ruan
+0x8dc8	213945	unknown=-1
+0x8dd8	5798	support_dynamic_island_middle
+0x8df0	3898	support_dynamic_island_blur
+0x8df8	90063	support_dynamic_island
+0x8e00	31920	support_status_bar_follow
+0x8e08	84697	support_element
+0x8e10	204521	['c8c8baf7151457f272e578a779d93290']
+0x8e18	204520	['polaris', 'dipper', 'equuleus', 'perseus', 'ursa', 'monet', 'monetin', 'vangogh', 'cezanne', 'atom', 'bomb', 'duchamp', 'yuechu', 'peridot']
+0x8ee8	214344	unknown
+0x8ef0	214343	ultra
+0x8ef8	214342	high
+0x8f00	214341	normal
+0x9db0	-9188604247731475579	double? 0.01
+0xdf50	204519	['4bb6777bb903cae3166e826932f7fe94', 'be8c477aab1c04b4a9b7640633f62bee', '74c9687238a05332b9c4e1129340f281', '06cfcadd99933d42bf1f7ba542f799b9', '9c6713ee9b81fc23f9c2ed117f44a471', '533c5ba8368075db8f6ef201546bd71a', 'cd13b6a6af66fb774faa589a9d18f906']
+0xdf58	213946	low=0
+0xe438	213957	low=1
+0x1f188	-9206258358270767923	double? 0.15
+0x23b18	-9217066997376457114	double? 0.8
+0x278d8	213649	stacked
+0x292c8	-9209140662032285041	double? 0.23
+0x2a128	-9219093617208773837	double? 1.05
+0x2a130	-9217607429331741573	double? 0.86
+0x2b5f0	214080	OPEN_FROM_HOME
+0x2b608	214079	CLOSE_TO_HOME
+0x2cee0	-9218237933279573443	double? 0.93
+0x2d840	8251	background_blur_enable
+0x2d848	51888	material_style
+0x3ad70	214240	system (inferred)
+0x3ae68	43104	miui_home_animation_rate
+0x473d8	45104	bd9059497b4af2bb913a8522747af2de
+0x47598	214015	eligible
+0x476a8	214014	notV2Low
+0x476b0	214013	unsupportedAnimType
+0x476b8	214012	notNoSource
+0x50da8	206838	['malachite', 'amethyst']
+0x50dc0	213949	unknown=0
+0x54cf8	213651	horizontal
+0x54d48	213650	vertical
+0x60f58	16928	ro.product.device
+0x60fd8	18444	550a6aee24871befa055ffd52f92eba9
+0x60fe0	5218	1cacf8ccb61cb3325bf40e6ecbe919e3
+0x61010	204611	['diting', 'plato']
+0x61018	204610	['tier1', 'tier2']
+0x61020	204609	['tier1_5', 'tier2']
+0x61028	204608	['tier3']
+0x61030	204607	['mx_telcel', 'lm_cr']
+0x61038	204606	['tier1']
+0x611c0	213948	middle=1
+0x611c8	213947	high=2
+0x61230	213955	low=1
+0x61238	213954	midLow=2
+0x61240	213953	subMid=3
+0x61248	213952	normal=4
+0x61250	213951	high=5
+0x61258	213950	ultra=6
+0x61280	213960	mid=2
+0x61288	213958	high=3
+0x61290	213959	ultra=4
+0x612b8	208364	['sapphire', 'gale', 'gust', 'tapas', 'sea', 'ocean', 'aristotle', 'emerald', 'blue', 'fire', 'heat', 'lake', 'garnet', 'moon', 'tides', 'rothko', 'degas', 'malachite', 'amethyst', 'obsidian', 'tanzanite', 'dada', 'creek', 'dew', 'goya', 'klimt', 'charoite', 'spinel', 'lapis', 'nezha', 'pudding', 'arctic', 'ruby', 'rubypro', 'rubyplus', 'zircon', 'gold', 'iron', 'beryl', 'citrine', 'spring', 'pond', 'serenity', 'air', 'atmos', 'chagall', 'warhol']
+0x612c0	208363	['lake', 'pond', 'gale', 'gust', 'air', 'atmos', 'blue', 'serenity', 'sea', 'ocean', 'aristotle', 'ruby', 'rubypro', 'rubyplus', 'fire', 'heat', 'tapas', 'rothko', 'degas', 'garnet', 'zircon', 'gold', 'iron', 'moon', 'tides', 'emerald', 'sapphire', 'goya', 'klimt', 'malachite', 'amethyst', 'beryl', 'citrine', 'spring', 'creek', 'dada', 'obsidian', 'tanzanite', 'nezha', 'tornado', 'dew', 'lapis', 'flourite', 'kunzite', 'arctic', 'pudding', 'charoite', 'spinel', 'chagall', 'warhol']
+0x61398	208366	['taiko_r', 'koto_r', 'suona']
+0x613a8	208365	['steppe_d_in']
+0x61410	38624	low_memory_remove_minus_screen
+0x65178	215447	raw unboxed 4000000 (timer)
+0x7e9d8	214700	rate15Hz
+0x7e9e8	214699	rate120Hz
+0x7ec00	11322	persist.sys.background_blur_supported
+0xba1d8	204586	['charoite', 'creek']
+0xd2020	204570	['pipa', 'dizi', 'ruan']
+0xe2320	204577	['yunluo', 'pipa', 'xun', 'dizi', 'ruan']
+0x101b28	41678	cannong
+0x101b30	204581	['dandelion', 'angelica', 'angelican', 'cattail', 'angelicain']

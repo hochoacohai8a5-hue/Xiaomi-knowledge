@@ -1,0 +1,312 @@
+lib	addr	size	name	direct_sites
+D	0x954600	172	DeviceConfig.isScreenOrientationLandscape	42
+D	0x95b650	44	DeviceModelChecker._instance	0
+D	0x96bebc	52	DeviceConfig.isInPhoneFormFactor	10
+D	0x96feac	160	DeviceConfig.isInFoldDeviceLargeScreenMode	175
+D	0x9730cc	36	DeviceConfig.isHomeRotatable	48
+D	0x99bbdc	320	DeviceConfig.isPadSafe	16
+D	0x9ae0ac	80	DeviceConfig.isQ18InnerLandscape	38
+D	0x9b4a4c	144	BlurUtilities.isBlurSupported	96
+D	0x9c0364	188	DeviceConfig.isInvalidateCellPosition	3
+D	0x9c58f8	84	DeviceConfig.isDenseLayout	3
+D	0x9c6ac8	88	DeviceConfig.isQ18InnerPortrait	18
+D	0x9c772c	124	FolderIconGetxController.shouldUseAnimBlur	1
+D	0x9c77a8	128	BlurUtilities.isFolderBlurSupported	3
+D	0x9c7828	160	DeviceConfig.isUseDefaultFolderIcon	5
+D	0x9d2c50	36	DeviceModelChecker._is	66
+D	0x9d4014	168	DeviceLevelUtils.isLowLevelDeviceFromFolme	11
+D	0x9d40bc	72	DeviceLevelV0._check	69
+D	0x9d4104	84	DeviceLevelV0._instance	0
+D	0x9f8118	56	DeviceModelChecker.isSmallPad	1
+D	0x9f8150	36	DeviceModelChecker.isP88	1
+D	0x9f8174	36	DeviceModelChecker.isO88	1
+D	0x9ff8a8	60	DeviceConfig.isInFoldLargeScreen	6
+D	0xa325c8	40	DeviceConfig.isPhone	26
+D	0xa57440	72	DeviceConfig.isBlockedOnQ18FoldOuter	6
+D	0xa57488	192	DeviceConfig.isQ18BlockedPackage	3
+D	0xa57548	60	DeviceConfig.isQ18OuterScreen	16
+D	0xa5b110	108	LandscapeRotationUtils.isLandscapeAppRotationEnabled	11
+D	0xa5b17c	72	DeviceLevelV2._check	14
+D	0xa5b1c4	60	DeviceLevelV2._instance	0
+D	0xa620ec	56	DeviceLevelV2.isLow	1
+D	0xa62124	56	DeviceLevelV2.level	1
+D	0xa6aed0	108	SfAnimAgent.isSfAnimSupported	1
+D	0xa71660	48	StateManager.enableMultiWindowElement	1
+D	0xa71690	148	DeviceLevelUtils.isLowLevelOrLiteDevice	8
+D	0xa71724	152	DeviceLevelUtils._isLowRamDevice	1
+D	0xa717bc	148	DeviceLevelUtils.isLowLevelDevice	2
+D	0xa71850	56	DeviceLevelV0.isLow	1
+D	0xa71888	56	DeviceLevelV0.level	1
+D	0xa718c0	332	DeviceLevelUtils.isUseSimpleAnim	26
+D	0xa762a8	24	ApplicationConfig.isRecentsTaskSupportBlurV2	0
+D	0xa765c0	312	ApplicationConfig._checkIsRecentsTaskSupportBlurV2	3
+D	0xa766f8	84	DeviceLevelUtils.isMiuiLiteDevice	1
+D	0xa7674c	44	DeviceLevelUtils.isMiddleLevelDeviceFromFolme	1
+D	0xa76778	100	DeviceLevelUtils._deviceLevelFromFolme	1
+D	0xa767dc	56	DeviceLevelV0.gpuLevel	1
+D	0xa76814	56	DeviceLevelV0.cpuLevel	1
+D	0xa76a24	60	DeviceLevelUtils.isUseSimpleOpenCloseAnim	26
+D	0xa76a60	52	DeviceLevelV0.isSceneSupportSimpleOpenClose	1
+D	0xa76aec	136	ApplicationConfig.getSupportHomeBlur	1
+D	0xa771e8	152	SearchApplicationInfo.isAdvanceDevice	3
+D	0xa77280	80	SearchApplicationInfo.isHighLevelDevice	1
+D	0xa785c8	36	DeviceModelChecker.isN3	1
+D	0xa785ec	36	DeviceModelChecker.isN2	1
+D	0xa78610	36	DeviceModelChecker.isO3	1
+D	0xa78634	36	DeviceModelChecker.isO2	1
+D	0xa79c48	124	getDeviceLevel	1
+D	0xa79ec0	108	getCompUtilityVersion	1
+D	0xa7a08c	108	getCompUtilityLevel	2
+D	0xa7a460	84	ApplicationConfig.isPASupportStackWidget	1
+D	0xa7d060	108	DeviceConfig.isJPOperator	13
+D	0xa7d764	136	DeviceConfig.supportsStackStyle	3
+D	0xa7d7ec	76	DeviceLevelV2.isHighOrAbove	1
+D	0xa7df94	60	BlurUtilities.isThreeLayerBlurSupported	46
+D	0xa7dfd0	412	BlurUtilities._isNotSupportBlurDevice	1
+D	0xa7e718	80	DeviceLevelUtils.isLowAnimationRate	1
+D	0xa7e768	80	DeviceLevelUtils.isHighAnimationRate	1
+D	0xa8bf80	264	DeviceConfig.isAsymmetricCornerRadius	17
+D	0xaa1c9c	80	DeviceLevelUtils.isMiddleAnimationRate	1
+D	0xaacb70	128	BlurUtilities.isShouldWindowBlur	4
+D	0xaacbf0	168	DeviceLevelUtils.isHighLevelDeviceFromFolme	12
+D	0xadbe5c	64	BlurUtilities.isMamlBlurSupported	4
+D	0xadbe9c	232	BlurUtilities.isWidgetMaterialActive	4
+D	0xade098	268	DeviceConfig.isFoldMetricsTrusted	4
+D	0xb0a340	8	DeviceLevelUtil._miuiLiteVersion	0
+D	0xb5f0e4	16	DeviceConfig.checkSearchBarSupport	1
+D	0xb62f34	128	DeviceConfig.isFoldScreenSizeTrusted	2
+D	0xb8f60c	24	DeviceLevelUtils.ensureAnimationRateInitialized	0
+D	0xbd29dc	544	MiuiWidgetUtil._calcIsMiuiWidgetSupport	1
+D	0xbd2bfc	88	DeviceLevelV0.totalRam	1
+D	0xbd2c54	84	DeviceConfig.isSupportMIUIWidget	1
+D	0xc24668	28	DeviceConfig.isNewIcons	5
+D	0xc2fcc0	88	BlurUtilities.isGlassMaterialSupported	47
+D	0xc2fd18	140	BlurUtilities.isHyperMaterialSupported	4
+D	0xc732ec	172	BlurUtilities.isAnyMaterialActive	4
+D	0xda972c	88	BlurUtilities.isMaterialDisabled	10
+D	0xdaed40	160	DeviceConfig.isInFoldDeviceSmallScreenMode	14
+D	0xdbdbf8	392	BigIconUtils.isSupportBigIcon	2
+D	0xdbdd80	56	DeviceModelChecker.isM19Series	1
+D	0xdbddb8	36	DeviceModelChecker.isM19Sky	1
+D	0xdbdddc	36	DeviceModelChecker.isM19River	1
+D	0xde43e8	88	AppWidgetHostViewState._isBlurActive	2
+D	0xf8c324	228	UninstallAppHelper.getDeviceLevel	1
+D	0xf9ad10	108	DeviceConfig.isDarkMode	19
+D	0x1000d1c	388	DeviceConfig.isLightBgForStatusBar	3
+D	0x1001488	44	DevicePerformanceManager._instance	0
+D	0x1001dac	460	UnlockAnimGetxController.shouldShowUserPresentAnimation	2
+D	0x1002510	40	DeviceLevelUtils.isLowLevelOrLiteDeviceOrSpecialDevice	8
+D	0x1002538	104	DeviceLevelUtils.isSpecialDeviceUsingLowLevelAnim	1
+D	0x10025a0	116	UnlockAnimGetxController.shouldShowAlphaAnimation	4
+D	0x109cc10	64	PreStartRecentsManager.isInPreStart	1
+D	0x10b5580	76	AssistantTransitionController.isScrollBlur	6
+D	0x10c3e98	44	DeviceConfig.isLargeScreenMode	1
+D	0x10c4c48	236	DeviceConfig.isLeftRightSplitMode	4
+D	0x10ce68c	148	DeviceConfig.isLeftRightSplitLayoutForSinglePop	3
+D	0x10d2654	32	RecentsAndFSGestureUtils.isSupportQuickSwitchGesture	0
+D	0x10d2674	292	DeviceLevelUtils.isMiuiLiteV2	5
+D	0x10d2798	88	DeviceLevelV0.miuiLiteVersion	1
+D	0x1105d84	108	DesktopWallpaperApi.isSupportBlurWallpaper	1
+D	0x110a34c	204	BlurViewsSceneAnimator._shouldSkipHomeBlurByRecents	10
+D	0x110bc68	60	ShortcutMenuHelper.isShowingWithBlur	1
+D	0x1114474	52	DeviceConfig.isQ18InnerScreen	6
+D	0x1123114	184	LiteFancyIconConfig.shouldUseMamlIcon	2
+D	0x1125794	24	LiteFancyIconConfig._instance	0
+D	0x11394f8	112	DeviceLevelUtils.shouldUseAppToRecentsTransition	4
+D	0x113a44c	88	DeviceLevelV1.computilityLevelAbi	1
+D	0x113a4a4	72	DeviceLevelV1._check	5
+D	0x113a4ec	60	DeviceLevelV1._instance	0
+D	0x114b0fc	132	RecentsKeyBoardController._isSupportAnimInAT	1
+D	0x1262d18	100	RecentsSuperellipseConfig.isEnabledForRadius	3
+D	0x1262d7c	184	RecentsSuperellipseConfig.isEnabled	3
+D	0x127b2e8	48	DeviceConfig.supportShowDockBackground	1
+D	0x1427ae8	104	GestureModeBaseWidgetState.isSupportHorizontalGesture	1
+D	0x1439478	468	BlurCapabilityCheckerImpl.computeMode	2
+D	0x143964c	352	BlurCapabilityCheckerImpl._isBasicBlurSupported	1
+D	0x143e318	128	ShortcutMenuHelper.isDragContainerBlurred	1
+D	0x14caaf4	32	Utilities.canLockTaskView	8
+D	0x14d1f6c	376	RecentsViewController.canShowTaskMenu	1
+D	0x14d20e4	272	DeviceLevelUtils.isLowMemoryDevice	1
+D	0x14d21f4	36	DeviceModelChecker.isCannong	1
+D	0x14de8c0	84	RecentsSuperellipseConfig.isEnabledFor	3
+D	0x14e1a54	48	RecentsSuperellipseConfig.supportsCornerMask	0
+D	0x14f3980	92	DeviceInfo.isMaterialEffectivelyEnabled	15
+D	0x14f3c08	160	ShortcutMenuAnimationFolmeState._isLowDevice	0
+D	0x1525224	88	BlurUtilities.isClassicMaterialSupported	2
+D	0x15484dc	84	DeviceLevelV2.isHigh	1
+D	0x1548530	76	DeviceLevelV2.isMidOrBelow	1
+D	0x1566278	96	DeviceModelChecker.isO84RLowRam	3
+D	0x15662d8	36	DeviceModelChecker.isO84XR	1
+D	0x15662fc	36	DeviceModelChecker.isO84R	1
+D	0x15f6b10	184	DeviceInfo.isLowEndDeviceSync	3
+D	0x15fb2a8	44	SearchBarDecorationConfig.isHighPerformance	1
+D	0x15fc5b8	60	SearchBarDecorationConfig.shouldUseAdvancedMaterial	1
+D	0x16c1a28	140	WidgetManagerUtils.enableEditPageBlur	3
+D	0x1732e54	44	_ExpandedLayerContentState._shouldUseWallpaperBlur	1
+D	0x1765c90	84	DeviceConfig.isAppVaultSupportSettingConsistency	1
+D	0x17aa680	364	LandscapeRotationUtils.isPendingPreStartupEnabled	1
+D	0x17aa940	112	AppLauncherHelper.shouldSkipPreStartupForDock	1
+D	0x17aa9b0	860	PreStartupUtils.isSupportPreStartup	2
+D	0x17aad0c	196	RemoteAnimationManager.isPreStartupSupport	1
+D	0x17aadd0	152	WindowTransitionAgentImpl.isPreStartUpSupport	1
+D	0x17ab294	96	AppIconRemoteClick.shouldSkipPreStartupForRecentsDockLaunch	1
+D	0x17caec8	56	DeviceModelChecker.isSmoothCornerFolderDevice	1
+D	0x17caf00	36	DeviceModelChecker.isP16	1
+D	0x17caf24	36	DeviceModelChecker.isHongkong	1
+D	0x18028b4	48	ThumbnailCropper.supportsTextureBlur	0
+D	0x1821cc4	296	BlurUtilities.isGlassEditDimVisible	1
+D	0x18c5798	136	AppState._isLowEndDevice	9
+D	0x18e1fb8	116	DeviceConfig.supportAssistant	3
+D	0x1923218	60	GlobalHotseatWindowManager.isFloatingDockDisabled	1
+D	0x196a3e0	756	SfAppOnlyEligibility.selectValidAppSurface	1
+D	0x1a06148	84	DeviceLevelV2.isUltra	1
+D	0x1a33d00	76	AssistantTransitionController.isBlackBlur	3
+D	0x1a5d7b0	56	DeviceConfig.isOrangeDevice	1
+D	0x1a5d7e8	68	DeviceConfig.isCotaOrangeDevice	1
+D	0x1a5d82c	96	DeviceConfig.isOrangeBuild	1
+D	0x1a67884	144	DeviceLevelController.printInfo	1
+D	0x1a67914	556	DeviceLevelV0.printInfo	1
+D	0x1a67b40	260	DeviceLevelV1.printInfo	1
+D	0x1a67c44	260	DeviceLevelV2.printInfo	1
+D	0x1a67d48	328	DeviceModelChecker.printInfo	1
+D	0x1a67e90	32	DeviceLevelController._instance	0
+D	0x1a67f50	104	DeviceLevelUtils.qcomRemoveDevices	0
+D	0x1a67fb8	440	DeviceLevelUtil._getMinLevel	1
+D	0x1a68170	108	deviceLevelIsSceneSupportSimpleOpenClose	1
+D	0x1a68330	108	deviceLevelForAnimation	1
+D	0x1a684fc	108	deviceLevelV0MiuiMiddleVersion	1
+D	0x1a686c8	108	deviceLevelV0MiuiLiteVersion	1
+D	0x1a68894	108	deviceLevelV0IsMiuiMiddleVersion	1
+D	0x1a68a54	108	deviceLevelV0IsMiuiLiteVersion	1
+D	0x1a68c14	108	deviceLevelV0TotalRam	1
+D	0x1a68de0	108	deviceLevelV0GpuLevel	1
+D	0x1a68fac	108	deviceLevelV0CpuLevel	1
+D	0x1a69178	108	deviceLevelV0Level	1
+D	0x1a69344	108	deviceLevelV1ComputilityLevel	1
+D	0x1a69510	108	deviceLevelV1ComputilityVersion	1
+D	0x1a696dc	108	deviceLevelV1Level	1
+D	0x1a698a8	108	deviceLevelV1Version	1
+D	0x1a69a74	108	deviceLevelV2ComputilityLevel	1
+D	0x1a69c40	108	deviceLevelV2ComputilityVersion	1
+D	0x1a69e0c	108	deviceLevelV2Level	1
+D	0x1a69fd8	108	deviceLevelV2Version	1
+D	0x1a6a3a8	108	getTotalRam	1
+D	0x1a72574	296	DevicePerformanceManager.isHighEndDevice	1
+D	0x1a92084	192	DeviceLevelUtils.useWallpaperAnim	4
+D	0x1a92144	76	DeviceLevelV1.isNormalOrAbove	1
+D	0x1a92190	56	DeviceLevelV1.isUnknown	1
+D	0x1a921c8	56	DeviceLevelV1.level	1
+D	0x1b56f78	312	GestureEventSequencer.canPreStart	1
+D	0x1b9f228	172	DeviceLevelUtils.shouldSnapshotDesktopWhenNoScaleAnim	1
+D	0x1b9f4e0	3492	SfAnimDelegate.canUseSfMode	1
+D	0x1ba0284	112	SfAppOnlyEligibility.allowTranslucentFor	1
+D	0x1ba0974	184	SfAppOnlyEligibility.evaluate	1
+D	0x1ba108c	2568	LandscapeRotationUtils.isHeroRotationAnimationEnabled	1
+D	0x1bb950c	416	AssistantWidgetCompatGlobal.isSupportMIUIWidget	0
+D	0x1bd039c	88	SfAnimStrategy.isSfAnimActive	0
+D	0x1cc6bd4	212	DeviceSmartHubUtil.isSmartHubLite	4
+D	0x1cc6ca8	176	DeviceSmartHubUtil.isSmartHubLiteV2	1
+D	0x1cc6d58	440	DeviceSmartHubUtil._getDeviceLevel	2
+D	0x1cc6f98	176	DeviceSmartHubUtil.isSmartHubLiteV1	1
+D	0x1cc7880	144	DeviceSmartHubUtil.isHandoffServiceAvailable	2
+D	0x1cca3b8	76	SearchApplicationInfo.setCpuLevel	1
+D	0x1cca404	60	SearchApplicationInfo.setDeviceLevelFromFolmeVersion5	1
+D	0x1cfa1c4	992	DeviceConfig.isInPaneMode	8
+D	0x1d0e0e0	456	DeviceLevelUtils.ensureAnimationRateInitialized	1
+D	0x1d0e2a8	144	DeviceLevelUtils.getDefaultAnimationRate	1
+D	0x1ded088	164	DeviceConfig._isLauncherEntrypoint	3
+D	0x1dfc470	72	DeviceConfig.isGlobalSearchEnable	1
+D	0x1dfd2e8	112	BlurUtilities.isWidgetBlurSupported	1
+D	0x1dfd358	32	BlurUtilities._isBetaOs	1
+D	0x1e026dc	996	DeviceConfig.isWCGEnabled	1
+D	0x1e0ab94	468	DeviceConfig.isHideWallpaperEffectBtn	2
+D	0x1e0ae84	272	WallpaperUtils.isSupportBlurWallpaper	1
+D	0x1e0ef10	216	LiteFancyIconConfig._isLiteOrMiddleDevice	3
+D	0x1e2ee74	736	RecentsSuperellipseConfig._resolveEligibility	1
+D	0x1e8526c	172	DeviceConfig.isScreenPinningEnabled	1
+D	0x1ed8c2c	132	DeviceConfig._isAnyFolderBgValid	4
+D	0x1ed8cb0	228	DeviceConfig._isFolderBgValid	2
+D	0x1ed8ecc	164	DeviceConfig._isSettingsEntrypoint	1
+D	0x1edca90	192	DeviceConfig.isQ18	5
+D	0x1edcb50	108	DeviceConfig.isFoldM18	1
+D	0x1edcbbc	108	DeviceConfig.isFoldN18	1
+D	0x1edfb08	952	DeviceConfig.isNeedRemoveEasyMode	1
+D	0x1edfec0	184	DeviceConfig._isLowMemoryMachine	1
+D	0x1edff78	320	DeviceConfig._isDefaultHomePoco	1
+D	0x1ee3d50	480	MiShortcutUtils.isSecurityCenterSupportSideSlideHold	1
+D	0x1eecb54	112	_ServiceDeliveryCardState._isSupportBlur	1
+D	0x1f34d08	176	DeviceConfig.isUltraModel	3
+D	0x1f5a2ec	80	DeviceLevelUtils.initNeedMamlProgressIcon	1
+D	0x1f5a33c	60	DeviceLevelUtils.needMamlProgressIcon	1
+D	0x1f5a378	108	DeviceLevelUtils.supportDownloadAnimationDevice	1
+D	0x1f5ab84	96	DeviceLevelUtil.init	1
+D	0x1f5abe4	100	DeviceLevelUtil._isLiteV1StockPlus	1
+D	0x1f5ac8c	636	DeviceLevelUtil._getMiuiMiddleVersion	1
+D	0x1f5af08	676	DeviceLevelUtil._getMiuiLiteVersion	1
+D	0x1f5b1ac	664	DeviceLevelUtil._getDeviceLevel	1
+D	0x1f5b444	284	DeviceLevelController.initialize	1
+D	0x1f5b560	932	DeviceLevelV0.initialize	1
+D	0x1f5b904	632	DeviceLevelV1.initialize	1
+D	0x1f5bb7c	592	DeviceLevelV2.initialize	1
+D	0x1f5c578	1892	DeviceModelChecker.initialize	1
+D	0x1f6201c	296	DevicePerformanceManager.initialize	1
+D	0x1f879cc	72	SfAppOnlyEligibility._readV2LevelSafely	1
+R	0x5294c0	72	<std::sync::once_lock::OnceLock<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>>::initialize::<<std::sync::once_lock::OnceLock<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>>::get_or_init<<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>::global::{closure#0}>::{closure#0}, !>	20
+R	0x529994	56	<std::sync::once_lock::OnceLock<bool>>::initialize::<<std::sync::once_lock::OnceLock<bool>>::get_or_init<<app_launcher::launcher::utils::personal_assistant_utils::PersonalAssistantUtils>::is_low_memory_remove_minus_screen::{closure#0}>::{closure#0}, !>	1
+R	0x5394c0	76	<once_cell::imp::OnceCell<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::initialize::<<once_cell::sync::OnceCell<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::get_or_init<<once_cell::sync::Lazy<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::force::{closure#0}>::{closure#0}, <once_cell::sync::OnceCell<_>>::get_or_init::Void>	20
+R	0x53950c	76	<once_cell::imp::OnceCell<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::initialize::<<once_cell::sync::OnceCell<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::get_or_init<<once_cell::sync::Lazy<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::force::{closure#0}>::{closure#0}, <once_cell::sync::OnceCell<_>>::get_or_init::Void>	6
+R	0x539558	76	<once_cell::imp::OnceCell<app_launcher::launcher::utils::device_level::v2::DeviceLevelV2>>::initialize::<<once_cell::sync::OnceCell<app_launcher::launcher::utils::device_level::v2::DeviceLevelV2>>::get_or_init<<once_cell::sync::Lazy<app_launcher::launcher::utils::device_level::v2::DeviceLevelV2>>::force::{closure#0}>::{closure#0}, <once_cell::sync::OnceCell<_>>::get_or_init::Void>	6
+R	0x5dd0ac	96	core::ptr::drop_glue::<app_launcher::frb_generated::MoiArc<flutter_rust_bridge::rust_auto_opaque::inner::RustAutoOpaqueInner<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>>	3
+R	0x5fe1a4	148	app_launcher::frb_generated::transform_result_sse::<hyper_api::device_utils::device_level_utils::DeviceLevelEnum, ()>	2
+R	0x68924c	392	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>>::initialize<<std::sync::once_lock::OnceLock<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>>::get_or_init<<app_launcher::recents::sf_anim::sf_anim_sc_manager::SfAnimScManager>::global::{closure#0}>::{closure#0}, !>::{closure#0}>::{closure#0}	0
+R	0x68b038	996	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<bool>>::initialize<<std::sync::once_lock::OnceLock<bool>>::get_or_init<<app_launcher::launcher::utils::personal_assistant_utils::PersonalAssistantUtils>::is_low_memory_remove_minus_screen::{closure#0}>::{closure#0}, !>::{closure#0}>::{closure#0}	1
+R	0x697d78	120	<once_cell::imp::OnceCell<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::initialize::<<once_cell::sync::OnceCell<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::get_or_init<<once_cell::sync::Lazy<app_launcher::launcher::utils::device_level::v0::DeviceLevelV0>>::force::{closure#0}>::{closure#0}, <once_cell::sync::OnceCell<_>>::get_or_init::Void>::{closure#0}	0
+R	0x697df0	120	<once_cell::imp::OnceCell<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::initialize::<<once_cell::sync::OnceCell<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::get_or_init<<once_cell::sync::Lazy<app_launcher::launcher::utils::device_level::v1::DeviceLevelV1>>::force::{closure#0}>::{closure#0}, <once_cell::sync::OnceCell<_>>::get_or_init::Void>::{closure#0}	0
+R	0x702904	40	<<std::sync::once::Once>::call_once_force<<std::sync::once_lock::OnceLock<bool>>::initialize<<std::sync::once_lock::OnceLock<bool>>::get_or_init<<app_launcher::launcher::utils::personal_assistant_utils::PersonalAssistantUtils>::is_low_memory_remove_minus_screen::{closure#0}>::{closure#0}, !>::{closure#0}>::{closure#0} as core::ops::function::FnOnce<(&std::sync::once::OnceState,)>>::call_once::{shim:vtable#0}	0
+R	0x73e6a0	280	<app_launcher::launcher::utils::device_utils::DeviceUtils>::is_use_simple_open_close_anim	4
+R	0x73e7b8	164	<app_launcher::launcher::utils::device_utils::DeviceUtils>::is_low_middle_lite_level_device	3
+R	0x740d50	68	<app_launcher::launcher::utils::device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	7
+R	0x7a4400	776	<app_launcher::recents::systemui_shared::transition::window_transion_manager::WindowTransitionManager>::is_support_fast_launch	2
+R	0x84ff24	108	<alloc::sync::Arc<flutter_rust_bridge::rust_auto_opaque::inner::RustAutoOpaqueInner<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>>::drop_slow	2
+R	0x857068	764	<app_launcher::frb_generated::MoiArc<flutter_rust_bridge::rust_auto_opaque::inner::RustAutoOpaqueInner<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>>::decrement_strong_count	2
+R	0x93e184	1120	app_launcher::frb_generated::wire__crate__api__recents__sf_anim_agent__SfAnimAgent_is_sf_anim_supported_impl	1
+R	0x9d6e68	212	app_launcher::launcher::components::provider::settings_search_provider::is_recents_task_support_blur_v2	2
+R	0xa15068	44	<app_launcher::launcher::utils::device_level::v1::LevelV1 as core::fmt::Debug>::fmt	0
+R	0xa1a4fc	48	<&app_launcher::launcher::utils::device_level::v0::LevelV0 as core::fmt::Debug>::fmt	0
+R	0xa1a52c	48	<&app_launcher::launcher::utils::device_level::v2::LevelV2 as core::fmt::Debug>::fmt	0
+R	0xa1bd7c	468	<flutter_rust_bridge::rust_opaque::RustOpaqueBase<flutter_rust_bridge::rust_auto_opaque::inner::RustAutoOpaqueInner<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>, app_launcher::frb_generated::MoiArc<flutter_rust_bridge::rust_auto_opaque::inner::RustAutoOpaqueInner<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>> as app_launcher::frb_generated::SseDecode>::sse_decode	2
+R	0xa4acf4	64	<app_launcher::launcher::utils::device_level::v0::LevelV0 as core::fmt::Display>::fmt	0
+R	0xa4ad34	64	<app_launcher::launcher::utils::device_level::v2::LevelV2 as core::fmt::Display>::fmt	0
+R	0xa58bd4	52	<hyper_api::device_utils::device_level_utils::DeviceLevelEnum as core::fmt::Debug>::fmt	0
+R	0xa6d0cc	488	<app_launcher::launcher::utils::device_level::v0::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once	0
+R	0xa6d2b4	420	<app_launcher::launcher::utils::device_level::v1::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once	0
+R	0xa6d458	348	<app_launcher::launcher::utils::device_level::v2::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once	0
+R	0xbb8f34	72	<std::sync::once_lock::OnceLock<std::collections::hash::map::HashMap<i32, hyper_api::device_utils::device_level_utils::DeviceLevel>>>::initialize::<<std::sync::once_lock::OnceLock<std::collections::hash::map::HashMap<i32, hyper_api::device_utils::device_level_utils::DeviceLevel>>>::get_or_init<hyper_api::device_utils::device_level_utils::get_device_level_map::{closure#0}>::{closure#0}, !>	1
+R	0xbba2b4	1216	hyper_api::device_utils::device_level_utils::judge_legal_string	2
+R	0xbba774	216	hyper_api::device_utils::device_level_utils::get_platform_list_id	8
+R	0xbba84c	596	hyper_api::device_utils::device_level_utils::get_platform_list	8
+R	0xbbaaa0	1140	<hashbrown::raw::RawTable<(i32, hyper_api::device_utils::device_level_utils::DeviceLevel)>>::reserve_rehash::<hashbrown::map::make_hasher<i32, hyper_api::device_utils::device_level_utils::DeviceLevel, std::hash::random::RandomState>::{closure#0}>	1
+R	0xbbb108	72	<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::initialize::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::get_or_init<hyper_api::device_utils::lite_utils::miui_lite_policy::{closure#0}>::{closure#0}, !>	2
+R	0xbbb1c8	120	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::initialize<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::get_or_init<hyper_api::device_utils::lite_utils::miui_lite_policy::{closure#0}>::{closure#0}, !>::{closure#0}>::{closure#0}	0
+R	0xbbb240	1584	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	6
+R	0xbbc660	72	<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::initialize::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::get_or_init<hyper_api::device_utils::lite_utils::miui_middle_policy::{closure#0}>::{closure#0}, !>	2
+R	0xbbc720	120	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::initialize<<std::sync::once_lock::OnceLock<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>>::get_or_init<hyper_api::device_utils::lite_utils::miui_middle_policy::{closure#0}>::{closure#0}, !>::{closure#0}>::{closure#0}	0
+R	0xbbf2f4	92	<once_cell::imp::OnceCell<i32>>::initialize::<hyper_api::device_utils::device_level_utils::total_ram_gb::{closure#0}, core::result::Result<i32, ()>>	3
+R	0xbbf350	252	<<once_cell::imp::OnceCell<i32>>::initialize<hyper_api::device_utils::device_level_utils::total_ram_gb::{closure#0}, core::result::Result<i32, ()>>::{closure#0} as core::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}	0
+R	0xbbf44c	252	<once_cell::imp::OnceCell<i32>>::initialize::<hyper_api::device_utils::device_level_utils::total_ram_gb::{closure#0}, core::result::Result<i32, ()>>::{closure#0}	0
+R	0xbc1558	528	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	6
+R	0xbc2bf0	228	hyper_api::performance::computility_level::get_computility_level	2
+R	0xbc2cd4	228	hyper_api::performance::computility_level::get_computility_version	2
+R	0xbc2db8	228	hyper_api::performance::computility_level::get_computility_level_v2	3
+R	0xbc2e9c	228	hyper_api::performance::computility_level::get_computility_version_v2	2
+R	0xbc2f80	228	hyper_api::performance::device_level_utils::get_total_ram	2
+R	0xbc3064	224	hyper_api::performance::device_level_utils::is_miui_lite_version	2
+R	0xbc3144	228	hyper_api::performance::device_level_utils::get_miui_lite_version	2
+R	0xbc3228	224	hyper_api::performance::device_level_utils::is_miui_middle_version	2
+R	0xbc3308	228	hyper_api::performance::device_level_utils::get_miui_middle_version	2
+R	0xbc33ec	288	hyper_api::performance::device_level_utils::get_device_level_by_type	2
+R	0xbc350c	280	hyper_api::performance::device_level_utils::get_overall_device_level	3
+R	0xbc3624	108	hyper_api::device_utils::device_level_utils::get_device_level	2
+R	0xbc3690	1040	hyper_api::device_utils::device_level_utils::report_device_level	2
+R	0xbc3aa0	344	hyper_api::device_utils::device_level_utils::get_device_level_with_type	10
+R	0xbc3dd8	60	hyper_api::device_utils::device_level_utils::is_miui_middle_version	2

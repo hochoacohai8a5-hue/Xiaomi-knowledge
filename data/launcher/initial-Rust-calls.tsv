@@ -1,0 +1,93 @@
+target_VA	target	call_VA	caller_or_gap
+0x57aa78	wire__hyper_api__device_utils__get_comp_utility_level_impl::{closure#0}::{closure#1}>	0x70cbe0	wire__hyper_api__device_utils__get_comp_utility_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops::functio+0x30
+0x57aa78	wire__hyper_api__device_utils__get_comp_utility_level_impl::{closure#0}::{closure#1}>	0x9e2c30	wire__hyper_api__device_utils__get_comp_utility_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool::FnBox>+0x1c
+0x57ed40	wire__crate__api__device_level_api__device_level_v0_level_impl::{closure#0}::{closure#1}>	0x70d578	wire__crate__api__device_level_api__device_level_v0_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops::fun+0x30
+0x57ed40	wire__crate__api__device_level_api__device_level_v0_level_impl::{closure#0}::{closure#1}>	0x9e3680	wire__crate__api__device_level_api__device_level_v0_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool::Fn+0x2c
+0x57ee9c	wire__crate__api__device_level_api__device_level_v1_level_impl::{closure#0}::{closure#1}>	0x70d5c4	wire__crate__api__device_level_api__device_level_v1_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops::fun+0x30
+0x57ee9c	wire__crate__api__device_level_api__device_level_v1_level_impl::{closure#0}::{closure#1}>	0x9e36c8	wire__crate__api__device_level_api__device_level_v1_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool::Fn+0x2c
+0x57eff4	wire__crate__api__device_level_api__device_level_v2_level_impl::{closure#0}::{closure#1}>	0x70d610	wire__crate__api__device_level_api__device_level_v2_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops::fun+0x30
+0x57eff4	wire__crate__api__device_level_api__device_level_v2_level_impl::{closure#0}::{closure#1}>	0x9e3710	wire__crate__api__device_level_api__device_level_v2_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool::Fn+0x2c
+0x589720	wire__crate__api__device_level_api__device_level_v0_cpu_level_impl::{closure#0}::{closure#1}>	0x70e470	wire__crate__api__device_level_api__device_level_v0_cpu_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops:+0x30
+0x589720	wire__crate__api__device_level_api__device_level_v0_cpu_level_impl::{closure#0}::{closure#1}>	0x9e45e0	wire__crate__api__device_level_api__device_level_v0_cpu_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool+0x2c
+0x58987c	wire__crate__api__device_level_api__device_level_v0_gpu_level_impl::{closure#0}::{closure#1}>	0x70e4bc	wire__crate__api__device_level_api__device_level_v0_gpu_level_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops:+0x30
+0x58987c	wire__crate__api__device_level_api__device_level_v0_gpu_level_impl::{closure#0}::{closure#1}>	0x9e4628	wire__crate__api__device_level_api__device_level_v0_gpu_level_impl::{closure#0}::{closure#1}>::{closure#2} as threadpool+0x2c
+0x58be6c	wire__crate__api__device_level_api__device_level_for_animation_impl::{closure#0}::{closure#1}>	0x70e89c	wire__crate__api__device_level_api__device_level_for_animation_impl::{closure#0}::{closure#1}>::{closure#0} as core::ops+0x30
+0x58be6c	wire__crate__api__device_level_api__device_level_for_animation_impl::{closure#0}::{closure#1}>	0x9e4988	wire__crate__api__device_level_api__device_level_for_animation_impl::{closure#0}::{closure#1}>::{closure#2} as threadpoo+0x2c
+0x59e1f4	wire__crate__api__device_level_api__device_level_v1_computility_level_impl::{closure#0}::{closure#1}>	0x7107c8	wire__crate__api__device_level_api__device_level_v1_computility_level_impl::{closure#0}::{closure#1}>::{closure#0} as co+0x30
+0x59e1f4	wire__crate__api__device_level_api__device_level_v1_computility_level_impl::{closure#0}::{closure#1}>	0x9e678c	wire__crate__api__device_level_api__device_level_v1_computility_level_impl::{closure#0}::{closure#1}>::{closure#2} as th+0x2c
+0x59e358	wire__crate__api__device_level_api__device_level_v2_computility_level_impl::{closure#0}::{closure#1}>	0x710814	wire__crate__api__device_level_api__device_level_v2_computility_level_impl::{closure#0}::{closure#1}>::{closure#0} as co+0x30
+0x59e358	wire__crate__api__device_level_api__device_level_v2_computility_level_impl::{closure#0}::{closure#1}>	0x9e67d4	wire__crate__api__device_level_api__device_level_v2_computility_level_impl::{closure#0}::{closure#1}>::{closure#2} as th+0x2c
+0x5c32f0	wire__crate__api__device_level_api__device_level_is_scene_support_simple_open_close_impl::{closure#0}::{closure#1}>	0x713f94	wire__crate__api__device_level_api__device_level_is_scene_support_simple_open_close_impl::{closure#0}::{closure#1}>::{cl+0x30
+0x5c32f0	wire__crate__api__device_level_api__device_level_is_scene_support_simple_open_close_impl::{closure#0}::{closure#1}>	0x9e9fb0	wire__crate__api__device_level_api__device_level_is_scene_support_simple_open_close_impl::{closure#0}::{closure#1}>::{cl+0x2c
+0x73e6a0	<device_utils::DeviceUtils>::is_use_simple_open_close_anim	0x7a4428	<recents::systemui_shared::transition::window_transion_manager::WindowTransitionManager>::is_support+0x28
+0x73e6a0	<device_utils::DeviceUtils>::is_use_simple_open_close_anim	0x83e9dc	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp+0xb4
+0x73e6a0	<device_utils::DeviceUtils>::is_use_simple_open_close_anim	0x8f904c	wire__crate__api__recents__sf_anim_agent__set_icon_encode_boost_impl+0x398
+0x73e6a0	<device_utils::DeviceUtils>::is_use_simple_open_close_anim	0x9d4854	launcher::components::provider::settings_search_provider::prepare_data+0x65c
+0x73e7b8	<device_utils::DeviceUtils>::is_low_middle_lite_level_device	0x6d2bb8	<launcher::components::ui::add_item_ui::AddItemUi>::handle_pin_shortcut_request::{closure#0}+0xf3c
+0x73e7b8	<device_utils::DeviceUtils>::is_low_middle_lite_level_device	0x79d048	<launcher::data::initial::default_initial_data_provider::DefaultInitialDataProvider>::get_default_wo+0x45c
+0x73e7b8	<device_utils::DeviceUtils>::is_low_middle_lite_level_device	0x9d5640	launcher::components::provider::settings_search_provider::prepare_data+0x1448
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0x73e6fc	<device_utils::DeviceUtils>::is_use_simple_open_close_anim+0x5c
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0x73e7c4	<device_utils::DeviceUtils>::is_low_middle_lite_level_device+0xc
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0x9adb8c	launcher::appfunction_service::settings_config::get_all_setting_items+0xdc
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0x9adb94	launcher::appfunction_service::settings_config::get_all_setting_items+0xe4
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0x9d4944	launcher::components::provider::settings_search_provider::prepare_data+0x74c
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0xa4bff4	<launcher::backup::settings::backup_settings_no_word::BackupSettingsNoWord as launcher::backup::sett+0x10
+0x740d50	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version	0xa4ea8c	<launcher::backup::settings::backup_settings_only_widget_no_word::BackupSettingsOnlyWidgetNoWord as +0x10
+0x7a4400	<recents::systemui_shared::transition::window_transion_manager::WindowTransitionManager>::is_support	0x7a503c	<recents::systemui_shared::transition::window_transion_manager::WindowTransitionManager>::prepare_la+0x240
+0x7a4400	<recents::systemui_shared::transition::window_transion_manager::WindowTransitionManager>::is_support	0x86281c	wire__crate__api__recents__window_transition_agent__WindowTransitionAgent_is_pre_start_up_support_impl+0x2a0
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x689a14	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<foundation::scene_animati+0x140
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x7bebdc	<hyper_os_core_data::content_observer::ObserverCallback_trait::ObserverCallback_MV<abi_stable::type_+0x28
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x7bec18	<hyper_os_core_data::content_observer::ObserverCallback_trait::ObserverCallback_MV<abi_stable::type_+0x18
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x7bec48	<hyper_os_core_data::content_observer::ObserverCallback_trait::ObserverCallback_MV<abi_stable::type_+0x18
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x7bec88	<hyper_os_core_data::content_observer::ObserverCallback_trait::ObserverCallback_MV<abi_stable::type_+0x28
+0x83e928	<foundation::scene_animation::wallpaper::transition_anim_duration_helper::TransitionAnimDurationHelp	0x7becc4	<hyper_os_core_data::content_observer::ObserverCallback_trait::ObserverCallback_MV<abi_stable::type_+0x18
+0xbb8fa4	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m	0xbb8f94	<<std::sync::once::Once>::call_once_force<<std::sync::once_lock::OnceLock<std::collections::hash::ma+0x18
+0xbba2b4	hyper_api::device_utils::device_level_utils::judge_legal_string	0xbb9050	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0xac
+0xbba2b4	hyper_api::device_utils::device_level_utils::judge_legal_string	0xbb98f8	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x954
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb9074	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0xd0
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb9088	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0xe4
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb909c	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0xf8
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb90b0	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x10c
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb90c4	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x120
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb90d8	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x134
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb90ec	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x148
+0xbba774	hyper_api::device_utils::device_level_utils::get_platform_list_id	0xbb9100	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<std::collections::hash::m+0x15c
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0x8b6078	wire__hyper_api__device_utils__get_miui_lite_policy_impl+0x1a0
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0x8bf92c	wire__hyper_api__device_utils__get_miui_middle_policy_impl+0x1a0
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0xbbb198	<<std::sync::once::Once>::call_once_force<<std::sync::once_lock::OnceLock<hyper_api::device_utils::h+0x48
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0xbbb210	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::+0x48
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0xbbc6f0	<<std::sync::once::Once>::call_once_force<<std::sync::once_lock::OnceLock<hyper_api::device_utils::h+0x48
+0xbbb240	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::new_with_prop	0xbbc768	<std::sync::once::Once>::call_once_force::<<std::sync::once_lock::OnceLock<hyper_api::device_utils::+0x48
+0xbbf088	<once_cell::imp::OnceCell<hyper_api::device_utils::comp_utility_level_utils::CompUtilityLevel>>::ini	0xbbf084	<<once_cell::imp::OnceCell<hyper_api::device_utils::comp_utility_level_utils::CompUtilityLevel>>::in
+0xbbf228	<hyper_api::device_utils::comp_utility_level_utils::NewLevel as core::convert::From<i32>>::from	0xbbf0e8	<once_cell::imp::OnceCell<hyper_api::device_utils::comp_utility_level_utils::CompUtilityLevel>>::ini+0x60
+0xbbf228	<hyper_api::device_utils::comp_utility_level_utils::NewLevel as core::convert::From<i32>>::from	0xbbf110	<once_cell::imp::OnceCell<hyper_api::device_utils::comp_utility_level_utils::CompUtilityLevel>>::ini+0x88
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0x575eec	wire__hyper_api__device_utils__miui_lite_version_impl::{closure#0}::{closure#1}>+0x44
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0x57828c	wire__hyper_api__device_utils__miui_middle_version_impl::{closure#0}::{closure#1}>+0x44
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0x578c10	wire__hyper_api__device_utils__is_miui_lite_version_impl::{closure#0}::{closure#1}>+0x44
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0x8f3b14	wire__hyper_api__device_utils__HierarchicPolicy_is_policy_open_impl+0x22c
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0x90b568	wire__hyper_api__device_utils__HierarchicPolicy_get_policy_version_impl+0x22c
+0xbc1558	<hyper_api::device_utils::hierarchic_policy::HierarchicPolicy>::get_policy_version	0xbc3df8	hyper_api::device_utils::device_level_utils::is_miui_middle_version+0x20
+0xbc2bf0	hyper_api::performance::computility_level::get_computility_level	0x5a41cc	wire__hyper_api__performance__computility_level__get_computility_level_impl::{closure#0}::{closure#1}>+0x2c
+0xbc2bf0	hyper_api::performance::computility_level::get_computility_level	0xa6d384	<device_level::v1::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0xd0
+0xbc2db8	hyper_api::performance::computility_level::get_computility_level_v2	0x5ad190	wire__hyper_api__performance__computility_level__get_computility_level_v2_impl::{closure#0}::{closure#1}>+0x2c
+0xbc2db8	hyper_api::performance::computility_level::get_computility_level_v2	0x73e6e8	<device_utils::DeviceUtils>::is_use_simple_open_close_anim+0x48
+0xbc2db8	hyper_api::performance::computility_level::get_computility_level_v2	0xa6d504	<device_level::v2::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0xac
+0xbc2f80	hyper_api::performance::device_level_utils::get_total_ram	0x5922ac	wire__hyper_api__performance__device_level_utils__get_total_ram_impl::{closure#0}::{closure#1}>+0x2c
+0xbc2f80	hyper_api::performance::device_level_utils::get_total_ram	0xa6d164	<device_level::v0::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0x98
+0xbc350c	hyper_api::performance::device_level_utils::get_overall_device_level	0x5ae89c	wire__hyper_api__performance__device_level_utils__get_overall_device_level_impl::{closure#0}::{closure#1}>+0x34
+0xbc350c	hyper_api::performance::device_level_utils::get_overall_device_level	0x73e7dc	<device_utils::DeviceUtils>::is_low_middle_lite_level_device+0x24
+0xbc350c	hyper_api::performance::device_level_utils::get_overall_device_level	0x79cf48	<launcher::data::initial::default_initial_data_provider::DefaultInitialDataProvider>::get_default_wo+0x35c
+0xbc3624	hyper_api::device_utils::device_level_utils::get_device_level	0x8a2728	wire__hyper_api__device_utils__get_device_level_impl+0x194
+0xbc3624	hyper_api::device_utils::device_level_utils::get_device_level	0xa6d13c	<device_level::v0::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0x70
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0x5829e4	wire__hyper_api__device_utils__get_device_level_with_type_impl::{closure#0}::{closure#1}>+0x3c
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0x9d4810	launcher::components::provider::settings_search_provider::prepare_data+0x618
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0x9d4824	launcher::components::provider::settings_search_provider::prepare_data+0x62c
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xa017c8	<app::App as engine_platform::embedding::application::Application>::on_attach+0x5834
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xa017e0	<app::App as engine_platform::embedding::application::Application>::on_attach+0x584c
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xa6d14c	<device_level::v0::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0x80
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xa6d15c	<device_level::v0::INSTANCE::{closure#0} as core::ops::function::FnOnce<()>>::call_once+0x90
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xbc3644	hyper_api::device_utils::device_level_utils::get_device_level+0x20
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xbc3658	hyper_api::device_utils::device_level_utils::get_device_level+0x34
+0xbc3aa0	hyper_api::device_utils::device_level_utils::get_device_level_with_type	0xbc3668	hyper_api::device_utils::device_level_utils::get_device_level+0x44
+0xbc3dd8	hyper_api::device_utils::device_level_utils::is_miui_middle_version	0x57abdc	wire__hyper_api__device_utils__is_miui_middle_version_impl::{closure#0}::{closure#1}>+0x2c
+0xbc3dd8	hyper_api::device_utils::device_level_utils::is_miui_middle_version	0x740d90	<device_configs::DeviceConfigs>::is_miui_lite_or_middle_version+0x40

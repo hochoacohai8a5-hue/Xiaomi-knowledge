@@ -1,0 +1,177 @@
+site	start	caller	opcode	offset
+0x9b4ab0	0x9b4a4c	BlurUtilities.isBlurSupported	LDR	0x2d38
+0x9b4abc	0x9b4a4c	BlurUtilities.isBlurSupported	LDR	0x2d40
+0x9b4b10	gap_0x9b4adc		LDR	0x2d38
+0x9b4b28	gap_0x9b4adc		LDR	0x2d40
+0x9d4024	0x9d4014	DeviceLevelUtils.isLowLevelDeviceFromFolme	LDR	0x4ec0
+0x9f3b00	0x9f36d0	ServiceDeliveryLayoutHostImpl.extraTrackParams	LDR	0x4ec0
+0xa20100	gap_0xa1fee4		LDR	0x4ec0
+0xa6f508	0xa6f25c	TrackingComponentParams.buildMiuiWidgetParams	LDR	0x4ec0
+0xa716a8	0xa71690	DeviceLevelUtils.isLowLevelOrLiteDevice	LDR	0x4ec0
+0xa71734	0xa71724	DeviceLevelUtils._isLowRamDevice	LDR	0x4ec0
+0xa71814	0xa717bc	DeviceLevelUtils.isLowLevelDevice	LDR	0x4ec0
+0xa71930	0xa718c0	DeviceLevelUtils.isUseSimpleAnim	LDR	0x4ec0
+0xa76708	0xa766f8	DeviceLevelUtils.isMiuiLiteDevice	LDR	0x4ec0
+0xa76788	0xa76778	DeviceLevelUtils._deviceLevelFromFolme	LDR	0x4ec0
+0xa76a30	0xa76a24	DeviceLevelUtils.isUseSimpleOpenCloseAnim	LDR	0x4ec0
+0xaacc00	0xaacbf0	DeviceLevelUtils.isHighLevelDeviceFromFolme	LDR	0x4ec0
+0xab5644	0xab53e0	TrackingComponentParams.buildMamlWidgetParams	LDR	0x4ec0
+0xadbe00	0xadbd84	MiuiWidgetManager._widgetMaterialStyleOption	LDR	0x2d60
+0xadbeac	0xadbe9c	BlurUtilities.isWidgetMaterialActive	LDR	0x2d78
+0xadbf40	0xadbe9c	BlurUtilities.isWidgetMaterialActive	LDR	0x2d60
+0xb7bc1c	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xb7c46c	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xb7c624	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xb7c814	0xb7b9fc	WorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xbd2b00	0xbd29dc	MiuiWidgetUtil._calcIsMiuiWidgetSupport	LDR	0x4ec0
+0xc1b140	0xc1b044	_ExpandedLayerContentState._precomputeAnimationParams	LDR	0x2d38
+0xc1b14c	0xc1b044	_ExpandedLayerContentState._precomputeAnimationParams	LDR	0x2d40
+0xc26a68	0xc2688c	MamlHostStateMixin._bindHostWidgetStateSync	LDR	0x2d60
+0xc2fcd4	0xc2fcc0	BlurUtilities.isGlassMaterialSupported	LDR	0x2d58
+0xc2fd28	0xc2fd18	BlurUtilities.isHyperMaterialSupported	LDR	0x2d38
+0xc65060	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xc65278	0xc64bb8	LaptopWorkspaceGetxController.showShortcutTitle	LDR	0x4ec0
+0xc7334c	0xc732ec	BlurUtilities.isAnyMaterialActive	LDR	0x2d60
+0xda9748	0xda972c	BlurUtilities.isMaterialDisabled	LDR	0x2d58
+0xdbdc68	0xdbdbf8	BigIconUtils.isSupportBigIcon	LDR	0x4ec0
+0xf769c4	0xf76814	_WidgetStackContainerState._shiftLayersForGrouping	LDR	0x2d38
+0xf769d0	0xf76814	_WidgetStackContainerState._shiftLayersForGrouping	LDR	0x2d40
+0xf8c364	0xf8c324	UninstallAppHelper.getDeviceLevel	LDR	0x4ec0
+0xfc3518	0xfc3370	_WidgetStackContainerState._initializeLayerStates	LDR	0x2d38
+0xfc3524	0xfc3370	_WidgetStackContainerState._initializeLayerStates	LDR	0x2d40
+0xfc35e0	0xfc3370	_WidgetStackContainerState._initializeLayerStates	LDR	0x2d38
+0xfc35ec	0xfc3370	_WidgetStackContainerState._initializeLayerStates	LDR	0x2d40
+0xfc5828	0xfc5600	_WidgetStackContainerState._settleCollapsedLayers	LDR	0x2d38
+0xfc5834	0xfc5600	_WidgetStackContainerState._settleCollapsedLayers	LDR	0x2d40
+0xfc5a98	0xfc5904	_WidgetStackContainerState._startExplodeAnimation	LDR	0x2d38
+0xfc5aa4	0xfc5904	_WidgetStackContainerState._startExplodeAnimation	LDR	0x2d40
+0xfc6958	gap_0xfc640c		LDR	0x2d38
+0xfc6964	gap_0xfc640c		LDR	0x2d40
+0x10d2684	0x10d2674	DeviceLevelUtils.isMiuiLiteV2	LDR	0x4ec0
+0x10f42f0	0x10f3f30	WorkspaceThumbnailGetxController.onInit	LDR	0x2d60
+0x10f567c	0x10f55d8	WorkspaceThumbnailGetxController._resolveEnableBlur	LDR	0x2d60
+0x110c088	0x110c064	BlurSnapshotCollector.resolveBlurPath	LDR	0x2d38
+0x1439488	0x1439478	BlurCapabilityCheckerImpl.computeMode	LDR	0x2d60
+0x1439674	0x143964c	BlurCapabilityCheckerImpl._isBasicBlurSupported	LDR	0x4ec0
+0x146a914	0x146a794	WorkspaceGetxController.hideShortcutTitle	LDR	0x4ec0
+0x146aff0	0x146a794	WorkspaceGetxController.hideShortcutTitle	LDR	0x4ec0
+0x148f994	0x148f988	NormalIconLightWrapper.needLight	LDR	0x2d60
+0x14902ac	gap_0x149028c		LDR	0x2d60
+0x1493874	gap_0x1493780		LDR	0x2d60
+0x14d216c	0x14d20e4	DeviceLevelUtils.isLowMemoryDevice	LDR	0x4ec0
+0x150374c	0x150328c	_WidgetStackContainerState._buildUnifiedWidget	LDR	0x2d38
+0x1503758	0x150328c	_WidgetStackContainerState._buildUnifiedWidget	LDR	0x2d40
+0x1508614	0x1508534	_WidgetStackContainerState._animateAllLayersToLayoutStyle	LDR	0x2d38
+0x1508620	0x1508534	_WidgetStackContainerState._animateAllLayersToLayoutStyle	LDR	0x2d40
+0x150d098	0x150d044	_WidgetStackContainerState._effectiveLayerStyle	LDR	0x2d38
+0x150d0a4	0x150d044	_WidgetStackContainerState._effectiveLayerStyle	LDR	0x2d40
+0x150f73c	0x150f610	_WidgetStackContainerState._updateDraggingState	LDR	0x2d38
+0x150f748	0x150f610	_WidgetStackContainerState._updateDraggingState	LDR	0x2d40
+0x1513848	0x15137f0	_ExpandedLayerContentState._isClassic	LDR	0x2d60
+0x15138ec	0x1513894	_ExpandedLayerContentState._isGlass	LDR	0x2d60
+0x1516a08	0x1516948	_ExpandedLayerContentState._buildScrollListItem	LDR	0x2d38
+0x1516a14	0x1516948	_ExpandedLayerContentState._buildScrollListItem	LDR	0x2d40
+0x151bcc0	gap_0x151ba7c		LDR	0x2d38
+0x151bccc	gap_0x151ba7c		LDR	0x2d40
+0x1524f70	gap_0x1524d84		LDR	0x2d60
+0x1525238	0x1525224	BlurUtilities.isClassicMaterialSupported	LDR	0x2d58
+0x15483d4	gap_0x15482c8		LDR	0x2d38
+0x15490d4	gap_0x1549070		LDR	0x2d38
+0x1555a78	0x1555a44	_MiuiSettingConfigPageState.build	LDR	0x2d38
+0x1555a84	0x1555a44	_MiuiSettingConfigPageState.build	LDR	0x2d40
+0x1559a74	gap_0x1559964		LDR	0x2d38
+0x1559a80	gap_0x1559964		LDR	0x2d40
+0x1559c1c	gap_0x1559964		LDR	0x2d38
+0x1559c28	gap_0x1559964		LDR	0x2d40
+0x1559c80	gap_0x1559964		LDR	0x2d38
+0x1559c8c	gap_0x1559964		LDR	0x2d40
+0x155bcac	0x155bc54	_TransitionEffectBottomSheetState.build	LDR	0x2d38
+0x155bcb8	0x155bc54	_TransitionEffectBottomSheetState.build	LDR	0x2d40
+0x15a3bd4	gap_0x15a3670		LDR	0x4ec0
+0x15a7bc8	gap_0x15a7b90		LDR	0x2d60
+0x15b7940	gap_0x15b7920		LDR	0x2d60
+0x15b984c	gap_0x15b94bc		LDR	0x2d60
+0x16fa638	0x16f9e40	_HotseatWidgetPadState.initState	LDR	0x2d60
+0x16fdfa4	gap_0x16fdfa0		LDR	0x2d40
+0x171dc60	gap_0x171d984		LDR	0x2d60
+0x1732e58	0x1732e54	_ExpandedLayerContentState._shouldUseWallpaperBlur	LDR	0x2d38
+0x1732e64	0x1732e54	_ExpandedLayerContentState._shouldUseWallpaperBlur	LDR	0x2d40
+0x17369a8	gap_0x1736944		LDR	0x2d38
+0x17369b4	gap_0x1736944		LDR	0x2d40
+0x1744430	0x1744418	_LauncherBlurWidgetState._onUsePassBlurChanged	LDR	0x2d38
+0x174db04	0x174d9e8	BlurUtilities._refreshBlurSupportedRx	LDR	0x2d38
+0x174db10	0x174d9e8	BlurUtilities._refreshBlurSupportedRx	LDR	0x2d40
+0x17cfc58	gap_0x17cfc48		LDR	0x2d60
+0x17d6438	gap_0x17d6410		LDR	0x2d60
+0x17d6750	gap_0x17d6730		LDR	0x2d60
+0x17d7234	gap_0x17d689c		LDR	0x2d60
+0x17d7360	gap_0x17d689c		LDR	0x2d60
+0x17d97a0	gap_0x17d9700		LDR	0x2d60
+0x17e4af0	gap_0x17e4a8c		LDR	0x2d60
+0x17e762c	gap_0x17e75c8		LDR	0x2d60
+0x17ed994	gap_0x17ed95c		LDR	0x2d60
+0x17edb28	gap_0x17ed95c		LDR	0x2d60
+0x1804044	gap_0x1803fd8		LDR	0x2d60
+0x1804ea8	gap_0x1804e44		LDR	0x2d60
+0x180b3c4	0x180aaf0	EditEntryThumbnailItemGetxController.onTap	LDR	0x2d38
+0x180b3d0	0x180aaf0	EditEntryThumbnailItemGetxController.onTap	LDR	0x2d40
+0x180b3f8	0x180aaf0	EditEntryThumbnailItemGetxController.onTap	LDR	0x2d40
+0x180b4f8	0x180aaf0	EditEntryThumbnailItemGetxController.onTap	LDR	0x2d38
+0x180b504	0x180aaf0	EditEntryThumbnailItemGetxController.onTap	LDR	0x2d40
+0x180c73c	gap_0x180c680		LDR	0x2d38
+0x180c748	gap_0x180c680		LDR	0x2d40
+0x180db4c	gap_0x180d7cc		LDR	0x2d60
+0x180f04c	gap_0x180f02c		LDR	0x2d60
+0x180f25c	gap_0x180f02c		LDR	0x2d60
+0x180fec8	gap_0x180fe40		LDR	0x2d60
+0x180ff60	gap_0x180fe40		LDR	0x2d60
+0x181244c	gap_0x1811dec		LDR	0x2d60
+0x181306c	gap_0x1812fe4		LDR	0x2d60
+0x1813104	gap_0x1812fe4		LDR	0x2d60
+0x18147d4	gap_0x181474c		LDR	0x2d60
+0x181486c	gap_0x181474c		LDR	0x2d60
+0x1815ed8	gap_0x1815e50		LDR	0x2d60
+0x181771c	gap_0x18172b8		LDR	0x2d60
+0x181f43c	gap_0x181f31c		LDR	0x2d60
+0x1821cd4	0x1821cc4	BlurUtilities.isGlassEditDimVisible	LDR	0x2d60
+0x1821e64	gap_0x1821e44		LDR	0x2d60
+0x18371dc	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	LDR	0x4ec0
+0x1837348	0x1836dec	LaptopWorkspaceGetxController.hideShortcutTitle	LDR	0x4ec0
+0x1858a08	gap_0x18589e8		LDR	0x2d60
+0x189a93c	gap_0x189a8dc		LDR	0x4ec0
+0x189c36c	gap_0x189c0c4		LDR	0x4ec0
+0x1a49630	0x1a495cc	MiuiWidgetManager.initAppWidgetManager	LDR	0x2d78
+0x1a49654	0x1a495cc	MiuiWidgetManager.initAppWidgetManager	LDR	0x2d60
+0x1a49a38	0x1a4973c	MiuiWidgetManager.notifyAllWidgetBlurOptionsForMaterialChange	LDR	0x2d60
+0x1a678e0	0x1a67884	DeviceLevelController.printInfo	LDR	0x4ec0
+0x1ae21a8	gap_0x1ae2170		LDR	0x2d60
+0x1ae6ec8	gap_0x1ae6ea8		LDR	0x2d60
+0x1b9f238	0x1b9f228	DeviceLevelUtils.shouldSnapshotDesktopWhenNoScaleAnim	LDR	0x4ec0
+0x1d08c18	0x1d08bf8	MiuiWidgetManager._refreshPickerBackgroundColor	LDR	0x4ec0
+0x1d210dc	0x1d20e80	WidgetTracking._trackDailyAddedIfNeeded	LDR	0x4ec0
+0x1dfd1d8	0x1dfd1a8	BlurUtilities._refreshWidgetBlurSupported	LDR	0x2d78
+0x1e0ef20	0x1e0ef10	LiteFancyIconConfig._isLiteOrMiddleDevice	LDR	0x4ec0
+0x1e2ef14	0x1e2ee74	RecentsSuperellipseConfig._resolveEligibility	LDR	0x4ec0
+0x1e2ef68	0x1e2ee74	RecentsSuperellipseConfig._resolveEligibility	LDR	0x4ec0
+0x1e8464c	gap_0x1e84594		LDR	0x2d38
+0x1e84658	gap_0x1e84594		LDR	0x2d40
+0x1ed7d2c	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	STR	0x2d40
+0x1ed7d50	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	STR	0x2d38
+0x1ed7dc4	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	STR	0x2d58
+0x1ed7dd4	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	STR	0x2d58
+0x1ed7ddc	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	LDR	0x2d60
+0x1ed7dfc	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	LDR	0x2d58
+0x1ed7e58	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	LDR	0x2d58
+0x1ed7e84	0x1ed7cc8	BlurUtilities.setIsBackgroundBlurEnabled	LDR	0x2d38
+0x1ed7f6c	0x1ed7f50	BlurUtilities._excludeLockWallpaperFromMainWindowPassBlur	LDR	0x2d38
+0x1ed80f8	0x1ed8048	BlurUtilities._refreshBlurEnabled	LDR	0x2d40
+0x1ed8108	0x1ed8048	BlurUtilities._refreshBlurEnabled	STR	0x2d40
+0x1ed8120	0x1ed8048	BlurUtilities._refreshBlurEnabled	LDR	0x2d60
+0x1ed8564	0x1ed84f0	BlurUtilities._refreshMaterialStyle	LDR	0x2d58
+0x1ed8608	0x1ed84f0	BlurUtilities._refreshMaterialStyle	LDR	0x2d58
+0x1ed8648	0x1ed84f0	BlurUtilities._refreshMaterialStyle	STR	0x2d58
+0x1ed8650	0x1ed84f0	BlurUtilities._refreshMaterialStyle	LDR	0x2d60
+0x1f5b1c8	0x1f5b1ac	DeviceLevelUtil._getDeviceLevel	LDR	0x45f8
+0x1f5b2d4	0x1f5b1ac	DeviceLevelUtil._getDeviceLevel	STR	0x45f8
+0x1f5b3f8	0x1f5b1ac	DeviceLevelUtil._getDeviceLevel	STR	0x45f8
+0x1f5b4e4	0x1f5b444	DeviceLevelController.initialize	LDR	0x4ec0
