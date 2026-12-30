@@ -19,6 +19,8 @@ Dart initialization reaches V2, V1, then V0 at `0x1f5b49c`, `0x1f5b4d0` and `0x1
 
 ## The legacy list still has consumers
 
+For a hands-on comparison on `degas`, see [changing the saved 2/2 entry and restoring it](../guides/xiaomi-14t-animation.md). A single-entry write replaces the entire list. Preserve any additional version entries.
+
 For the MiuiBooster builds in the [ten-ROM comparison](../../data/roms/builds.tsv) the key lives in the System settings namespace. Example records are `v:1,c:3,g:3` and `v:1,c:2,g:2`. Both pass the format check. The component range is 1–3. The validator permits lists with multiple version entries. A well-formed list can still lack a requested version.
 
 ```mermaid

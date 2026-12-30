@@ -6,6 +6,8 @@
 
 This is a static comparison for Xiaomi 14T (`degas`, Dimensity 8300-Ultra, `mt6897`). The OTA metadata also lists `XIG07` on some builds. The calculation below uses the Global `degas` identity. Other SKUs and regional overlays require a separate check.
 
+For a phone that currently reports exactly `v:1,c:2,g:2`, follow the reversible ADB procedure in [English](../guides/xiaomi-14t-animation.md) or [Tiếng Việt](../guides/xiaomi-14t-animation.vi.md). It includes separate checks for persistence and for a change in Launcher behavior.
+
 ## Timeline
 
 Dates come from the OTA `post-timestamp` in UTC. They can differ from public release dates. Each result assumes the corresponding product identity, a missing or invalid key and no competing writer. The [OTA index](../../data/roms/ota.tsv) contains the direct URLs and metadata hashes.

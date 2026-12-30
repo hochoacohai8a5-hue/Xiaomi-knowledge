@@ -31,9 +31,21 @@ APKMirror and community posts provide uploader metadata. Firmware indexes indepe
 
 The [14T Global archive](https://xiaomirom.com/en/rom/xiaomi-14t-degas-global-fastboot-recovery-rom/) and the XM Firmware Updater records for [OS1.0.8.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS1.0.8.0.UNEMIXM/), [OS2.0.2.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS2.0.2.0.VNEMIXM/) and [OS4.0.2.0](https://xmfirmwareupdater.com/hyperos/degas/stable/OS4.0.2.0.XNEMIXM/) provide release context. The [Mi 8 archive](https://xmfirmwareupdater.com/archive/miui/dipper/) is useful when separating `dipper`'s update history from its surviving code references.
 
+## ADB and the 14T workaround
+
+The [English](guides/xiaomi-14t-animation.md) and [Vietnamese](guides/xiaomi-14t-animation.vi.md) instructions separate command syntax, firmware behavior and reported UI results.
+
+| Evidence | What it establishes |
+| --- | --- |
+| [Xiaomi 14T developer options](https://www.mi.com/global/support/faq/details/KA-503361/), Android [Platform-Tools](https://developer.android.com/tools/releases/platform-tools) and [ADB](https://developer.android.com/tools/adb) | How to enable debugging, authorize a host and check the device connection. |
+| AOSP [SettingsService.java](https://android.googlesource.com/platform/frameworks/base/+/master/packages/SettingsProvider/src/com/android/providers/settings/SettingsService.java) and [ADB manual](https://android.googlesource.com/platform/packages/modules/adb/+/HEAD/docs/user/adb.1.md) | The settings shell parses `--user current` and the table name. The helper resolves a numeric user and selects one transport with `-s`. Xiaomi firmware determines actual write access. |
+| [MiuiBooster locations](../data/roms/locations.tsv) and [initialization table](../data/roms/booster.tsv) | On Global OS4 the validator appears at line 140. The System read at 1582 precedes validation at 1612, fallback at 1619, the second read at 1627 and parsing at 1632. Lines 1087–1089 identify the key and the System writer. |
+| [4PDA Mi Launcher thread](https://4pda.to/forum/index.php?showtopic=334520&st=12440) | Community precedent for writing the 3/3 string to System. The restricted starting value and rollback checks are specific to this guide. |
+| [GADS issue 284](https://github.com/shamanec/GADS/issues/284) | A Redmi Note 9 report distinguishes a working ADB connection from permission to write a System rotation setting. It does not test the 14T or this key. |
+| [14T transition report](https://www.reddit.com/r/HyperOS/comments/1q8g0v3/) and [14T launch report](https://www.reddit.com/r/Xiaomi/comments/1rgmfsp/) | Partial improvements reported by owners. Neither report isolates the effect on Global OS4 Launcher 348. For the meaning of `v`, use the [version lookup](framework/device-levels.md). |
+
 ## Community reports
 
-- [14T animation and saved levels](https://www.reddit.com/r/Xiaomi/comments/1rgmfsp/) discusses 2/2 and manual changes. It supplies no factory records.
 - [Missing 14T Global setting](https://www.reddit.com/r/XiaomiGlobal/comments/1yf57ik/having_advanced_textures_on_xiaomi_14t_hyperos_4/) and [a previously modified device](https://www.reddit.com/r/HyperOS/comments/1ytw16x/news_official_xiaomi_hyper_os_44020_xnemixm_on/) represent different starting states.
 - [POCO X7 Pro Stack report](https://www.reddit.com/r/PocoPhones/comments/1yhpuws/poco_x7_pro_we_unlocked_hidden_hyperos_4_features/) concerns another model. It is a lead for G028.
 - [HyperUnlocked 2.4.0 changelog](https://github.com/ukriu/HyperUnlocked/blob/main/CHANGELOG.md) describes limitations of that module's previous implementation. Launcher 1383 still contains legacy readers and consumers. Tool coverage and platform behavior must be assessed separately.

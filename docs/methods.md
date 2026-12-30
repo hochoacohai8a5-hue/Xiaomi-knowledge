@@ -84,3 +84,13 @@ bash tools/collect-14t.sh
 The optional `--logs` argument reads existing filtered Launcher logs. Keep them private until reviewed. The script queries several candidate namespaces for comparison. A blank value, permission denial or missing log line does not tell you what the system process saw.
 
 Record the firmware, installed package, observed UI, user profile, date, previous modifications and upgrade history together. A snapshot of the current state cannot identify the last writer of a setting.
+
+## 6. Compare the two saved ratings on a 14T
+
+The [14T walkthrough](guides/xiaomi-14t-animation.md) covers a separate experiment that changes one setting. The collector above stays read-only. The optional Python helper only writes with an explicit `apply` or `restore` action.
+
+Run the offline tests from the repository root. They simulate ADB, check the format against all ten extracted validators and compare the English and Vietnamese commands. A physical phone is not required.
+
+```sh
+python3 -m unittest discover -s tests -v
+```

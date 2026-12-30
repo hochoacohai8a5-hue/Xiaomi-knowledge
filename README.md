@@ -8,6 +8,7 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 | Question | Where to start |
 | --- | --- |
+| My 14T reads `v:1,c:2,g:2`. How can I try 3/3 and undo it? | [Check, change and restore with ADB](docs/guides/xiaomi-14t-animation.md) · [Hướng dẫn tiếng Việt](docs/guides/xiaomi-14t-animation.vi.md) |
 | What changed from Launcher 4.39 to 8.01? | [Version history, DEX comparison and the Dart/Rust transition](docs/launcher/README.md) |
 | Which condition affects a particular feature? | [146 searchable entries with method names and addresses](docs/launcher/catalog.md) |
 | How do `deviceLevelList`, Folme, Computility V1/V2 and Lite interact? | [Device classification and worked examples](docs/framework/device-levels.md) |
