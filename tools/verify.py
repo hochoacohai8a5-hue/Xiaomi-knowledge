@@ -178,6 +178,54 @@ def check_textures():
     print("Three 14T vs Pro pairs and four FAQ records agree")
 
 
+def check_super_wallpaper():
+    folder = DATA / "software-tier-gates" / "super-wallpaper"
+
+    def samples(name, count):
+        rows = read(folder, name)
+        by_id = {r["sample"]: r for r in rows}
+        check(len(by_id) == len(rows) == count, name)
+        return by_id
+
+    roms = samples("roms.tsv", 20)
+    apps = samples("wallpaper.tsv", 20)
+    themes = samples("themes.tsv", 12)
+    check(themes.keys() < apps.keys() == roms.keys(), "Super Wallpaper sample IDs")
+    check(sum(bool(r["full_zip_sha256"]) for r in roms.values()) == 9, "full ROMs")
+    check(len({a["sha256"] for a in apps.values()}) == 16, "distinct MiWallpaper APKs")
+    arrays = {}
+    for row in read(folder, "arrays.tsv"):
+        names = row["devices"].split(",")
+        check(len(set(names)) == len(names) == int(row["count"]), row["array_id"])
+        arrays[row["array_id"]] = set(names)
+    counts = Counter(a["array_id"] for a in apps.values())
+    check(arrays.keys() == counts.keys() and counts ==
+          {"helper23": 1, "helper39": 17, "enable57": 2}, "device arrays")
+    devices = {roms[k]["codename"] for k in "GRD"}
+    check(devices == {"begonia", "rosemary", "spes"}, "Geometry comparison")
+    check(all(devices.isdisjoint(names) for names in arrays.values()), "Geometry whitelist")
+    methods = read(folder, "methods.tsv")
+    check(len(methods) == 46 and {r["sample"] for r in methods} == apps.keys(), "DEX records")
+    providers = {r["sample"] for r in methods if "WallpaperProvider;->call(" in r["signature"]}
+    check(providers == {k for k, a in apps.items() if a["support_provider"]} ==
+          set("PKIVNOFT"), "provider declarations and methods")
+    check({k for k, a in apps.items() if a["list_activity"] == "1"} == set("PKIVNO"),
+          "MiWallpaper list activities")
+    check({k for k, t in themes.items() if t["queries_services"] == "1"} == {"D", "X"},
+          "Themes service queries")
+    check(all(group["C"]["sha256"] == group["E"]["sha256"] for group in (apps, themes)),
+          "mojito MIUI 13 and 14")
+    check(apps["F"]["sha256"] == apps["T"]["sha256"], "shared WallpaperT")
+    for old, new in (("D", "F"), ("R", "T")):
+        check(roms[old]["codename"] == roms[new]["codename"], new)
+        check(int(apps[old]["version_code"]) < int(apps["H"]["version_code"]) <
+              int(apps[new]["version_code"]), "552 version order")
+        a = apps[new]
+        check(a["array_id"] == "enable57" and a["base_enable"] == "false" and
+              a["geometry_in_catalog"] == "1", "WallpaperT defaults")
+    print("Super Wallpaper: 20 ROMs, 16 distinct APKs, 12 Themes pairs and 3 device arrays")
+
+
 def main():
     check_launcher()
     check_roms()
@@ -186,6 +234,7 @@ def main():
     verify_services()
     verify_lavender()
     verify_ads()
+    check_super_wallpaper()
     verify_viewpoint()
     manifest = DATA / "SHA256SUMS"
     paths = set()

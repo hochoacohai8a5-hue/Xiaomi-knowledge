@@ -16,6 +16,7 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 | --- | --- |
 | [Animation and gestures](docs/software-tier-gates/animation.md) | Separate a rejected event, a simplified transition and missing icon artwork |
 | [Blur](docs/software-tier-gates/blur.md) | Gray Control Center on MIUI 12.5, Launcher surfaces and WindowManager state |
+| [Super Wallpaper](docs/software-tier-gates/super-wallpaper.md) | The MiWallpaper update method through Android 12 and Geometry on three Redmi phones outside the whitelist |
 | [Advanced textures](docs/software-tier-gates/advanced-textures.md) | Switch visibility, user choice, glass and 29 package masks |
 | [SurfaceFlinger and Computility V1/V2](docs/software-tier-gates/surfaceflinger.md) | Why the 14T Pro EEA sample ships release 2 and requests 6 at startup |
 | [Google Revenue Share V3/V4](docs/software-tier-gates/google-revenue-share.md) | Init rules, legacy compatibility and conflicting properties |

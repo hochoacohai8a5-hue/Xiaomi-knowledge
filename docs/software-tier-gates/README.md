@@ -11,6 +11,7 @@ A **software tier gate** is a decision a component makes using a device rating, 
 | [Animation](animation.md) | Did Launcher accept the event and which transition did it choose? |
 | [Control Center blur on MIUI 12.5](blur.md#miui-125-control-center) | Why does changing the GPU rating alone switch two Redmi Note 7 panels away from gray? |
 | [Launcher blur](blur.md#which-part-of-the-ui-changed) | Why can the dock be blurred while Recents lacks three layers? |
+| [Super Wallpaper](super-wallpaper.md) | How could the Redmi Note 8 Pro and Note 10S run Geometry without a whitelist entry, and why did the old update method stop working? |
 | [Advanced textures](advanced-textures.md) | Does Settings expose the control, and can this View use the material? |
 | [SurfaceFlinger and Computility](surfaceflinger.md) | What does the native writer request on HyperOS 3 and 4? |
 | [Google Revenue Share V3/V4](google-revenue-share.md) | Which init file sets the service tier, and what happens when two generations coexist? |

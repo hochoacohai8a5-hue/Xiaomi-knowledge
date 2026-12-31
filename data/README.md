@@ -28,6 +28,20 @@ Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as t
 | [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
 | [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
 
+### Super Wallpaper
+
+[Activation history and Geometry comparison](../docs/software-tier-gates/super-wallpaper.md) · [Source register](../docs/sources.md#super-wallpaper)
+
+Join these tables on `sample`, then match `array_id` to the device list. Each sample is one Global recovery build. The letter identifies the same ROM throughout this study. The owner's observations are documented separately from these static records.
+
+| Files | What to look up |
+| --- | --- |
+| [roms.tsv](software-tier-gates/super-wallpaper/roms.tsv) | 20 MIXM builds, Android release and corresponding API, firmware index date, published MD5 and public recovery URL. Nine full downloads have ZIP SHA-256 values. The other eleven used selected ranges. |
+| [wallpaper.tsv](software-tier-gates/super-wallpaper/wallpaper.tsv) | 16 distinct MiWallpaper APKs across 20 builds. The support provider uses the exact authority `com.miui.miwallpaper.wallpaper`. The service count includes only embedded services declaring `miui.service.wallpaper.SuperWallpaperService`. |
+| [arrays.tsv](software-tier-gates/super-wallpaper/arrays.tsv) | Three ordered device arrays, stored once per distinct list. `base_enable` in the APK table is the unmodified WallpaperT boolean. An empty field means this check does not apply to that older implementation. |
+| [themes.tsv](software-tier-gates/super-wallpaper/themes.tsv) | 12 paired Themes APKs. The two checks refer to the menu method. Activity flags refer to that APK's manifest. Flags use 1 for present and 0 for absent. The catalog flag in the Wallpaper table records the Geometry package name only. |
+| [methods.tsv](software-tier-gates/super-wallpaper/methods.tsv) | 46 method records with DEX filename, hexadecimal `code_item` byte offset and signature. Instruction positions in the article are measured in 16-bit code units from the first instruction. |
+
 ### MIUI 12.5 on Redmi Note 7 Global
 
 [Case study and reproduction](../docs/devices/redmi-note-7.md) · [Vietnamese explorer](../reports/vi/Redmi-Note-7-Global-Control-Center.html)

@@ -18,6 +18,19 @@ Review date · 31 December 2026. Links can change. The package identifiers, sele
 | Xiaomi [HyperOS 4 for China](https://hyperos.mi.com/) | Soft Glass and interactive lighting footnotes name Snapdragon 8 Elite, Dimensity 9500 and XRING O1 3 nm families with product-specific conditions. Regional scope matters. |
 | Vietnamese [14T](https://www.mi.com/vn/support/faq/details/KA-507393/) and [Pro](https://www.mi.com/vn/support/faq/details/KA-507383/) FAQs, Global [14T](https://www.mi.com/global/support/faq/details/KA-503761/) and [Pro](https://www.mi.com/global/support/faq/details/KA-503763/) FAQs | The documentation claim. Compare with the [code and property evidence](devices/advanced-textures.md). |
 
+## Super Wallpaper
+
+The [activation history](software-tier-gates/super-wallpaper.md) draws on an owner's firsthand account of four Redmi phones. The Geometry comparison, missing AOD stage and remembered installer name come from that account. The original update APK and frame-time measurements are unavailable.
+
+| Material | Scope and use |
+| --- | --- |
+| [20 Global ROMs](../data/software-tier-gates/super-wallpaper/roms.tsv) and [derived tables](../data/README.md#super-wallpaper) | Reviewed 31 December 2026. The firmware index dates belong to the releases. The Xiaomi recovery archives supply the APK identities, manifest declarations, resources and DEX locations. |
+| [TechnoSmart post 137](https://t.me/technosmarts/137) · [channel context](https://t.me/s/technosmarts?after=125) | Documents the promotion of `2.6.551` for Super Wallpaper on MIUI 12.5 and 13. The post supplies historical context only. |
+| [Redmi Note 10S report, April 2023](https://www.reddit.com/r/Xiaomi/comments/12ynpot/) | A second user describes gaining access in Themes on MIUI 13 / Android 12 and an installation error after updating to MIUI 14 / Android 13. The report gives no APK hash or package manager error code. |
+| APKMirror [552](https://www.apkmirror.com/apk/xiaomi-inc/wallpaper/miwallpaper-alpha-2-6-552-10262006-ogl-release/miwallpaper-alpha-2-6-552-10262006-ogl-android-apk-download/) and [551](https://www.apkmirror.com/apk/xiaomi-inc/wallpaper/wallpaper-alpha-2-6-551-09272134-ogl-release/miwallpaper-alpha-2-6-551-09272134-ogl-android-apk-download/) | The published file sizes and SHA-256 values match the Redmi 12C (H) and POCO F3 (I) samples respectively. Neither hash identifies the lost installer. |
+| APKMirror [546](https://www.apkmirror.com/apk/xiaomi-inc/wallpaper/wallpaper-alpha-2-6-546-07122040-ogl-release/wallpaper-alpha-2-6-546-07122040-ogl-android-apk-download/) | `ALPHA-2.6.546-07122040-ogl`, 61,800,477 bytes, SHA-256 `9fd364f812aae488f3820030fcc3fc8b479a2a176aa6473f7a2b3571d95b0e40`. Compare with the smaller POCO F4 file (K) bearing the same version name. |
+| [Android app versioning](https://developer.android.com/studio/publish/versioning) | Explains how Android uses `versionCode` for downgrade protection. Passing this check alone does not establish update compatibility. |
+
 ## Redmi Note 7 Global and Control Center blur
 
 | Evidence | Scope |
