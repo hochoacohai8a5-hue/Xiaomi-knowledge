@@ -18,6 +18,8 @@ For Global services, [verify the bundled APKs and replay the two provider helper
 
 For ads, [check the seven-ROM audit](software-tier-gates/ad-reproduction.md) and optionally verify the feature-bearing members in local APKs or JARs. Separate the code that decides a placement from code that reports a tier.
 
+For MIUI 12.5, [reproduce the Redmi Note 7 SystemUI results](devices/redmi-note-7.md#reproduce-offline). The offline check validates the saved 33 classification cases and 528 panel traces. Replaying the actual Dalvik instructions requires the matching Android 10 block OTA. The [phone procedure](guides/redmi-note-7-blur.md) separates the read-only baseline, optional edit and rollback.
+
 For graphics, [replay the isolated ARM64 writer](software-tier-gates/reproduction.md#replay-the-arm64-function) with two hash-matched files per build, or [check the static extracts](software-tier-gates/reproduction.md#verify-static-artifacts). These optional checks require local firmware files.
 
 ## 2. Check the actual APKs

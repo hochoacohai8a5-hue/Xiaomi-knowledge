@@ -1,0 +1,69 @@
+artifact	dex	class_and_signature	code_item_bytes
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;-><clinit>()V	0x1790
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;-><init>(Landroid/content/Context;)V	0x17e4
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->deviceLevelConcat(Ljava/lang/String; I)Ljava/lang/String;	0x16dc
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getDeviceLevel(I I)I	0x1504
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getDeviceLevel(I)I	0x14a8
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getDeviceLevelForCPU(Lcom/miui/performance/DeviceLevelUtils$DeviceLevel;)I	0x1590
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getDeviceLevelForGPU(Lcom/miui/performance/DeviceLevelUtils$DeviceLevel;)I	0x15c4
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getDeviceLevelForRAM()I	0x15f8
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getPlatformInfo()Ljava/lang/String;	0x1718
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getPlatformList(I)[Ljava/lang/String;	0x1768
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->getPlatformListId(Ljava/lang/String;)I	0x1624
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->initDeviceLevel()V	0x1828
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->isMiuiLiteVersion()Z	0x1410
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->isSupportPrune()Z	0x1440
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->judgelegalString(Ljava/lang/String; Ljava/lang/String;)Z	0x1460
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->obtainRam()I	0x1654
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->parseDefaultPlatformList()V	0x18b4
+MiuiBooster.jar	classes.dex	Lcom/miui/performance/DeviceLevelUtils;->parseDeviceLevelList(Ljava/lang/String;)V	0x1bcc
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;-><clinit>()V	0x390374
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->dump(Ljava/lang/String; Ljava/io/PrintWriter;)V	0x390524
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getBuildDeviceHighEnd()I	0x390218
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getBuildDeviceLowEnd()I	0x390254
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getBuildDeviceMiddleEnd()I	0x390290
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getDeviceLevel()I	0x3902cc
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getDeviceLevelOfCpuAndGpu()I	0x390338
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->getDeviceLevelTransitionAnimRatio()F	0x3901ec
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isHideStatusBarWhenEnterRecents()Z	0x3900f4
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isLowLevelDevice()Z	0x390114
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isLowLevelDeviceFromFolme()Z	0x390138
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isLowLevelOrLiteDevice()Z	0x390158
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isMiddleLevelDeviceFromFolme()Z	0x390188
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->isUseSimpleAnim()Z	0x3901a8
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->lambda$showStatusBar$471(Lcom/miui/home/launcher/Launcher; J Z)V	0x390588
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->setTaskViewLayerType(Lcom/miui/home/recents/views/TaskView; I)V	0x3905c4
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->showStatusBar(Lcom/miui/home/launcher/Launcher; Z J)V	0x390608
+MiuiHome.apk	classes.dex	Lcom/miui/home/launcher/common/DeviceLevelUtils;->showStatusBar(Lcom/miui/home/launcher/Launcher; Z)V	0x3905ec
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel()I	0x4e7674
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel(I I)I	0x4e76dc
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel(I)I	0x4e7694
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel1()I	0x4e7764
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel1(I)I	0x4e77e4
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel2(I I)I	0x4e78cc
+MiuiHome.apk	classes.dex	Lmiuix/animation/utils/DeviceUtils;->getDeviceLevel2(I)I	0x4e7838
+MiuiSystemUI.apk	classes.dex	Landroid/view/SurfaceControlCompat;->blurByWindowManager(Landroid/view/WindowManager$LayoutParams; F I)V	0x181a00
+MiuiSystemUI.apk	classes.dex	Landroid/view/SurfaceControlCompat;->setBlur(Landroid/view/WindowManager$LayoutParams; Landroid/view/ViewRootImpl; F I)V	0x181a70
+MiuiSystemUI.apk	classes.dex	Landroid/view/SurfaceControlCompat;->setBlurInternal(Landroid/view/ViewRootImpl; F I)V	0x181ab4
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/KeyguardCameraView$7;->onAnimationStart(Landroid/animation/Animator;)V	0x2686fc
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/KeyguardCameraView;->handleMoveDistanceChanged()V	0x26950c
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/KeyguardCameraView;->lambda$getBackIconAnim$19$KeyguardCameraView(Landroid/animation/ValueAnimator;)V	0x2699b8
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/utils/DeviceLevelUtils;-><clinit>()V	0x2a4150
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/utils/DeviceLevelUtils;->getAnimationDurationRatio()F	0x2a40f8
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/utils/DeviceLevelUtils;->getStaticObjectField(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/Class;)Ljava/lang/Object;	0x2a4124
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/utils/DeviceLevelUtils;->isLowEndDevice()Z	0x2a4074
+MiuiSystemUI.apk	classes.dex	Lcom/android/keyguard/utils/DeviceLevelUtils;->isLowGpuDevice()Z	0x2a40a4
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/controlcenter/QSControlDetail$3;->run()V	0x316dfc
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/controlcenter/QSControlDetail$4;->run()V	0x316e5c
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/controlcenter/QSControlDetail;->animateDetailVisibleDiff(Z Landroid/view/View; Landroid/view/View;)V	0x31782c
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowManager;->apply()V	0x32a940
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowManager;->applyBlurRatio(F)V	0x32a978
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowManager;->hasAdded()Z	0x32a810
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowManager;->setBlurRatio(F)V	0x32ac08
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowView$1;->onUpdate(Ljava/lang/Object; Lmiuix/animation/property/FloatProperty; F F Z)V	0x32acf0
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowView;->updateExpandHeight(F)V	0x32b968
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/statusbar/phone/NotificationPanelView$27;->onUpdate(Ljava/util/Map;)V	0x4002dc
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/statusbar/phone/NotificationPanelView;->updateStatusBarWindowBlur()V	0x407198
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/statusbar/phone/StatusBarWindowManager;->apply(Lcom/android/systemui/statusbar/phone/StatusBarWindowManager$State;)V	0x417c94
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/statusbar/phone/StatusBarWindowManager;->applyBlurRatio(Lcom/android/systemui/statusbar/phone/StatusBarWindowManager$State;)V	0x417d64
+MiuiSystemUI.apk	classes.dex	Lcom/android/systemui/statusbar/phone/StatusBarWindowManager;->setBlurRatio(F)V	0x4183b4

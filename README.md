@@ -15,7 +15,7 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 | Topic | What to check |
 | --- | --- |
 | [Animation and gestures](docs/software-tier-gates/animation.md) | Separate a rejected event, a simplified transition and missing icon artwork |
-| [Blur](docs/software-tier-gates/blur.md) | Dock, folders, Recents, widgets and WindowManager state |
+| [Blur](docs/software-tier-gates/blur.md) | Gray Control Center on MIUI 12.5, Launcher surfaces and WindowManager state |
 | [Advanced textures](docs/software-tier-gates/advanced-textures.md) | Switch visibility, user choice, glass and 29 package masks |
 | [SurfaceFlinger and Computility V1/V2](docs/software-tier-gates/surfaceflinger.md) | Why the 14T Pro EEA sample ships release 2 and requests 6 at startup |
 | [Google Revenue Share V3/V4](docs/software-tier-gates/google-revenue-share.md) | Init rules, legacy compatibility and conflicting properties |
@@ -29,6 +29,7 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 | Question | Where to start |
 | --- | --- |
+| Why does the Redmi Note 7 Global show a gray Control Center on MIUI 12.5? | [Android 10 SystemUI analysis](docs/devices/redmi-note-7.md) · [Restore blur and undo](docs/guides/redmi-note-7-blur.md) · [Khôi phục nền mờ](docs/guides/redmi-note-7-blur.vi.md) |
 | My 14T reads `v:1,c:2,g:2`. How can I try 3/3 and undo it? | [Check, change and restore with ADB](docs/guides/xiaomi-14t-animation.md) · [Hướng dẫn tiếng Việt](docs/guides/xiaomi-14t-animation.vi.md) |
 | What changed from Launcher 4.39 to 8.01? | [Version history, DEX comparison and the Dart/Rust transition](docs/launcher/README.md) |
 | Which condition affects a particular feature? | [146 searchable entries with method names and addresses](docs/launcher/catalog.md) |
@@ -68,4 +69,4 @@ Record the model, codename, region, firmware, package version and source of each
 
 See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain firmware and APKs separately. This project is independent of Xiaomi.
 
-Research snapshot · 30 December 2026
+Research snapshot · 31 December 2026

@@ -1,0 +1,15 @@
+['android.miui']
+high_device_cpu_list 0x11020021
+ ['kona', 'msmnile']
+middle_device_cpu_list 0x11020027
+ ['sdm845', 'lito', 'sm6150', 'atoll', 'sdm710', 'trinket', 'sdm660', 'bengal', 'mt6885', 'mt6873', 'mt6853', 'mt6785']
+low_device_cpu_list 0x11020024
+ ['msm8953', 'msm8937', 'mt6768', 'mt6765']
+high_device_gpu_list 0x11020022
+ ['kona', 'msmnile']
+middle_device_gpu_list 0x11020028
+ ['sdm845', 'lito', 'sm6150', 'atoll', 'sdm710', 'mt6885', 'mt6873', 'mt6853', 'mt6785']
+low_device_gpu_list 0x11020025
+ ['trinket', 'sdm660', 'bengal', 'msm8953', 'msm8937', 'mt6768', 'mt6765']
+white_list_device None
+white_list_device_level None

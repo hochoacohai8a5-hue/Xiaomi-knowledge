@@ -1,0 +1,10 @@
+systemui_caller	code_item_bytes	invoke_position_code_units
+Lcom/android/keyguard/KeyguardCameraView$7;->onAnimationStart(Landroid/animation/Animator;)V	0x2686fc	0x003e
+Lcom/android/keyguard/KeyguardCameraView;->handleMoveDistanceChanged()V	0x26950c	0x0011
+Lcom/android/keyguard/KeyguardCameraView;->lambda$getBackIconAnim$19$KeyguardCameraView(Landroid/animation/ValueAnimator;)V	0x2699b8	0x002e
+Lcom/android/systemui/miui/controlcenter/QSControlDetail$3;->run()V	0x316dfc	0x0000
+Lcom/android/systemui/miui/controlcenter/QSControlDetail$4;->run()V	0x316e5c	0x0000
+Lcom/android/systemui/miui/controlcenter/QSControlDetail;->animateDetailVisibleDiff(Z Landroid/view/View; Landroid/view/View;)V	0x31782c	0x0035
+Lcom/android/systemui/miui/controlcenter/QSControlDetail;->animateDetailVisibleDiff(Z Landroid/view/View; Landroid/view/View;)V	0x31782c	0x004f
+Lcom/android/systemui/miui/statusbar/phone/ControlPanelWindowManager;->applyBlurRatio(F)V	0x32a978	0x0024
+Lcom/android/systemui/statusbar/phone/StatusBarWindowManager;->applyBlurRatio(Lcom/android/systemui/statusbar/phone/StatusBarWindowManager$State;)V	0x417d64	0x000a

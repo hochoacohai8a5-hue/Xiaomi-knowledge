@@ -23,6 +23,8 @@ Dart initialization reaches V2, V1, then V0 at `0x1f5b49c`, `0x1f5b4d0` and `0x1
 
 ## The legacy list still has consumers
 
+The [Redmi Note 7 Global on MIUI 12.5](../devices/redmi-note-7.md) illustrates why the overload matters. With a simulated 4 GiB RAM input and `v:1,c:2,g:2`, MiuiBooster returns **1** from `getDeviceLevel(1)` and **2** from `getDeviceLevel(1, 3)`. The latter asks specifically for GPU. SystemUI caches that 2 and requests blur in both panels. The overall rating can remain low throughout the change.
+
 For a hands-on comparison on `degas`, see [changing the saved 2/2 entry and restoring it](../guides/xiaomi-14t-animation.md). A single-entry write replaces the entire list. Preserve any additional version entries.
 
 For the MiuiBooster builds in the [ten-ROM comparison](../../data/roms/builds.tsv) the key lives in the System settings namespace. Example records are `v:1,c:3,g:3` and `v:1,c:2,g:2`. Both pass the format check. The component range is 1–3. The validator permits lists with multiple version entries. A well-formed list can still lack a requested version.

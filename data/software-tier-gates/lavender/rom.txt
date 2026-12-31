@@ -1,0 +1,35 @@
+miui_LAVENDERGlobal_V12.5.1.0.QFGMIXM_6b7c4f76f0_10.0.zip
+https://bn.d.miui.com/V12.5.1.0.QFGMIXM/miui_LAVENDERGlobal_V12.5.1.0.QFGMIXM_6b7c4f76f0_10.0.zip
+https://cdnorg.d.miui.com/V12.5.1.0.QFGMIXM/miui_LAVENDERGlobal_V12.5.1.0.QFGMIXM_6b7c4f76f0_10.0.zip
+https://xmfirmwareupdater.com/miui/lavender/stable/V12.5.1.0.QFGMIXM/
+bytes 2315331945
+MD5 6b7c4f76f0b8fd7192a5d44680ed7fba
+SHA-256 2a1d250f77274e8e8ded366a209a9b2b13676c60dcc08a056de33cfe8e53d83b
+ZIP CRC checks passed for 34 entries.
+
+ota-property-files=metadata:69:313
+ota-required-cache=0
+ota-type=BLOCK
+post-build=xiaomi/lavender/lavender:10/QKQ1.190910.002/V12.5.1.0.QFGMIXM:user/release-keys
+post-build-incremental=V12.5.1.0.QFGMIXM
+post-sdk-level=29
+post-security-patch-level=2021-06-01
+post-timestamp=1626006220
+pre-device=lavender
+
+/system/build.prop
+ro.product.mod_device=lavender_global
+ro.miui.ui.version.name=V125
+ro.miui.has_real_blur=1
+ro.config.low_ram.threshold_gb=4
+
+/vendor/build.prop
+ro.board.platform=sdm660
+
+/system/etc/device_features/lavender.xml
+enable_miui_lite=false
+
+APK manifest values, version name, version code and target SDK
+com.android.systemui 20191213.0 201912130 29
+miui.systemui.plugin 1.0.0.36 1000036 29
+com.miui.home RELEASE-4.21.15.3113-06302141 421153113 29

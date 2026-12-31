@@ -12,10 +12,12 @@ from pathlib import Path
 
 if __package__:
     from .verify_ads import verify_ads
+    from .lavender.verify_blur import verify_tables as verify_lavender
     from .verify_services import verify_services
     from .verify_tiers import verify_tiers
 else:
     from verify_ads import verify_ads
+    from lavender.verify_blur import verify_tables as verify_lavender
     from verify_services import verify_services
     from verify_tiers import verify_tiers
 
@@ -180,6 +182,7 @@ def main():
     check_textures()
     verify_tiers()
     verify_services()
+    verify_lavender()
     verify_ads()
     manifest = DATA / "SHA256SUMS"
     paths = set()

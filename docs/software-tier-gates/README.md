@@ -9,7 +9,8 @@ A **software tier gate** is a decision a component makes using a device rating, 
 | Topic | Question |
 | --- | --- |
 | [Animation](animation.md) | Did Launcher accept the event and which transition did it choose? |
-| [Blur](blur.md) | Why can the dock be blurred while Recents lacks three layers? |
+| [Control Center blur on MIUI 12.5](blur.md#miui-125-control-center) | Why does changing the GPU rating alone switch two Redmi Note 7 panels away from gray? |
+| [Launcher blur](blur.md#which-part-of-the-ui-changed) | Why can the dock be blurred while Recents lacks three layers? |
 | [Advanced textures](advanced-textures.md) | Does Settings expose the control, and can this View use the material? |
 | [SurfaceFlinger and Computility](surfaceflinger.md) | What does the native writer request on HyperOS 3 and 4? |
 | [Google Revenue Share V3/V4](google-revenue-share.md) | Which init file sets the service tier, and what happens when two generations coexist? |
@@ -50,6 +51,7 @@ These runs use the getter fallback when a key is missing. All three runs use ove
 
 | Question | Deciding component | Evidence |
 | --- | --- | --- |
+| Which rating controls the gray background on Redmi Note 7 Global? | SystemUI compares the GPU field of version 1 with level 1 | [Android 10 replay](../devices/redmi-note-7.md) · [Restore](../guides/redmi-note-7-blur.md) · [Tiếng Việt](../guides/redmi-note-7-blur.vi.md) |
 | How did the old 14T CPU/GPU entry become 2/2 or 3/3? | MiuiBooster, platform arrays, device overrides and saved System settings | [Ten Global OTAs](../devices/xiaomi-14t.md) |
 | Which tier affects a Launcher animation or stacked Recents? | The installed MiuiHome version, including Dart and native consumers | [Device classification](../framework/device-levels.md) and [Launcher history](../launcher/README.md) |
 | When did Xiaomi's material controls appear in these samples? | SkiaRenderEngine and Xiaomi extensions to WindowManager | [MIUI 14 to HyperOS 2](surfaceflinger.md#earlier-readers) |
@@ -63,7 +65,7 @@ These runs use the getter fallback when a key is missing. All three runs use ove
 | Input | Consumer in this research | What its value means |
 | --- | --- | --- |
 | `ro.com.miui.rsa.search` and `ro.com.miui.rsa.feature` | Launcher and App Vault | Service policy for a specific consumer. A value of `tier3` says nothing about V2 device level 3. |
-| `Settings.System.deviceLevelList` | Legacy consumers, including Launcher paths | In `v:1,c:3,g:3`, `v:1` selects a record. The raw 3/3 is a legacy rating. |
+| `Settings.System.deviceLevelList` | Legacy consumers, including MIUI 12.5 SystemUI on the Note 7 and selected Launcher paths | In `v:1,c:3,g:3`, `v:1` selects a record. The raw 3/3 is a legacy rating. |
 | `persist.sys.computility.cpulevel` and `.gpulevel` | SurfaceFlinger on the seven sampled HyperOS 3 and 4 builds | The lower of the two V1 ratings. A 4/4 pair gives a minimum of 4. |
 | `persist.sys.computilityV2.devicelevel` | The sampled HyperOS 4 writer | A separate input. Neither V2 CPU nor V2 GPU is read directly by this function. |
 | `persist.sys.advanced_visual_release` | Several View APIs and other graphical consumers | A version of the visual feature set. SurfaceFlinger can write it. |

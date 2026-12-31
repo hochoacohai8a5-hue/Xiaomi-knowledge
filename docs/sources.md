@@ -2,7 +2,7 @@
 
 [Project](../README.md) · [Methods](methods.md) · [Data index](../data/README.md)
 
-Review date · 30 December 2026. Links can change. The package identifiers, selected line numbers and digests in this repository describe the research snapshot.
+Review date · 31 December 2026. Links can change. The package identifiers, selected line numbers and digests in this repository describe the research snapshot.
 
 ## Primary material
 
@@ -16,6 +16,14 @@ Review date · 30 December 2026. Links can change. The package identifiers, sele
 | Xiaomi [14T](https://www.mi.com/global/product/xiaomi-14t/specs/) and [14T Pro](https://www.mi.com/global/product/xiaomi-14t-pro/specs/) specifications | Dimensity 8300-Ultra vs 9300+. The [POCO X6 Pro specifications](https://www.po.co/global/product/poco-x6-pro/specs/) provide a second 8300-Ultra example. No device-level defaults follow from those pages. |
 | Xiaomi [HyperOS 4 for China](https://hyperos.mi.com/) | Soft Glass and interactive lighting footnotes name Snapdragon 8 Elite, Dimensity 9500 and XRING O1 3 nm families with product-specific conditions. Regional scope matters. |
 | Vietnamese [14T](https://www.mi.com/vn/support/faq/details/KA-507393/) and [Pro](https://www.mi.com/vn/support/faq/details/KA-507383/) FAQs, Global [14T](https://www.mi.com/global/support/faq/details/KA-503761/) and [Pro](https://www.mi.com/global/support/faq/details/KA-503763/) FAQs | The documentation claim. Compare with the [code and property evidence](devices/advanced-textures.md). |
+
+## Redmi Note 7 Global and Control Center blur
+
+| Evidence | Scope |
+| --- | --- |
+| [Recovery OTA identity](../data/software-tier-gates/lavender/rom.txt), [nine file digests](../data/software-tier-gates/lavender/files.tsv) and [firmware listing](https://xmfirmwareupdater.com/miui/lavender/stable/V12.5.1.0.QFGMIXM/) | Full Global Android 10 block OTA acquired 2026-12-30. The [analysis](devices/redmi-note-7.md) uses the bundled SystemUI and MiuiBooster. |
+| [Global release report](https://forum.miuiturkiye.net/konu/redmi-note-7-global-kararli-v12-5-1-0-qfgmixm-indirme-linkleri.114826/), [Note 7 discussion](https://forum.miuiturkiye.net/konu/redmi-note-7-kullanici-yorumlari.39551/page-54) and [Xiaomiui guide](https://xiaomiui.net/miui-12-miui-12-5-missing-gaussian-blur-on-control-center-290/) | Reports of gray and historical use of SetEdit with 3/3. The GPU-only comparison comes from the [panel replay](../data/software-tier-gates/lavender/branches.tsv). |
+| Xiaomi [USB debugging](https://www.mi.com/global/support/article/KA-06515/), Android [ADB](https://developer.android.com/tools/adb) and [AOSP settings commands](https://android.googlesource.com/platform/cts/+/0ea5a0765df24f1e06b349e9dd16e12cd98f2f4c/hostsidetests/devicepolicy/src/com/android/cts/devicepolicy/BaseDevicePolicyTest.java) | Connection and numeric user syntax for the [English](guides/redmi-note-7-blur.md) and [Vietnamese](guides/redmi-note-7-blur.vi.md) guides. Actual permissions depend on the device. |
 
 ## Global services and advertising
 

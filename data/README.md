@@ -18,6 +18,18 @@ Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as t
 | [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
 | [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
 
+### MIUI 12.5 on Redmi Note 7 Global
+
+[Case study and reproduction](../docs/devices/redmi-note-7.md) · [Vietnamese explorer](../reports/vi/Redmi-Note-7-Global-Control-Center.html)
+
+This Android 10 block OTA is separate from the 13-build graphics set above. All files below refer to `V12.5.1.0.QFGMIXM`.
+
+| Files | What to look up |
+| --- | --- |
+| [rom.txt](software-tier-gates/lavender/rom.txt), [files.tsv](software-tier-gates/lavender/files.tsv), [arrays.txt](software-tier-gates/lavender/arrays.txt) | Firmware identity, package versions, nine file digests and base CPU/GPU arrays for `sdm660`. |
+| [methods.tsv](software-tier-gates/lavender/methods.tsv), [callsites.tsv](software-tier-gates/lavender/callsites.tsv) | 68 DEX method offsets in bytes and nine calls to `isLowGpuDevice()` with positions in 16-bit code units. |
+| [levels.tsv](software-tier-gates/lavender/levels.tsv), [branches.tsv](software-tier-gates/lavender/branches.tsv) | 33 classifier results and 528 SystemUI traces. `None` means an absent key. `observed_calls` records mocked API calls during Dalvik replay. |
+
 ### Global services
 
 [Google Revenue Share](../docs/software-tier-gates/google-revenue-share.md) · [Replay and DEX verification](../docs/software-tier-gates/service-reproduction.md)
