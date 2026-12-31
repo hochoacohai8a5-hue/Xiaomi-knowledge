@@ -8,6 +8,7 @@ Start by identifying what went missing. A tap can be discarded before a transiti
 
 | Symptom | First check | Evidence |
 | --- | --- | --- |
+| Unlocking returns to an open app with different motion | Keyguard exit flags, framework XML and SystemUI callback | [Animation Viewpoint](../animation-history/animation-viewpoint.md) |
 | A quick second Home or Recents action does nothing | Event ID, elapsed time and Launcher build | [G106](../launcher/catalog.md#g106) and [G107](../launcher/catalog.md#g107) |
 | Opening an app changes the source tag or spring behavior | Dart open/close branch and its startup checks | [G016](../launcher/catalog.md#g016) and [G021](../launcher/catalog.md#g021) |
 | Fast launch is unavailable | Internal Rust open/close result, window context and shortcut type | [G017](../launcher/catalog.md#g017) and [G022](../launcher/catalog.md#g022) |

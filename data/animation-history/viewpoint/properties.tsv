@@ -1,0 +1,7 @@
+build	path	declaration	file_sha256
+OS1.0.8.0.TGCMIXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	6d9ded059abd81779ef9ca62c358af7231868ff5bef073baff9b6043b5971c35
+OS1.0.9.0.TKEMIXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	14845098826b01bf001b5ecd5ec7dfe7759af60012a6555d14f383236b243ed8
+V14.0.1.0.TKETRXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	e14405586565ec52804bd7355df910b6480c81575e78f2ec3252b792922ac5d5
+V14.0.11.0.TKLMIXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	af4c4e8730c45f66d8d909f57079270cfc6a379edce78305ef505087ef3c0fd2
+V14.0.3.0.TKEMIXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	ecf02241c882cb0f0b04d3aa7fde86ff32e65611bdfce17b7aa637b50d42057b
+V14.0.4.0.TKEMIXM	system_ext/etc/build.prop	persist.wm.enable_remote_keyguard_animation=0	230729e4f6217ee8b7eea7b357e38428092eb7d3cbc248486387961b4209d5b1

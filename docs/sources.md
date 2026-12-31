@@ -8,6 +8,7 @@ Review date · 31 December 2026. Links can change. The package identifiers, sele
 
 | Material | Scope and use |
 | --- | --- |
+| [Animation Viewpoint](../data/animation-history/viewpoint/README.md) · [95 recovery OTAs](../data/animation-history/viewpoint/roms.tsv) | Four complete Global ZIPs and 91 range-read builds. The [resource matrix](../data/animation-history/viewpoint/resources.tsv) and [code locations](../data/animation-history/viewpoint/methods.tsv) distinguish XML contents from eligible app transitions. |
 | [Six APK identities](../data/launcher/builds.tsv) and [native library hashes](../data/launcher/libraries.tsv) | Input identity, manifest SDKs, versions, ABIs and certificate SHA-256. The supplied APKs determine the code findings. |
 | [Ten Xiaomi OTA URLs](../data/roms/ota.tsv) and [file manifest](../data/roms/files.tsv) | Global `degas`. See [operation records](../data/roms/payload-ops.tsv) for the exact verified payload ranges. |
 | [Software Tier Gates OTA set](../data/software-tier-gates/roms.tsv) and [92 extracted file hashes](../data/software-tier-gates/files.tsv) | 13 builds across Xiaomi 13, 14T, 14T Pro and 17. See [Skia call sites](../data/software-tier-gates/skia.tsv), [method descriptors](../data/software-tier-gates/methods.tsv) and [native runs](../data/software-tier-gates/native.json). |

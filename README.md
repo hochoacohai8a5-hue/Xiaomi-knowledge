@@ -25,6 +25,12 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 **Reproduce the results** · [RSA reader audit](docs/software-tier-gates/ad-reproduction.md) · [1,404 Launcher trials](docs/software-tier-gates/service-reproduction.md) · [1,750 SurfaceFlinger trials](docs/software-tier-gates/reproduction.md) · [Offline graphics explorer](reports/en/Software-Tier-Gates.html)
 
+## Animation History
+
+**Why does the app shrink on a Redmi Note 11S and grow on a Redmi Note 11 when you unlock?** The [Animation Viewpoint study](docs/animation-history/animation-viewpoint.md) traces the change to a single XML file between two MIUI 14 Global builds. Only `fleur` carries the 109.99755859375% → 100% variant in this sample. On later devices, the SystemUI callback can change while the XML stays identical.
+
+[Browse Animation History](docs/animation-history/README.md) · [Tiếng Việt](docs/animation-history/animation-viewpoint.vi.md) · [95 builds and binary evidence](data/animation-history/viewpoint/README.md)
+
 ## Explore the research
 
 | Question | Where to start |

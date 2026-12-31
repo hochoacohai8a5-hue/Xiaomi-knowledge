@@ -1,0 +1,44 @@
+id	element	attribute	type	data	exact_percent
+150613a2fb91	scale	duration	0x10	0x0000012c	
+150613a2fb91	scale	pivotX	0x06	0x40000030	50%
+150613a2fb91	scale	pivotY	0x06	0x40000030	50%
+150613a2fb91	scale	fromXScale	0x06	0x008ccc20	109.99755859375%
+150613a2fb91	scale	toXScale	0x06	0x00000100	100%
+150613a2fb91	scale	fromYScale	0x06	0x008ccc20	109.99755859375%
+150613a2fb91	scale	toYScale	0x06	0x00000100	100%
+5f6e10c68043	translate	duration	0x10	0x0000012c	
+5f6e10c68043	translate	fromYDelta	0x06	0x008ccc21	109.99755859375%p
+5f6e10c68043	translate	toYDelta	0x04	0x00000000	
+a28e05d49319	scale	duration	0x10	0x0000012c	
+a28e05d49319	scale	pivotX	0x06	0x40000030	50%
+a28e05d49319	scale	pivotY	0x06	0x40000030	50%
+a28e05d49319	scale	fromXScale	0x06	0x79999a30	95.00000476837158203125%
+a28e05d49319	scale	toXScale	0x06	0x00000100	100%
+a28e05d49319	scale	fromYScale	0x06	0x79999a30	95.00000476837158203125%
+a28e05d49319	scale	toYScale	0x06	0x00000100	100%
+bea6b1670003	scale	duration	0x10	0x0000012c	
+bea6b1670003	scale	pivotX	0x06	0x40000030	50%
+bea6b1670003	scale	pivotY	0x06	0x40000030	50%
+bea6b1670003	scale	fromXScale	0x06	0x79999a30	95.00000476837158203125%
+bea6b1670003	scale	toXScale	0x06	0x00000100	100%
+bea6b1670003	scale	fromYScale	0x06	0x79999a30	95.00000476837158203125%
+bea6b1670003	scale	toYScale	0x06	0x00000100	100%
+db22abfbfe7a	set	startOffset	0x10	0x00000064	
+db22abfbfe7a	translate	duration	0x10	0x0000012c	
+db22abfbfe7a	translate	fromYDelta	0x06	0x008ccc21	109.99755859375%p
+db22abfbfe7a	translate	toYDelta	0x04	0x00000000	
+dbc7f0135f23	alpha	duration	0x10	0x000000e9	
+dbc7f0135f23	alpha	startOffset	0x10	0x00000050	
+dbc7f0135f23	alpha	fromAlpha	0x04	0x00000000	
+dbc7f0135f23	alpha	toAlpha	0x04	0x3f800000	
+dbc7f0135f23	translate	duration	0x10	0x000000e9	
+dbc7f0135f23	translate	startOffset	0x10	0x00000050	
+dbc7f0135f23	translate	fromYDelta	0x06	0x06666631	4.99999523162841796875%p
+dbc7f0135f23	translate	toYDelta	0x04	0x00000000	
+e0eb8a053b05	scale	duration	0x10	0x00000190	
+e0eb8a053b05	scale	pivotX	0x06	0x40000030	50%
+e0eb8a053b05	scale	pivotY	0x06	0x40000030	50%
+e0eb8a053b05	scale	fromXScale	0x06	0x00999920	119.9981689453125%
+e0eb8a053b05	scale	toXScale	0x06	0x00000100	100%
+e0eb8a053b05	scale	fromYScale	0x06	0x00999920	119.9981689453125%
+e0eb8a053b05	scale	toYScale	0x06	0x00000100	100%

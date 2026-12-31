@@ -4,6 +4,16 @@
 
 Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as text. Empty fields indicate unrecorded data. [SHA256SUMS](SHA256SUMS) covers data and report files with paths relative to the repository root. It provides a consistency check for this snapshot.
 
+## Animation History
+
+[Animation Viewpoint](../docs/animation-history/animation-viewpoint.md) · [Data guide](animation-history/viewpoint/README.md) · [Local APK checker](../tools/viewpoint.py)
+
+| Files | What to look up |
+| --- | --- |
+| [ROMs](animation-history/viewpoint/roms.tsv) and [resource matrix](animation-history/viewpoint/resources.tsv) | 95 builds across ten codenames, UTC build times and 846 lock-screen XML entries. |
+| [Member hashes](animation-history/viewpoint/members.tsv) and [typed values](animation-history/viewpoint/values.tsv) | Exact scale words, parent-relative translations and animation timing. |
+| [Methods](animation-history/viewpoint/methods.tsv) and [properties](animation-history/viewpoint/properties.tsv) | Selected DEX, ODEX and VDEX locations, listing hashes and Android 13 remote animation defaults. |
+
 ## Software Tier Gates
 
 [Study](../docs/software-tier-gates/README.md) · [Global services](#global-services) · [Graphics reproduction](../docs/software-tier-gates/reproduction.md) · [English offline explorer](../reports/en/Software-Tier-Gates.html)

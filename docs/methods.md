@@ -14,6 +14,8 @@ This checks the hash manifest, bilingual catalog IDs and build sets, branch coun
 
 To inspect the most important change by hand, find row 21 in each `white_list_device` and `white_list_device_level` array for OS1.0.8.0 and OS2.0.2.0 in [the resource table](../data/roms/resource-items.tsv). The position column starts at one. The XML line is a location in Apktool output.
 
+For [Animation Viewpoint](animation-history/animation-viewpoint.md#reproduce-the-comparison), compare the lock-screen XML digests in a local framework-res.apk and decode the exact scale words. Check the Keyguard path separately.
+
 For Global services, [verify the bundled APKs and replay the two provider helpers](software-tier-gates/service-reproduction.md). The offline verifier checks the saved traces against their input grids. [On-device checks](software-tier-gates/service-reproduction.md#check-a-running-phone) inspect the installed packages and active user separately.
 
 For ads, [check the seven-ROM audit](software-tier-gates/ad-reproduction.md) and optionally verify the feature-bearing members in local APKs or JARs. Separate the code that decides a placement from code that reports a tier.
