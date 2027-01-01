@@ -18,6 +18,18 @@ Review date · 31 December 2026. Links can change. The package identifiers, sele
 | Xiaomi [HyperOS 4 for China](https://hyperos.mi.com/) | Soft Glass and interactive lighting footnotes name Snapdragon 8 Elite, Dimensity 9500 and XRING O1 3 nm families with product-specific conditions. Regional scope matters. |
 | Vietnamese [14T](https://www.mi.com/vn/support/faq/details/KA-507393/) and [Pro](https://www.mi.com/vn/support/faq/details/KA-507383/) FAQs, Global [14T](https://www.mi.com/global/support/faq/details/KA-503761/) and [Pro](https://www.mi.com/global/support/faq/details/KA-503763/) FAQs | The documentation claim. Compare with the [code and property evidence](devices/advanced-textures.md). |
 
+## Power menu
+
+Reviewed 1 January 2027. The [history](../ui/ui%20power%20menu/ui%20history/README.md) separates historical reporting, Xiaomi firmware evidence and an experimental implementation with no hardware validation.
+
+| Material | What it establishes |
+| --- | --- |
+| [MIUIPolska](https://miuipolska.pl/nowy-wyglad-menu-zasilania-oraz-sterowania-glosnoscia-w-miui/) and [AnTuTu](https://www.antutu.com/doc/123611) | The MIUI 12 beta build number, restricted activation, Xiaomi.eu's own change and the direction of the two gestures in November 2020. |
+| [Global recovery archives and artifact digests](../data/power-menu/roms.tsv) and [decision sites](../data/power-menu/routes.tsv) | Static routing and fallback evidence on six codenames. Build time comes from OTA metadata. |
+| AOSP [GlobalActions](https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/policy/GlobalActions.java), [PluginInstanceManager](https://android.googlesource.com/platform/frameworks/base/+/214bf65c95684662cf35284b381b8595baefaee1/packages/SystemUI/shared/src/com/android/systemui/shared/plugins/PluginInstanceManager.java) and [PluginActionManager](https://android.googlesource.com/platform/frameworks/base/+/64eaba03c5db8b431aef8a88d40593631951fe99/packages/SystemUI/shared/src/com/android/systemui/shared/plugins/PluginActionManager.java) | Platform comparisons for timeout and plugin loading. The region-specific decisions come from Xiaomi DEX. |
+| [Magisk guide](https://topjohnwu.github.io/Magisk/guides.html) and [CLI](https://topjohnwu.github.io/Magisk/tools.html), [KernelSU module guide](https://kernelsu.org/guide/module.html) and [recovery](https://kernelsu.org/guide/rescue-from-bootloop.html) | Module layout, pre-mount timing, mount support, installation and rescue procedures. |
+| [LSPosed](https://github.com/LSPosed/LSPosed), [Xposed method callbacks](https://api.xposed.info/reference/de/robv/android/xposed/XC_MethodHook.html), [ADB](https://developer.android.com/tools/adb) and [apksigner](https://developer.android.com/tools/apksigner) | Host and tooling contracts. These references do not certify the trial on MIUI. |
+
 ## Super Wallpaper
 
 The [activation history](software-tier-gates/super-wallpaper.md) draws on an owner's firsthand account of four Redmi phones. The Geometry comparison, missing AOD stage and remembered installer name come from that account. The original update APK and frame-time measurements are unavailable.

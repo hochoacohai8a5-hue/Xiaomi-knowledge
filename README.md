@@ -26,6 +26,19 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 **Reproduce the results** · [RSA reader audit](docs/software-tier-gates/ad-reproduction.md) · [1,404 Launcher trials](docs/software-tier-gates/service-reproduction.md) · [1,750 SurfaceFlinger trials](docs/software-tier-gates/reproduction.md) · [Offline graphics explorer](reports/en/Software-Tier-Gates.html)
 
+## UI
+
+### [UI Power Menu](ui/ui%20power%20menu/README.md)
+
+**Why does the Redmi Note 11 get the slider while a Redmi Note 12 4G still shows four buttons?** Two MIUI 14 Global builds ship byte-identical plugin APKs and theme archives. Their SystemUI hosts make different choices. The firmware study follows four paths from Android 11 to 13 and compares the defaults in HyperOS 1.
+
+| Read | English | Tiếng Việt |
+| --- | --- | --- |
+| MIUI 12 Beta → HyperOS 1 | [UI history](ui/ui%20power%20menu/ui%20history/README.md) | [Lịch sử menu nguồn](ui/ui%20power%20menu/ui%20history/README.vi.md) |
+| Experimental module · **no physical-device tests** | [Build, try and remove](ui/ui%20power%20menu/get%20new%20power%20ui%20menu%20on%20unsupported%20devices/README.md) | [Tự build, cài thử và gỡ · chưa thử trên máy thật](ui/ui%20power%20menu/get%20new%20power%20ui%20menu%20on%20unsupported%20devices/README.vi.md) |
+
+[UI index](ui/README.md) · [26 firmware records and DEX locations](data/power-menu/README.md) · [Source and tests](tools/power-menu/README.md)
+
 ## Animation History
 
 **Why does the app shrink on a Redmi Note 11S and grow on a Redmi Note 11 when you unlock?** The [Animation Viewpoint study](docs/animation-history/animation-viewpoint.md) traces the change to a single XML file between two MIUI 14 Global builds. Only `fleur` carries the 109.99755859375% → 100% variant in this sample. On later devices, the SystemUI callback can change while the XML stays identical.
@@ -76,4 +89,4 @@ Record the model, codename, region, firmware, package version and source of each
 
 See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain firmware and APKs separately. This project is independent of Xiaomi.
 
-Research snapshot · 31 December 2026
+Research snapshot · 1 January 2027

@@ -4,6 +4,12 @@
 
 Tables use UTF-8 and tabs. Keep IDs, digests, literal strings and addresses as text. Empty fields indicate unrecorded data. [SHA256SUMS](SHA256SUMS) covers data and report files with paths relative to the repository root. It provides a consistency check for this snapshot.
 
+## Power menu
+
+[Evidence guide](power-menu/README.md) · [26 ROMs and file digests](power-menu/roms.tsv) · [Decision methods and offsets](power-menu/routes.tsv) · [UI history](../ui/ui%20power%20menu/ui%20history/README.md)
+
+The 26 Global builds include 11 predicted grids and 15 predicted sliders. The [experimental controller](../tools/power-menu/README.md) accepts only the 11 exact grid profiles. Device behavior remains untested.
+
 ## Animation History
 
 [Animation Viewpoint](../docs/animation-history/animation-viewpoint.md) · [Data guide](animation-history/viewpoint/README.md) · [Local APK checker](../tools/viewpoint.py)

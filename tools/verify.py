@@ -226,6 +226,65 @@ def check_super_wallpaper():
     print("Super Wallpaper: 20 ROMs, 16 distinct APKs, 12 Themes pairs and 3 device arrays")
 
 
+def check_power_menu():
+    """Verify the derived ROM pairs and the subset accepted by the trial."""
+    folder = DATA / "power-menu"
+    roms = {row["rom"]: row for row in read(folder, "roms.tsv")}
+    routes = {row["rom"]: row for row in read(folder, "routes.tsv")}
+    check(len(roms) == 26 and roms.keys() == routes.keys(), "Power menu ROMs")
+    check(len({r["codename"] for r in roms.values()}) == 6, "Power menu devices")
+    check(Counter(r["route"] for r in routes.values()) ==
+          {"direct11": 1, "policy11": 2, "loader12": 4, "loader13": 4, "plugin": 15},
+          "Power menu routes")
+    check(sum(bool(r["services_sha256"]) for r in roms.values()) == 12, "services.jar coverage")
+    lab = ROOT / "tools" / "power-menu"
+    profiles = (lab / "module/profiles.txt").read_text(encoding="utf-8").splitlines()
+    compiled = (lab / "app/src/Profiles.java").read_text(encoding="utf-8")
+    cases = re.findall(r'case "([^"]+)": return sdk == (\d+) && route\.equals\("([^"]+)"\)', compiled)
+    expected = []
+    for version, rom in roms.items():
+        # The four OS1 recovery packages use V816 in the build fingerprint.
+        fingerprint_version = version.replace("OS1.", "V816.", 1)
+        check(version.endswith("MIXM") and version in rom["ota"] and
+              f"/{fingerprint_version}:user/" in rom["fingerprint"], version)
+        for name in ("host_sha256", "plugin_sha256", "powermenu_sha256", "manifest_xml_sha256"):
+            check(re.fullmatch("[a-f0-9]{64}", rom[name]), (version, name))
+        route = routes[version]["route"]
+        check(routes[version]["predicted_ui"] == ("slider" if route == "plugin" else "grid"),
+              (version, route))
+        if route == "plugin":
+            check(not routes[version]["legacy_call_or_reject"], version)
+            continue
+        sdk = rom["sdk"]
+        check(sdk == {"direct11": "30", "policy11": "30",
+                      "loader12": "31", "loader13": "33"}[route], version)
+        service = rom["services_sha256"] if sdk == "30" else "-"
+        check(service and rom["mod_device"].endswith("_global"), version)
+        expected.append(" ".join([version, sdk, rom["mod_device"], route,
+                                  rom["host_sha256"], rom["plugin_sha256"], service]))
+    check(sorted(profiles) == sorted(expected), "Power menu controller profiles")
+    check(sorted(cases) == sorted((v[0], v[1], v[3]) for v in map(str.split, expected)),
+          "Power menu APK profiles")
+    for before, after in (("V14.0.3.0.TKEMIXM", "V14.0.4.0.TKEMIXM"),
+                          ("V14.0.2.0.TGCMIXM", "V14.0.3.0.TGCMIXM")):
+        check(roms[before]["codename"] == roms[after]["codename"] and
+              roms[before]["powermenu_sha256"] == roms[after]["powermenu_sha256"] and
+              routes[before]["route"] == "loader13" and routes[after]["route"] == "plugin" and
+              routes[before]["international_flag"] == routes[after]["package_read"] == "0x002b",
+              (before, after))
+    a, b = "V14.0.4.0.TGCMIXM", "V14.0.14.0.TMTMIXM"
+    check(all(roms[a][k] == roms[b][k] for k in ("plugin_sha256", "powermenu_sha256")) and
+          roms[a]["host_sha256"] != roms[b]["host_sha256"] and
+          (routes[a]["route"], routes[b]["route"]) == ("plugin", "loader13"),
+          "spes and tapas paired APKs")
+    hyper = [r for v, r in routes.items() if v.startswith("OS1.")]
+    check(len(hyper) == 4 and all(r["route"] == "plugin" for r in hyper) and
+          Counter(r["default_or_legacy"] for r in hyper) ==
+          {"MiuiGlobalActions (SystemUI)": 3, "GlobalActionsDialogLite": 1},
+          "HyperOS 1 defaults")
+    print("Power menu: 26 ROMs, 11 grid profiles, 15 predicted sliders, 4 trial routes")
+
+
 def main():
     check_launcher()
     check_roms()
@@ -235,6 +294,7 @@ def main():
     verify_lavender()
     verify_ads()
     check_super_wallpaper()
+    check_power_menu()
     verify_viewpoint()
     manifest = DATA / "SHA256SUMS"
     paths = set()

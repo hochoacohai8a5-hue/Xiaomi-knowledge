@@ -1,0 +1,6 @@
+id=xk_miui_menu
+name=Xiaomi Knowledge - MIUI Power Menu Trial
+version=0.1.0
+versionCode=1
+author=Xiaomi Knowledge Lab
+description=Opt-in single boot controller for the separate LSPosed APK. No ROM file replacements. See control.sh.
