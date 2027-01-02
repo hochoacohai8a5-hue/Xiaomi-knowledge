@@ -9,6 +9,7 @@ A **software tier gate** is a decision a component makes using a device rating, 
 | Topic | Question |
 | --- | --- |
 | [Redmi Note 12 4G](tapas.md) · [Tiếng Việt](tapas.vi.md) | Why can Home recover a fly-in and lose the icon on a settled swipe? [Trace and verification](../../data/software-tier-gates/tapas/README.md) |
+| [Tapas Kitchen](../../tools/tapas-kitchen/README.md) · [Tiếng Việt](../../tools/tapas-kitchen/README.vi.md) | Build, scope, verify and remove separate 11727 and 11770 profiles. Experimental source only. |
 | [Animation](animation.md) | Did Launcher accept the event and which transition did it choose? |
 | [Control Center blur on MIUI 12.5](blur.md#miui-125-control-center) | Why does changing the GPU rating alone switch two Redmi Note 7 panels away from gray? |
 | [Launcher blur](blur.md#which-part-of-the-ui-changed) | Why can the dock be blurred while Recents lacks three layers? |

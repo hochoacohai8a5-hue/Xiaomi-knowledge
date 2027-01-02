@@ -4,7 +4,7 @@
 
 **Ngày 02/01/2027.** Máy thử duy nhất là Redmi Note 12 4G (`tapas`) 4 GB RAM, 128 GB lưu trữ, Snapdragon 685, Global OS2.0.208.0.VMTMIXM, Android 15, API 35. Máy dùng HyperUnlocked, điều hướng cử chỉ, Launcher hệ thống và người dùng 0. Cả khi cài MiuiHome của Xiaomi 14T, log vẫn được ghi trên Redmi. Các thiết bị khác chỉ cung cấp mẫu phần mềm để đối chiếu.
 
-**Kết quả.** Đã khôi phục hiệu ứng icon bay vào vị trí lúc mở khóa trên 11727. Trên 11770, can thiệp riêng vào hình học giúp mở app từ icon. Còn bốn lượt vuốt muộn ở `pace` mất đích icon. Riêng `multi` từng khiến người thử không thoát được app khi chuyển nhanh A → B → C. Không dùng cấu hình này hằng ngày. Kho lưu kết quả và công cụ chỉ đọc, không phát hành module thử nghiệm.
+**Kết quả.** Đã khôi phục hiệu ứng icon bay vào vị trí lúc mở khóa trên 11727. Trên 11770, can thiệp riêng vào hình học giúp mở app từ icon. Còn bốn lượt vuốt muộn ở `pace` mất đích icon. Riêng `multi` từng khiến người thử không thoát được app khi chuyển nhanh A → B → C. Không dùng cấu hình này hằng ngày. Kho không phát hành APK thử nghiệm. [Tự build và triển khai bằng Tapas Kitchen](../../tools/tapas-kitchen/README.vi.md) với bốn profile rút gọn. Mã mới chưa chạy trên điện thoại thật.
 
 ## Từ SystemUI đến ba cách xếp hạng trong Launcher
 

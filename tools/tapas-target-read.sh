@@ -19,8 +19,8 @@ tapas_target_read() (
         echo "MiuiHome PID=$pid, $mode. Có thể lộ tên ứng dụng. Không đăng log công khai." >&2
         if [ "$mode" = live ]; then
             adb shell dumpsys package com.miui.home | awk '/versionName=/{if (!seen++) print}' >&2
-            adb logcat -b main -d -v threadtime --pid="$pid" Tapas14T:I '*:S' |
-                awk '/Tapas14T *: READY /{v=$0} END{if (v!="")print v;else print "Không thấy READY của PID này. Không suy đoán profile."}' >&2
+            adb logcat -b main -d -v threadtime --pid="$pid" Tapas14T:I TapasKitchen:I '*:S' |
+                awk '/(Tapas14T|TapasKitchen) *: READY /{v=$0} END{if (v!="")print v;else print "Không thấy READY của PID này. Không suy đoán profile."}' >&2
             echo "Chỉ quan sát vuốt một app về Home. Dừng bằng Ctrl+C. PID đổi thì chạy lại." >&2
         fi
         ;;
@@ -48,7 +48,7 @@ tapas_target_read() (
     $1 !~ /^[0-9][0-9]-[0-9][0-9]$/ || $3 !~ /^[0-9]+$/ || /LSPlant|class_linker.cc/ {next}
     {
       p=$3; s=$0; sub(/^[^:]*:[^:]*:[^:]*:[[:space:]]*/,"",s)
-      if($0 ~ /Tapas14T *: (READY |BASE |ICON_|PACE |SPRING |PAIR )/) {
+      if($0 ~ /(Tapas14T|TapasKitchen) *: (READY |BASE |ICON_|PACE |SPRING |PAIR )/) {
         show(s)
         if (s ~ /^READY /) {delete tick[p]; delete last[p]}
         if (s ~ /^PACE OPEN_FROM_HOME id=/) {

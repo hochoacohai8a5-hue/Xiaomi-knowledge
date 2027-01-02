@@ -63,4 +63,4 @@ bash tools/tapas-target-read.sh live
 
 Dòng đầu lọc bộ đệm theo PID hiện tại. Dòng sau theo dõi tới khi bấm Ctrl+C. Có thể dùng `history PID` cho một tiến trình cũ còn log, kiểm tra thời gian vì PID có thể được dùng lại. Dùng `offline < local-threadtime.txt` cho log riêng có sẵn. Script có thể in tên gói và activity. Xem lại và lược bỏ dữ liệu cá nhân trước khi chia sẻ. Bộ lọc đã được thử với ADB mô phỏng, chưa được xác nhận trên điện thoại.
 
-**Do not reproduce the three-app stall.** No trial installer or persistent workaround is provided. Tắt thử nghiệm song song trước khi đo lại. Không chủ động làm sập SystemUI. Khi dùng SSH, chạy script bằng Bash riêng để lỗi lệnh con không làm mất phiên shell.
+**Do not reproduce the three-app stall.** The separate [Kitchen guide](../../../tools/tapas-kitchen/README.md) · [hướng dẫn triển khai](../../../tools/tapas-kitchen/README.vi.md) excludes all overlap experiments. The filter also accepts the new TapasKitchen tag. Tắt thử nghiệm song song trước khi đo lại. Không chủ động làm sập SystemUI. Khi dùng SSH, chạy script bằng Bash riêng để lỗi lệnh con không làm mất phiên shell.

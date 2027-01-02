@@ -56,6 +56,14 @@ class TraceTests(unittest.TestCase):
         self.assertIn("delta_ms=1653 target=true same_spring_id=no", result.stdout)
         self.assertIn("delta_ms=553 target=true same_spring_id=yes", result.stdout)
 
+    def test_kitchen_offline(self):
+        lines = ["01-02 10:00:00.000 555 555 I TapasKitchen: PACE OPEN_FROM_HOME id=12 bypass=1",
+                 "01-02 10:00:01.123 555 555 I TapasKitchen: ICON_CLOSE_NAV bypass=1 target=false",
+                 "01-02 10:00:01.127 555 555 I TapasKitchen: PACE CLOSE_TO_HOME id=18 bypass=1"]
+        result = subprocess.run(["bash", self.script, "offline"], input="\n".join(lines) + "\n",
+                                text=True, capture_output=True, check=True)
+        self.assertIn("delta_ms=1123 target=false same_spring_id=no", result.stdout)
+
     def test_stub_adb_read_only(self):
         with tempfile.TemporaryDirectory() as folder:
             stub = Path(folder) / "adb"
@@ -71,6 +79,6 @@ class TraceTests(unittest.TestCase):
                 "logcat -b main -v threadtime --pid=234 -d *:V",
                 "shell pidof com.miui.home",
                 "shell dumpsys package com.miui.home",
-                "logcat -b main -d -v threadtime --pid=234 Tapas14T:I *:S",
+                "logcat -b main -d -v threadtime --pid=234 Tapas14T:I TapasKitchen:I *:S",
                 "logcat -b main -v threadtime --pid=234 -T 1 *:V",
             ])

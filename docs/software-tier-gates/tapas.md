@@ -4,7 +4,7 @@
 
 **2 January 2027 · One physical Redmi Note 12 4G (tapas), 4 GB RAM, 128 GB storage, Snapdragon 685, Global OS2.0.208.0.VMTMIXM, Android 15 / API 35.** The owner used HyperUnlocked, gesture navigation and the system Home for user 0. Phone observations below all come from this Redmi, including the runs with the Xiaomi 14T Launcher. The other phones are firmware references.
 
-**What worked.** Home icons flew into place on unlock after a scoped change on 11727. On 11770, a separate intervention restored opening from an icon. **What failed.** Four later Home gestures in the `pace` run lost their target. A separate experiment with `multi` sometimes left the owner unable to exit an app after rapid A → B → C. Treat that configuration as unsafe for daily use. This report preserves the failure without distributing the experimental modules.
+**What worked.** Home icons flew into place on unlock after a scoped change on 11727. On 11770, a separate intervention restored opening from an icon. **What failed.** Four later Home gestures in the `pace` run lost their target. A separate experiment with `multi` sometimes left the owner unable to exit an app after rapid A → B → C. Treat that configuration as unsafe for daily use. No trial APKs are distributed. [Build and deploy Tapas Kitchen](../../tools/tapas-kitchen/README.md) for four reduced profiles. The new source revision has not run on a physical phone.
 
 ## What the phone reported
 
