@@ -105,6 +105,18 @@ The [native policy tables](software-tier-gates/surfaceflinger.md) derive from th
 - [POCO X7 Pro Stack report](https://www.reddit.com/r/PocoPhones/comments/1yhpuws/poco_x7_pro_we_unlocked_hidden_hyperos_4_features/) concerns another model. It is a lead for G028.
 - [HyperUnlocked 2.4.0 changelog](https://github.com/ukriu/HyperUnlocked/blob/main/CHANGELOG.md) describes limitations of that module's previous implementation. Launcher 1383 still contains legacy readers and consumers. Tool coverage and platform behavior must be assessed separately.
 
+## Redmi Note 12 4G
+
+Reviewed 2 January 2027. [Device case](software-tier-gates/tapas.md) · [Vietnamese](software-tier-gates/tapas.vi.md) · [Evidence guide](../data/software-tier-gates/tapas/README.md).
+
+| Source | What it establishes |
+| --- | --- |
+| [Xiaomi OTA URLs, metadata and exact Launcher digests](../data/software-tier-gates/tapas/roms.json) | Six Global Android 15 samples. The two 11727 APKs were compared directly. [210 release notes](https://xmfirmwareupdater.com/hyperos/tapas/stable/OS2.0.210.0.VMTMIXM/) identify an October patch. Release notes alone cannot establish APK identity. |
+| [Device excerpts](../data/software-tier-gates/tapas/trace.tsv) and [settings](../data/software-tier-gates/tapas/inputs.tsv) | Owner-supplied terminal output and observations. A private recording and screenshots were reviewed. No media, account details, firmware, signing material or backups are included. |
+| [HyperUnlocked property source](https://github.com/ukriu/HyperUnlocked/blob/cec73a281ebca9b52badbbe15f8847b240e725b5/module/all.prop) and [changelog](https://github.com/ukriu/HyperUnlocked/blob/main/CHANGELOG.md) | Reference options. The owner confirmed Screenshot Blur. The installed module revision and complete selections are unknown. |
+| [2023 topaz discussion](https://www.reddit.com/r/miui/comments/15jzvpa/) and [March 2025 Home return report](https://www.reddit.com/r/HyperOS/comments/1jd13x9/) | The first concerns the NFC sibling on MIUI. The second describes similar visible behavior on Redmi Note 12 4G after an update. Neither supplies the task and icon trace needed to establish a shared cause. |
+| [11535 workaround](https://www.reddit.com/r/HyperOS/comments/1mw7v5q/) and [HyperOS Lite Launcher](https://github.com/alhasanayon26/HyperOS-Lite-Launcher) | Reports of restored effects on other configurations. The sources do not document the 208 / 4 GB / 11770 sequence, stable three-app handoff or an exact match for the four lost targets. |
+
 ## Platform references
 
 - Android [manifest SDK semantics](https://developer.android.com/guide/topics/manifest/uses-sdk-element) and [window blur support and runtime state](https://source.android.com/docs/core/display/window-blurs).

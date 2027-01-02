@@ -1,0 +1,113 @@
+stage	pid	time	source	message
+11727-baseline	-	00:41:02.006	trace	FLY setPrepare
+11727-baseline	-	00:41:02.006	trace	FLY mShow=true nhưng điều kiện tổng sai
+11727-baseline	-	00:41:02.006	trace	FLY prepare=false
+11727-baseline	-	00:41:02.006	trace	FLY mShow=true nhưng điều kiện tổng sai
+11727-baseline	-	00:41:02.085	trace	FLY setPrepare
+11727-baseline	-	00:41:02.086	trace	FLY mShow=true nhưng điều kiện tổng sai
+11727-baseline	-	00:41:02.086	trace	FLY prepare=false
+11727-baseline	-	00:41:02.086	trace	FLY mShow=true nhưng điều kiện tổng sai
+11727-baseline	-	00:41:09.542	trace	FLY onUserPresent
+11727-baseline	-	00:41:18.849	trace	FAST từ chối | isLowLevelOrLiteDevice
+11727-baseline	-	00:41:18.852	trace	Xét callback kết thúc
+11727-baseline	-	00:41:18.903	trace	Tạo WindowElement
+11727-baseline	-	00:41:26.269	trace	FAST từ chối | isLowLevelOrLiteDevice
+11727-baseline	-	00:41:26.271	trace	Xét callback kết thúc
+11727-baseline	-	00:41:26.304	trace	Tạo WindowElement
+11727-baseline	-	00:41:26.839	trace	Xét callback kết thúc
+11727-baseline	-	00:41:26.840	trace	CANCEL local | Icon click another App.
+11727-baseline	-	00:41:26.840	trace	SPRING cancel
+11727-baseline	-	00:41:26.840	trace	SPRING endDirectly
+11727-baseline	-	00:41:26.898	trace	FAST từ chối | isLowLevelOrLiteDevice
+11727-baseline	-	00:41:26.899	trace	Xét callback kết thúc
+11727-baseline	-	00:41:26.932	trace	Tạo WindowElement
+11727-baseline	-	00:41:28.503	trace	Xét callback kết thúc
+11727-baseline	-	00:41:28.504	trace	CANCEL local | Icon click another App.
+11727-baseline	-	00:41:28.504	trace	SPRING cancel
+11727-baseline	-	00:41:28.504	trace	SPRING endDirectly
+11727-baseline	-	00:41:28.549	trace	FAST từ chối | isLowLevelOrLiteDevice
+11727-baseline	-	00:41:28.551	trace	Xét callback kết thúc
+11727-baseline	-	00:41:28.578	trace	Tạo WindowElement
+11727-baseline	-	00:41:29.900	trace	Xét callback kết thúc
+11727-baseline	-	00:41:29.901	trace	CANCEL local | Icon click another App.
+11727-baseline	-	00:41:29.901	trace	SPRING cancel
+11727-baseline	-	00:41:29.901	trace	SPRING endDirectly
+11727-baseline	-	00:41:29.948	trace	FAST từ chối | isLowLevelOrLiteDevice
+11727-baseline	-	00:41:29.950	trace	Xét callback kết thúc
+11727-baseline	-	00:41:29.981	trace	Tạo WindowElement
+11727-native	17475	09:37:01.768	TapasMotion	FAST allowed=true bypass=1 mode=native
+11727-native	17475	09:37:18.233	TapasMotion	FLY allowed=true bypass=1 mode=native
+11727-native	17475	09:37:20.067	TapasMotion	FLY allowed=true bypass=1 mode=native
+11727-native	17475	09:37:22.492	TapasMotion	FLY allowed=true bypass=1 mode=native
+11727-native	17475	09:37:24.006	TapasMotion	FLY allowed=true bypass=1 mode=native
+11727-parallel	17475	09:40:25.548	TapasMotion	FAST allowed=true bypass=1 mode=parallel
+11727-parallel	17475	09:40:26.263	TapasMotion	PROBE allowed=true bypass=1 mode=parallel
+11727-parallel	17475	09:40:26.264	TapasMotion	FAST allowed=true bypass=1 mode=parallel
+11727-parallel	17475	09:40:26.320	TapasMotion	LAB id=1 B_created fast=true
+11727-parallel	17475	09:40:26.350	TapasMotion	LAB id=1 BOTH_RUNNING ms=87 A=close B=open
+11727-parallel	17475	09:40:26.915	TapasMotion	LAB id=1 A_inactive ms=652 overlapSeen=true
+11727-parallel	17475	09:40:27.000	TapasMotion	LAB skip=not_single_home_close
+11727-parallel	17475	09:40:32.552	TapasMotion	LAB skip=not_single_home_close
+11727-parallel	17475	09:42:56.486	TapasMotion	PROBE allowed=true bypass=1 mode=parallel
+11727-parallel	17475	09:42:56.645	TapasMotion	LAB id=9 B_created fast=true
+11727-parallel	17475	09:42:56.668	TapasMotion	LAB id=9 BOTH_RUNNING ms=182 A=close B=open
+11727-parallel	17475	09:42:56.719	TapasMotion	LAB id=9 A_inactive ms=233 overlapSeen=true
+11727-restart	4436	09:43:17.509	TapasMotion	optional caller prepairUserPersentAnimation NoClassDefFoundError
+11727-restart	4436	09:43:17.510	TapasMotion	optional caller showPresent NoClassDefFoundError
+11727-restart	4436	09:43:17.528	TapasMotion	READY sha=match raw=1 mode=native flyHook=true fastHook=true labHook=true confirmedFast=false hits=0 trials=0 overlapSamples=0 active=false
+11727-restart	4436	09:43:24.906	TapasMotion	FAST allowed=true bypass=1 mode=native
+11770-icon	17187	12:03:09.034	Tapas14T	FLY allowed=true bypass=1
+11770-icon	17187	12:03:11.029	Tapas14T	FLY allowed=true bypass=1
+11770-icon	17187	12:03:14.515	WindowAnimParamsProvider	getWindowTargetBounds    bounds=Rect(0, 0 - 1080, 2400)
+11770-icon	17187	12:03:14.517	Tapas14T	ICON_OPEN bypass=3 start=RectF(328.0, 1302.0, 500.0, 1474.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-icon	17187	12:03:15.087	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-icon	17187	12:03:15.461	WindowAnimParamsProvider	getRecentOpeningWindowParams
+11770-icon	17187	12:03:18.107	Tapas14T	ICON_OPEN bypass=3 start=RectF(332.0, 1305.0, 504.0, 1477.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-icon	17187	12:03:20.516	Tapas14T	ICON_OPEN bypass=3 start=RectF(582.0, 1302.0, 754.0, 1474.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-icon	17187	12:03:27.983	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-icon	17187	12:03:31.675	Tapas14T	ICON_OPEN bypass=3 start=RectF(582.0, 1301.0, 754.0, 1473.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-icon	17187	12:03:35.832	Tapas14T	ICON_OPEN bypass=3 start=RectF(585.0, 1305.0, 757.0, 1477.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-icon	17187	12:03:38.624	Tapas14T	ICON_OPEN bypass=3 start=RectF(584.0, 1301.0, 756.0, 1473.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-multi	21222	12:04:06.688	Tapas14T	BASE raw=1 low=true simple=false rate=0
+11770-multi	21222	12:04:06.709	Tapas14T	GATE raw=1 simple=false initHits=1 ENABLE_MUTI_WINDOWELEMENT=true
+11770-multi	21222	12:04:06.744	Tapas14T	READY target=11770 sha=match profile=multi iconHooks=5 multi=true flyHook=true fastHook=true
+11770-pace	13192	12:21:33.111	Tapas14T	BASE raw=1 low=true simple=false rate=0
+11770-pace	13192	12:21:33.148	Tapas14T	SPRING hooks=2 tier=0.8
+11770-pace	13192	12:21:33.148	Tapas14T	READY target=11770 sha=match profile=pace iconHooks=5 flyHook=true fastHook=false pace=true multi=false v=120
+11770-pace	13192	12:21:38.957	Tapas14T	ICON_OPEN bypass=3 start=RectF(330.0, 1558.0, 502.0, 1730.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pace	13192	12:21:38.968	Tapas14T	PACE OPEN_FROM_HOME id=29608976 bypass=1 tier=0.8 calls=8 firstInput=0.32 original=0.256 effective=0.32 error=false
+11770-pace	13192	12:21:40.263	Tapas14T	ICON_CLOSE_NAV bypass=1 target=false
+11770-pace	13192	12:21:40.268	Tapas14T	PACE CLOSE_TO_HOME id=86692270 bypass=1 tier=0.8 calls=8 firstInput=0.46666667 original=0.37333333 effective=0.46666667 error=false
+11770-pace	13192	12:21:45.535	Tapas14T	ICON_OPEN bypass=3 start=RectF(330.0, 1555.0, 502.0, 1727.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pace	13192	12:21:45.539	Tapas14T	PACE OPEN_FROM_HOME id=31476905 bypass=1 tier=0.8 calls=8 firstInput=0.32 original=0.256 effective=0.32 error=false
+11770-pace	13192	12:21:46.092	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-pace	13192	12:21:46.096	Tapas14T	PACE CLOSE_TO_HOME id=31476905 bypass=1 tier=0.8 calls=8 firstInput=0.48418748 original=0.38735 effective=0.48418748 error=false
+11770-pace	13192	12:21:49.037	Tapas14T	ICON_OPEN bypass=3 start=RectF(585.0, 1305.0, 757.0, 1477.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pace	13192	12:21:51.972	Tapas14T	ICON_OPEN bypass=3 start=RectF(582.0, 1301.0, 754.0, 1473.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pace	13192	12:21:51.975	Tapas14T	PACE OPEN_FROM_HOME id=180686396 bypass=1 tier=0.8 calls=8 firstInput=0.32 original=0.256 effective=0.32 error=false
+11770-pace	13192	12:21:52.481	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-pace	13192	12:21:52.484	Tapas14T	PACE CLOSE_TO_HOME id=180686396 bypass=1 tier=0.8 calls=8 firstInput=0.47889584 original=0.3831167 effective=0.47889584 error=false
+11770-pair	23052	12:31:49.014	DeviceLevelUtils	getDeviceLevelForAnimation 1
+11770-pair	23052	12:31:49.300	Tapas14T	BASE raw=1 low=true simple=false rate=0
+11770-pair	23052	12:31:49.326	Tapas14T	SPRING hooks=2 tier=0.8
+11770-pair	23052	12:31:49.342	Tapas14T	PAIR gate=true hits=1 armed=true
+11770-pair	23052	12:31:49.342	Tapas14T	READY target=11770 sha=match profile=pair iconHooks=5 flyHook=true fastHook=false pace=true multi=true v=120
+11770-pair	23052	12:31:49.441	TransitionAnimDurationHelper	updateDurationRatio:mDurationRatio=0.8
+11770-pair	23052	12:31:50.143	TransitionAnimDurationHelper	updateDurationRatio:mDurationRatio=0.8
+11770-pair	23052	12:31:58.884	FastLaunchUtils	isLowLevelOrLiteDevice
+11770-pair	23052	12:31:59.066	Tapas14T	ICON_OPEN bypass=3 start=RectF(73.0, 2036.0, 245.0, 2208.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pair	23052	12:31:59.071	RectFSpringAnim_41716720	setAnimParamByType = OPEN_FROM_HOME , magicSpeed = 1.0
+11770-pair	23052	12:31:59.072	Tapas14T	PACE OPEN_FROM_HOME id=41716720 bypass=1 tier=0.8 calls=8 firstInput=0.32 original=0.256 effective=0.32 error=false
+11770-pair	23052	12:31:59.300	RectFSpringAnim_41716720	setAnimParamByType = CLOSE_TO_DRAG , magicSpeed = 1.0
+11770-pair	23052	12:31:59.496	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-pair	23052	12:31:59.504	RectFSpringAnim_41716720	setAnimParamByType = CLOSE_TO_HOME , magicSpeed = 1.0
+11770-pair	23052	12:31:59.505	Tapas14T	PACE CLOSE_TO_HOME id=41716720 bypass=1 tier=0.8 calls=8 firstInput=0.49420834 original=0.39536667 effective=0.49420834 error=false
+11770-pair	23052	12:32:00.555	FastLaunchUtils	isLowLevelOrLiteDevice
+11770-pair	23052	12:32:00.883	Tapas14T	ICON_OPEN bypass=3 start=RectF(330.0, 2039.0, 502.0, 2211.0) end=RectF(0.0, 0.0, 1080.0, 2400.0) targetView=true ignoreIcon=false
+11770-pair	23052	12:32:00.886	Tapas14T	PACE OPEN_FROM_HOME id=252841258 bypass=1 tier=0.8 calls=8 firstInput=0.32 original=0.256 effective=0.32 error=false
+11770-pair	23052	12:32:02.520	RectFSpringAnim_211026282	setAnimParamByType = CLOSE_TO_DRAG , magicSpeed = 1.0
+11770-pair	23052	12:32:02.532	RectFSpringAnim_211026282	setAnimParamByType = CLOSE_TO_DRAG , magicSpeed = 1.0
+11770-pair	23052	12:32:02.535	RectFSpringAnim_211026282	setAnimParamByType = CLOSE_TO_DRAG , magicSpeed = 1.0
+11770-pair	23052	12:32:02.539	Tapas14T	ICON_CLOSE_NAV bypass=1 target=true
+11770-pair	23052	12:32:02.544	RectFSpringAnim_211026282	setAnimParamByType = CLOSE_TO_HOME , magicSpeed = 1.0
+11770-pair	23052	12:32:02.545	Tapas14T	PACE CLOSE_TO_HOME id=211026282 bypass=1 tier=0.8 calls=8 firstInput=0.49420834 original=0.39536667 effective=0.49420834 error=false

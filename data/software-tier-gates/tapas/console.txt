@@ -1,0 +1,52 @@
+# Selected terminal output. Sections and omissions are editorial.
+# Vector CLI, Tapas Motion 1.0.0-lab, before scope assignment
+dev.xk.tapasmotion  [UID omitted]  enabled
+Enabled: [dev.xk.tapasmotion]
+Failed: []
+No records found.
+
+# After adding Home, user 0
+Successfully appended 1 apps to dev.xk.tapasmotion scope.
+APP_PACKAGE    USER_ID
+----------------------
+com.miui.home  0
+
+# Tapas Motion control queries, before and after switching modes
+Broadcast completed: result=0, data="mode=native flyHook=true fastHook=true labHook=true confirmedFast=true hits=195 trials=0 overlapSamples=0 active=false"
+Broadcast completed: result=0, data="mode=parallel flyHook=true fastHook=true labHook=true confirmedFast=true hits=195 trials=0 overlapSamples=0 active=false"
+
+# Installation preflight, first script with a missing local input
+Dừng. Thiếu MiuiHome-14T-11770.apk trong thư mục chứa script.
+
+# Later attempt, backup archive did not validate
+tar: This does not look like a tar archive
+tar: Skipping to next header
+tar: Exiting with failure status due to previous errors
+INSTALL_RC=1
+package:/product/priv-app/MiuiHome/MiuiHome.apk
+    versionName=RELEASE-5.39.40.11727-12151939
+
+# Next attempt, absent directory
+tar: databases: No such file or directory
+tar: had errors
+INSTALL_RC=1
+===== ACTIVE LAUNCHER =====
+package:/product/priv-app/MiuiHome/MiuiHome.apk
+    versionName=RELEASE-5.39.40.11727-12151939
+===== LAUNCHER PID =====
+4436
+===== SSH ALIVE =====
+
+# Later 11770 v1.2 trial. See trace.tsv for READY and the intervening samples.
+Thử pair trong 25 giây rồi tự chuyển về icon. Giữ nguyên kết nối ADB và SSH.
+Performing Streamed Install
+Success
+Enabled: [dev.xk.tapasmotion.donor]
+Failed: []
+
+# Last lines available during attempted return to the icon profile
+PID sau khi đọc 23052
+Khôi phục v1.2 icon, khởi động lại Home.
+Performing Streamed Install
+Success
+Enabled: [dev.xk.tapasmotion.donor]

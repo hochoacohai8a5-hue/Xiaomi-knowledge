@@ -14,6 +14,7 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 | Topic | What to check |
 | --- | --- |
+| [Redmi Note 12 4G · 4 GB](docs/software-tier-gates/tapas.md) · [Tiếng Việt](docs/software-tier-gates/tapas.vi.md) | Six ROMs and a phone trace. Why unlock fly-in, Fast Launch, icon targeting and window overlap can disagree |
 | [Animation and gestures](docs/software-tier-gates/animation.md) | Separate a rejected event, a simplified transition and missing icon artwork |
 | [Blur](docs/software-tier-gates/blur.md) | Gray Control Center on MIUI 12.5, Launcher surfaces and WindowManager state |
 | [Super Wallpaper](docs/software-tier-gates/super-wallpaper.md) | The MiWallpaper update method through Android 12 and Geometry on three Redmi phones outside the whitelist |
@@ -89,4 +90,4 @@ Record the model, codename, region, firmware, package version and source of each
 
 See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain firmware and APKs separately. This project is independent of Xiaomi.
 
-Research snapshot · 1 January 2027
+Research snapshot · 2 January 2027

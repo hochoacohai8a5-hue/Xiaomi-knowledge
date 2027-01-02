@@ -8,6 +8,7 @@ Start by identifying what went missing. A tap can be discarded before a transiti
 
 | Symptom | First check | Evidence |
 | --- | --- | --- |
+| Home icons stay still on unlock or a window shrinks toward a fixed point | MiuiHome 5.39.40 on tapas, RAM level, task selection and icon visibility | [Device trace](tapas.md) · [Tiếng Việt](tapas.vi.md) |
 | Unlocking returns to an open app with different motion | Keyguard exit flags, framework XML and SystemUI callback | [Animation Viewpoint](../animation-history/animation-viewpoint.md) |
 | A quick second Home or Recents action does nothing | Event ID, elapsed time and Launcher build | [G106](../launcher/catalog.md#g106) and [G107](../launcher/catalog.md#g107) |
 | Opening an app changes the source tag or spring behavior | Dart open/close branch and its startup checks | [G016](../launcher/catalog.md#g016) and [G021](../launcher/catalog.md#g021) |

@@ -80,6 +80,8 @@ For example, with both V1 sources at 4 on `breeze`, B is true and C is false. Th
 - `dipper` surviving in code is evidence of retained policy. It establishes neither an official HyperOS update nor a performance guarantee for the Mi 8.
 - `degas` and `tapas` share entries in region logic in 1383. No graphics tier follows from that membership. Likewise, a product line, common SoC or a model-specific recognition path cannot stand in for the decision on a particular feature.
 
+The [Redmi Note 12 4G trace](../software-tier-gates/tapas.md) records RAM level 1, Folme level 2 and Computility level 6 in a single Launcher process. See the [runtime inputs](../../data/software-tier-gates/tapas/inputs.tsv) before comparing this case with Launcher 1383.
+
 ## Worked examples
 
 Assume no force digest, ordinary phones outside the exception lists, no Lite/Middle flag and no other overrides. These examples exercise the predicates, without making a prediction about final rendering.

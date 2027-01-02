@@ -4,6 +4,8 @@
 
 Start with the surface that changed. The Control Center, Launcher dock and Advanced textures switch have different owners and different requirements.
 
+On [Redmi Note 12 4G with Screenshot Blur enabled](tapas.md#what-the-phone-reported), the background remained blurred while the dark fill behind individual tiles and notifications disappeared. The task bitmap used during app switching belongs to a separate Launcher path.
+
 ## MIUI 12.5 Control Center
 
 [Restore blur and undo the edit](../guides/redmi-note-7-blur.md) · [Hướng dẫn khôi phục tiếng Việt](../guides/redmi-note-7-blur.vi.md) · [ROM and DEX evidence](../devices/redmi-note-7.md)

@@ -34,6 +34,12 @@ The 26 Global builds include 11 predicted grids and 15 predicted sliders. The [e
 | [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
 | [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
 
+### Redmi Note 12 4G on HyperOS 2
+
+[English](../docs/software-tier-gates/tapas.md) · [Tiếng Việt](../docs/software-tier-gates/tapas.vi.md) · [Evidence guide](software-tier-gates/tapas/README.md)
+
+Six Global packages, two 208 framework samples compared in depth, [nine experimental handoffs](software-tier-gates/tapas/parallel.tsv) and [18 close events](software-tier-gates/tapas/events.tsv) on one 4 GB phone. Use the [stage labels](software-tier-gates/tapas/trace.tsv) to distinguish the bundled Launcher from the 14T update.
+
 ### Super Wallpaper
 
 [Activation history and Geometry comparison](../docs/software-tier-gates/super-wallpaper.md) · [Source register](../docs/sources.md#super-wallpaper)

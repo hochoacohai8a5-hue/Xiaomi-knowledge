@@ -1,0 +1,263 @@
+[
+  {
+    "device": "houji",
+    "ota": "OS2.0.205.0.VNCMIXM",
+    "sdk": "35",
+    "patch": "2025-10-01",
+    "build_date_utc": "2025-10-16",
+    "url": "https://bn.d.miui.com/OS2.0.205.0.VNCMIXM/houji_global-ota_full-OS2.0.205.0.VNCMIXM-user-15.0-b1144eb11d.zip",
+    "payload_metadata_with_signature_sha256": "98a6c6c0c7cd0690f23e0cd18b91a429532ff70b3a2b0fe957341da713c26026",
+    "version": "RELEASE-5.39.40.11674-09011954",
+    "version_code": 539411674,
+    "apk_size": 22901250,
+    "apk_sha256": "fb7badc01e3699e9d2551bf0ddaad56cab94039f73dde73f586b1a4bed588ee9",
+    "dex_sha256": {
+      "classes.dex": "6fcb929c397790997111df095bc193de2c3fe93c3a2a9c086b440753173aed04",
+      "classes2.dex": "31176991571e3dcff57c11116e29afd28719a4a0d3ad0ea710ca8ad23fed8b93"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "a9f0416b2847116dc94fa9f4a4144958ab2cc129e703056478dea7e79c95e453",
+      "system_ext_etc_build.prop": "01a94e455c55c24a6d7aeba641730a4b898fdf580e60f4225aa8e7f7e288306a",
+      "system_ext_framework_miui-framework.jar": "4334561cd8ead258bce8d5082bd833237415e0a67d49e21b50c2c7f395c9650e",
+      "system_system_build.prop": "dd0a2ee9d3486362487678aa81834085c2585a4c59b2a1978781260c50cb0fea",
+      "vendor_build.prop": "6815f08fa1fa24e1e5ec5fad389031dca1eb8b4d40528e3edf61620081aeef55"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2",
+      "persist.sys.computility.cpulevel": "6",
+      "persist.sys.computility.gpulevel": "6",
+      "persist.sys.computility.version": "2025"
+    },
+    "declarations": [
+      "NavStubView",
+      "NavStubView->screenshotForMultiWindow",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/StateManager->ENABLE_MUTI_WINDOWELEMENT",
+      "anim/StateManager->cancelAnim",
+      "anim/StateManager->changeWindowElementLayers",
+      "anim/StateManager->hasSameElementInOldList",
+      "anim/StateManager->setToOld",
+      "anim/StateManager->shouldCancelSurfaceAndView",
+      "anim/StateManager->windowElementOldList",
+      "anim/WindowElement",
+      "anim/WindowElement->cancelSurfaceAnimOnly",
+      "anim/WindowElement->changeLayers",
+      "anim/WindowElement->mRunningBitmap",
+      "anim/WindowElement->mSurfaceCanceled",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2",
+      "views/FloatingIconView2->drawWinBackForeground",
+      "views/FloatingIconView2->setAppScreenShotBitmap"
+    ]
+  },
+  {
+    "device": "XIG07|degas",
+    "ota": "OS2.0.208.0.VNEMIXM",
+    "sdk": "35",
+    "patch": "2025-12-01",
+    "build_date_utc": "2025-12-17",
+    "url": "https://bn.d.miui.com/OS2.0.208.0.VNEMIXM/degas_global-ota_full-OS2.0.208.0.VNEMIXM-user-15.0-4434ede5b4.zip",
+    "payload_metadata_with_signature_sha256": "2c6e87dc2b3c57d0008fea988c08e29f36d3b97db38cc2607f119b48c8fca697",
+    "version": "RELEASE-5.39.40.11770-11031659",
+    "version_code": 539411770,
+    "apk_size": 22938346,
+    "apk_sha256": "f588d408d7941d204114653715832d46f5f19d9d942dd49df8ecfa831a8a119b",
+    "dex_sha256": {
+      "classes.dex": "0c8cd934ed4e163153e50d5af241ba5aadd1ba5bee29d1555e4a6c93edd7633d",
+      "classes2.dex": "675af115a5c41ab3c65360b08fafea99dd593323b290cde2e9a3b016c541ea14"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "36ecca346cb4a2717973256ca0c56bb43fedecd2fc15e932c7baffe9f36d2c72",
+      "system_ext_etc_build.prop": "ba3f73b53dbaeb8a950b0174970081c490aa9387673e8dcca9b8af5ac4712487",
+      "system_ext_framework_miui-framework.jar": "260c4052e14388668a38a8f5c25efa01da739cab7c3317bff0bf149a3c18b23a",
+      "system_system_build.prop": "995c7e89f1943353f89b069cbed5fc9aa7571e91e7d886f67511dd3f8eecff15",
+      "vendor_build.prop": "e684ead2b12c5f4a425edb391081dba64ab542ac8d9705b281e60d04c38a1a3a"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2"
+    },
+    "declarations": [
+      "NavStubView",
+      "NavStubView->screenshotForMultiWindow",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/StateManager->ENABLE_MUTI_WINDOWELEMENT",
+      "anim/StateManager->cancelAnim",
+      "anim/StateManager->changeWindowElementLayers",
+      "anim/StateManager->hasSameElementInOldList",
+      "anim/StateManager->setToOld",
+      "anim/StateManager->shouldCancelSurfaceAndView",
+      "anim/StateManager->windowElementOldList",
+      "anim/WindowElement",
+      "anim/WindowElement->cancelSurfaceAnimOnly",
+      "anim/WindowElement->changeLayers",
+      "anim/WindowElement->mRunningBitmap",
+      "anim/WindowElement->mSurfaceCanceled",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2",
+      "views/FloatingIconView2->drawWinBackForeground",
+      "views/FloatingIconView2->setAppScreenShotBitmap"
+    ]
+  },
+  {
+    "device": "tapas",
+    "ota": "OS2.0.203.0.VMTMIXM",
+    "sdk": "35",
+    "patch": "2025-11-01",
+    "build_date_utc": "2025-11-06",
+    "url": "https://bn.d.miui.com/OS2.0.203.0.VMTMIXM/tapas_global-ota_full-OS2.0.203.0.VMTMIXM-user-15.0-1a397a3c72.zip",
+    "payload_metadata_with_signature_sha256": "c4cfa1c2f1ada9ea360ba7b956b6722f70bafd4d6553860c077806fa5555c520",
+    "version": "RELEASE-5.39.40.11707-10271611",
+    "version_code": 539411707,
+    "apk_size": 22954722,
+    "apk_sha256": "66e54614cce1252b9966586cd04b36b63d58753b6de2e032f97e4af021e312b7",
+    "dex_sha256": {
+      "classes.dex": "6e9fc460b6f4b5889e77377b231d9f537bedee418ec82835aa6308528369fdcc",
+      "classes2.dex": "7eeabe61ddb7ce34ca16725dbbd0c20e7c05e58b1413172dc66bf23809d798f3"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "3a48ca10f21a2c68d381b2713d75e5e4594fef0cc00b07151f2f33e9b5c33ed4"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2",
+      "ro.config.low_ram.threshold_gb": "8",
+      "persist.sys.computility.cpulevel": "1",
+      "persist.sys.computility.gpulevel": "1",
+      "persist.sys.computility.version": "2025"
+    },
+    "declarations": [
+      "NavStubView",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/WindowElement",
+      "anim/WindowElement->initFloatingIcon",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2"
+    ]
+  },
+  {
+    "device": "tapas",
+    "ota": "OS2.0.204.0.VMTMIXM",
+    "sdk": "35",
+    "patch": "2025-12-01",
+    "build_date_utc": "2025-12-17",
+    "url": "https://bn.d.miui.com/OS2.0.204.0.VMTMIXM/tapas_global-ota_full-OS2.0.204.0.VMTMIXM-user-15.0-4aa6e47c50.zip",
+    "payload_metadata_with_signature_sha256": "271f2c3979b80ae7bc62042a96b4fc4d8f8b8d04550d1bd32216ffdb84a92ae2",
+    "version": "RELEASE-5.39.40.11718-11261901",
+    "version_code": 539411718,
+    "apk_size": 23392992,
+    "apk_sha256": "a874c97e50749df962eea723de7d3f772bdfb464a0bb32c8b730e511cf31e9dc",
+    "dex_sha256": {
+      "classes.dex": "dee8dbd5b3e6e3142e8a8021cfe32d258ff1c1e8bcec7140490482759bb36f1b",
+      "classes2.dex": "83595719da048dc122b536a7c1aaa00cffdfd6bdde72fc37c8d6a2387ec1c546"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "4874ba7063eef6dc78456cd4902d6b447254eda3a8e49dd6c8c5bbd29dbf6953"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2",
+      "ro.config.low_ram.threshold_gb": "8",
+      "persist.sys.computility.cpulevel": "1",
+      "persist.sys.computility.gpulevel": "1",
+      "persist.sys.computility.version": "2025"
+    },
+    "declarations": [
+      "NavStubView",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/WindowElement",
+      "anim/WindowElement->initFloatingIcon",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2"
+    ]
+  },
+  {
+    "device": "tapas",
+    "ota": "OS2.0.208.0.VMTMIXM",
+    "sdk": "35",
+    "patch": "2026-07-01",
+    "build_date_utc": "2026-07-20",
+    "url": "https://bn.d.miui.com/OS2.0.208.0.VMTMIXM/tapas_global-ota_full-OS2.0.208.0.VMTMIXM-user-15.0-fdaacf20e4.zip",
+    "payload_metadata_with_signature_sha256": "c978ed43b9e22f066429b03fd26d1562aa8524af9ec85c9a89700b9c0cf0c2b9",
+    "version": "RELEASE-5.39.40.11727-12151939",
+    "version_code": 539411727,
+    "apk_size": 23544844,
+    "apk_sha256": "f834c5ad3970c453ad0fd29a64bc00e1ece46e751d6b93641baed271db072223",
+    "dex_sha256": {
+      "classes.dex": "4df3cc79724f71cea455754c3e6182401ce74660e9ec99a6b5cf8550da5f490f",
+      "classes2.dex": "249242e2d7798150eed35106926aa5434322bfe9761bdbfcbb69ef17bd362887"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "bb5295615ba9b103d9e0866e8140a4f52c580f7e91689df139f0b60f7445dd13",
+      "system_ext_etc_build.prop": "a445af2a9f73ce883865866490b3d20b883590b2dcbb9d79925b334f1860d182",
+      "system_ext_framework_miui-framework.jar": "1546b80b94aabab60db7c2827e3f79abc4990a196c98efb7c85b16f517fa4c9b",
+      "system_system_build.prop": "65443ab914845bbbe4972cafff820841e1c668b2ccd26961fb8dffbc423925c0",
+      "vendor_build.prop": "b292a3e02866c851bf42f46a918dd9984194b213ec764d684d238f0d8ff90c3e"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2",
+      "ro.config.low_ram.threshold_gb": "8",
+      "persist.sys.computility.cpulevel": "1",
+      "persist.sys.computility.gpulevel": "1",
+      "persist.sys.computility.version": "2025"
+    },
+    "declarations": [
+      "NavStubView",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/WindowElement",
+      "anim/WindowElement->initFloatingIcon",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2"
+    ]
+  },
+  {
+    "device": "tapas",
+    "ota": "OS2.0.210.0.VMTMIXM",
+    "sdk": "35",
+    "patch": "2026-10-01",
+    "build_date_utc": "2026-10-22",
+    "url": "https://bn.d.miui.com/OS2.0.210.0.VMTMIXM/tapas_global-ota_full-OS2.0.210.0.VMTMIXM-user-15.0-8fb4f15c80.zip",
+    "payload_metadata_with_signature_sha256": "f2de51b35e6d1c311d53aa18afebb5d244d8e9823178255a5c62607722a3e86e",
+    "version": "RELEASE-5.39.40.11727-12151939",
+    "version_code": 539411727,
+    "apk_size": 23544844,
+    "apk_sha256": "f834c5ad3970c453ad0fd29a64bc00e1ece46e751d6b93641baed271db072223",
+    "dex_sha256": {
+      "classes.dex": "4df3cc79724f71cea455754c3e6182401ce74660e9ec99a6b5cf8550da5f490f",
+      "classes2.dex": "249242e2d7798150eed35106926aa5434322bfe9761bdbfcbb69ef17bd362887"
+    },
+    "files_sha256": {
+      "product_etc_build.prop": "9774b0632c48db194d5925cc5af5131a345a1712f0c0146eb3b90aa54760aef1"
+    },
+    "product_props": {
+      "persist.sys.hyper_transition": "true",
+      "persist.sys.hyper_transition_v": "2",
+      "ro.config.low_ram.threshold_gb": "8",
+      "persist.sys.computility.cpulevel": "1",
+      "persist.sys.computility.gpulevel": "1",
+      "persist.sys.computility.version": "2025"
+    },
+    "declarations": [
+      "NavStubView",
+      "anim/StateManager",
+      "anim/StateManager$HomeState",
+      "anim/StateManager$HomeState->launchIconView",
+      "anim/WindowElement",
+      "anim/WindowElement->initFloatingIcon",
+      "anim/WindowElement->resetFloatingIcon",
+      "views/FloatingIconView2"
+    ]
+  }
+]
