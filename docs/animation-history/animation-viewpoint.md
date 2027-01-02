@@ -2,6 +2,8 @@
 
 [Animation History](README.md) · [Tiếng Việt](animation-viewpoint.vi.md) · [95 builds](../../data/animation-history/viewpoint/roms.tsv) · [Reproduction](#reproduce-the-comparison)
 
+[Try the modification on tapas Global 208](../../xiaomi%20modified/animation/animation%20viewpoint/README.md)
+
 **The Redmi Note 11S changes direction.** On the sampled MIUI 13 Android 12 builds the app grows into place. Early MIUI 14 builds slide it upward and fade it in. Later MIUI 14 builds start larger than the screen and shrink toward the center. All eight sampled Global HyperOS 1 builds retain that last resource.
 
 Here **Animation Viewpoint** is the project's name for the motion of an already open, full-screen app as Keyguard goes away. Leave an app in front, lock the phone and unlock back into that app. Returning to Home, launching from an icon, fingerprint graphics and wallpaper motion exercise other surfaces.

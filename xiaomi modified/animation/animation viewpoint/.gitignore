@@ -1,0 +1,15 @@
+/out/
+/input/
+/source/out/
+/source/tools/
+*.apk
+*.apks
+*.zip
+*.dex
+*.p12
+*.keystore
+*.jks
+*.pass
+*.pem
+*.key
+*.log

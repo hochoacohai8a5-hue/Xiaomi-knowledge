@@ -40,6 +40,14 @@ Independent research on Xiaomi device lifecycles, MIUI and HyperOS. This reposit
 
 [UI index](ui/README.md) · [26 firmware records and DEX locations](data/power-menu/README.md) · [Source and tests](tools/power-menu/README.md)
 
+## [Xiaomi Modified](xiaomi%20modified/README.md)
+
+Independent modifications beyond the controls in shipping Xiaomi software. [Tiếng Việt](xiaomi%20modified/README.vi.md)
+
+**[Animation Viewpoint](xiaomi%20modified/animation/animation%20viewpoint/README.md)** · Change the unlock-to-app zoom live on Redmi Note 12 4G, tapas Global 208. Choose stock, RN11S 4G, Mi 9 or a custom scale, pivot and curve. The owner confirmed the three original presets on 0.1.0. Version 0.2.0 is an experimental build with offline tests.
+
+[Download the 0.2.0 kit](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) · [Local kitchen](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.md) · [Cài đặt](xiaomi%20modified/animation/animation%20viewpoint/README.vi.md) · [Tự build](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.vi.md)
+
 ## Animation History
 
 **Why does the app shrink on a Redmi Note 11S and grow on a Redmi Note 11 when you unlock?** The [Animation Viewpoint study](docs/animation-history/animation-viewpoint.md) traces the change to a single XML file between two MIUI 14 Global builds. Only `fleur` carries the 109.99755859375% → 100% variant in this sample. On later devices, the SystemUI callback can change while the XML stays identical.
@@ -88,6 +96,6 @@ The [English catalog](data/launcher/gates.tsv) and [Vietnamese catalog](data/lau
 
 Record the model, codename, region, firmware, package version and source of each result. Separate a value shipped in an OTA from a value read on a running phone. Treat a community report as a lead until a second source or a reproducible observation establishes the mechanism.
 
-See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain firmware and APKs separately. This project is independent of Xiaomi.
+See [contributing](CONTRIBUTING.md) for the evidence format and privacy checklist. The repository contains research notes, derived indexes and analysis tools. Obtain Xiaomi firmware and proprietary APKs separately. Xiaomi Modified distributes its own test modules separately from the research tree. This project is independent of Xiaomi.
 
 Research snapshot · 2 January 2027

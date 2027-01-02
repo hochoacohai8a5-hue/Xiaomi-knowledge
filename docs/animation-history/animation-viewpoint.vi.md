@@ -2,6 +2,8 @@
 
 [Animation History](README.md) · [English and DEX locations](animation-viewpoint.md) · [Danh sách 95 ROM](../../data/animation-history/viewpoint/roms.tsv)
 
+[Thử bản mod trên tapas Global 208](../../xiaomi%20modified/animation/animation%20viewpoint/README.vi.md)
+
 **Redmi Note 11S từng phóng ứng dụng từ 95% lên 100% như Redmi Note 11. Đến giữa vòng đời, Xiaomi đảo chiều chuyển động trên nhánh `fleur`.** Ứng dụng bắt đầu ở mức **109,99755859375%** rồi thu về 100% trong 300 ms, lấy tâm cửa sổ làm mốc.
 
 Trong Xiaomi Knowledge, *Animation Viewpoint* là chuyển động của cửa sổ ứng dụng khi mở khóa trở lại ứng dụng đang chạy toàn màn hình. Khi kiểm tra, hãy giữ nguyên ứng dụng ở phía trước, khóa máy rồi mở khóa. Về Home, mở ứng dụng từ icon, xem hiệu ứng vân tay và xem hình nền là những phép thử riêng.
