@@ -1,0 +1,52 @@
+name: Publish XK Viewpoint 0.2.0
+on:
+  push:
+    branches: ['dist-xk-viewpoint-tapas208-v0.2.0']
+    paths: ['.github/workflows/publish-xk-viewpoint-tapas208-v0.2.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'hochoacohai8a5-hue/Xiaomi-knowledge' && github.ref == 'refs/heads/dist-xk-viewpoint-tapas208-v0.2.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify pinned files and publish the experimental build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in XKViewpoint-tapas208-v0.2.0.apk XKViewpoint-tapas208-v0.2.0.zip SHA256SUMS; do
+            curl -fsSL --retry 3 --max-time 45 "https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/$file" --output "$file"
+          done
+          echo '8d23fc2217b1fc46330e855a879ec6be1ac299bae1b2262302e9ed8ea3bdf07d  SHA256SUMS' | sha256sum -c -
+          sha256sum -c SHA256SUMS
+          cat >notes.md <<'NOTES'
+          **Experimental • Redmi Note 12 4G • tapas Global OS2.0.208.0.VMTMIXM • Android 15 / API 35 • user 0 • root + Vector**
+
+          [English installation and recovery](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/blob/edeae0a6f330ab046336b133d29753d0f10c34af/xiaomi%20modified/animation/animation%20viewpoint/README.md) · [Cài và khôi phục](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/blob/edeae0a6f330ab046336b133d29753d0f10c34af/xiaomi%20modified/animation/animation%20viewpoint/README.vi.md) · [Build locally](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/blob/edeae0a6f330ab046336b133d29753d0f10c34af/xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.md) · [Tự build](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/blob/edeae0a6f330ab046336b133d29753d0f10c34af/xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.vi.md)
+
+          **Download the named ZIP kit** for the APK, controller, checksums, source and tests. GitHub's automatic source archives require a local build. The separate APK is the same signed file included in the kit.
+
+          - Change the scale of the app revealed on unlock. Profiles include Stock from the installed SystemUI, RN11S 4G (formerly Fleur), Mi 9 and Custom with scale, X/Y pivot and curve power.
+          - Read the guide before installation. Use only SystemUI user 0. The new package disables the old module through the upgrade script and keeps the old APK for rollback. Reboot once after verifying scope. Subsequent profile switches apply at the next eligible unlock.
+          - The owner tested the three original presets on 0.1.0. Version 0.2.0 has offline checks only. The panel and custom behavior still require physical-device confirmation.
+
+          **Tải đúng tệp XKViewpoint-tapas208-v0.2.0.zip** để cài ngay. Hai mục Source code do GitHub tạo cần tự build. Chỉ áp dụng khi mở khóa về app toàn màn hình. Sau khi giải nén, dùng `bash vp.sh check`, sau đó `bash vp.sh upgrade`. Chờ Scope OK rồi reboot một lần. Chỉ bật một bản trong Vector. Đổi nóng bằng panel hoặc CLI. Dùng `bash vp.sh stock` để về scale gốc. Đọc hướng dẫn trước khi dùng `bash vp.sh rollback`.
+
+          Bản 0.1.0 có xác nhận trên máy thật cho ba preset. Bản 0.2.0 đã kiểm tra ngoại tuyến, còn chờ thử trên thiết bị.
+
+          **SHA-256**
+
+          ```text
+          5e75ec91167acd9e2a79bb757544610d46ee3b6c19de4dfcad7b9424f8f986be  XKViewpoint-tapas208-v0.2.0.apk
+          a47db40c9983cc18fa68672d85db9ce283d1a242ab0c5217fe134dc27115dcc0  XKViewpoint-tapas208-v0.2.0.zip
+          ```
+
+          Signing certificate SHA-256 · `d1d64e0924e213bb6f07ae40969861355cbeb4976c183cdb274d864918a45283`
+          NOTES
+          gh release create 'xk-viewpoint-tapas208-v0.2.0' --repo 'hochoacohai8a5-hue/Xiaomi-knowledge' \
+            --target 'edeae0a6f330ab046336b133d29753d0f10c34af' --prerelease --latest=false \
+            --title 'XK Viewpoint 0.2.0 · Redmi Note 12 4G (tapas Global 208)' \
+            --notes-file notes.md 'XKViewpoint-tapas208-v0.2.0.apk' 'XKViewpoint-tapas208-v0.2.0.zip' SHA256SUMS
