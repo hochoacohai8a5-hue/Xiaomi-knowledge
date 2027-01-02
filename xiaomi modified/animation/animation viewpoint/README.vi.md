@@ -1,5 +1,7 @@
 # Animation Viewpoint · XK Viewpoint 0.2.0
 
+[Bản phát hành trên GitHub](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/tag/xk-viewpoint-tapas208-v0.2.0) · Chọn tệp ZIP có tên XKViewpoint để cài ngay. Hai gói Source code do GitHub tạo cần tự build.
+
 [Xiaomi Modified](../../README.vi.md) · [English](README.md) · [Tự build tại kitchen](KITCHEN.vi.md) · [Lịch sử Viewpoint](../../../docs/animation-history/animation-viewpoint.vi.md)
 
 **Đổi hướng zoom khi mở khóa về ứng dụng đang dùng.** Đang ở Cài đặt, bạn tắt màn hình rồi mở khóa lại. Với Stock, cửa sổ lớn dần từ 95%. Với Mi 9, cửa sổ thu từ gần 120% về kích thước thật. Bạn có thể đổi profile cho lượt tiếp theo mà không restart SystemUI.
@@ -8,8 +10,8 @@
 
 | Chọn cách dùng | Tải hoặc mở |
 | --- | --- |
-| Cài ngay, có kiểm tra máy và lệnh khôi phục | **[ZIP đầy đủ](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip)** |
-| Đã quen Vector, muốn đặt scope thủ công | [APK ký sẵn](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) · [Lệnh thủ công](KITCHEN.vi.md#vector-cli) |
+| Cài ngay, có kiểm tra máy và lệnh khôi phục | **[ZIP đầy đủ](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip)** |
+| Đã quen Vector, muốn đặt scope thủ công | [APK ký sẵn](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) · [Lệnh thủ công](KITCHEN.vi.md#vector-cli) |
 | Xem hoặc tự chỉnh mã | [Kitchen](KITCHEN.vi.md) · [Java](source/src/dev/xk/viewpoint) · [Kiểm tra SHA-256](RELEASE.sha256) · [Thư mục phát hành](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/tree/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0) |
 
 ## 1. Xác nhận máy

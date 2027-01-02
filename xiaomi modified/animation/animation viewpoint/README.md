@@ -1,5 +1,7 @@
 # Animation Viewpoint · XK Viewpoint 0.2.0
 
+[GitHub Release](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/tag/xk-viewpoint-tapas208-v0.2.0) · Choose the named XKViewpoint ZIP to install. GitHub’s automatic source archives require a build.
+
 [Xiaomi Modified](../../README.md) · [Tiếng Việt](README.vi.md) · [Build in your kitchen](KITCHEN.md) · [Viewpoint history](../../../docs/animation-history/animation-viewpoint.md)
 
 **Change the zoom when unlocking back into a full-screen app.** Leave Settings open, lock the phone and unlock it again. Stock grows from 95%. Mi 9 shrinks from about 120%. A live profile change takes effect at the next eligible unlock without restarting SystemUI.
@@ -8,8 +10,8 @@
 
 | Choose a route | Start here |
 | --- | --- |
-| Checked installation and recovery | **[Full ZIP kit](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip)** |
-| Experienced Vector users | [Signed APK](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) · [Manual scope](KITCHEN.md#vector-cli) |
+| Checked installation and recovery | **[Full ZIP kit](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip)** |
+| Experienced Vector users | [Signed APK](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) · [Manual scope](KITCHEN.md#vector-cli) |
 | Inspect or modify | [Local kitchen](KITCHEN.md) · [Java](source/src/dev/xk/viewpoint) · [SHA-256](RELEASE.sha256) · [Distribution directory](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/tree/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0) |
 
 ## 1. Check your device

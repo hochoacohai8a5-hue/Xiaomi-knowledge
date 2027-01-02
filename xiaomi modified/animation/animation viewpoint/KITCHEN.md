@@ -10,13 +10,19 @@ On Ubuntu x86_64 with JDK 21, install the full JDK for the Java compiler tests. 
 
 ~~~bash
 sudo apt-get install git openjdk-21-jdk-headless python3 curl unzip openssl adb
-git clone https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge.git
+git clone --branch xk-viewpoint-tapas208-v0.2.0 --single-branch https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge.git
 cd 'Xiaomi-knowledge/xiaomi modified/animation/animation viewpoint'
 java -version
 git rev-parse HEAD
 ~~~
 
 Record the commit. Read [build-local.sh](build-local.sh), [tool downloads](source/buildtools/download.sh) and [the ADB controller](vp.sh) before running them. The [tool hashes](source/buildtools/SHA256SUMS) pin Android API 35, Xposed 82, ECJ, D8, AAPT2 and apksig. Investigate any mismatch before changing the pins.
+
+This checks out the [xk-viewpoint-tapas208-v0.2.0](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/tag/xk-viewpoint-tapas208-v0.2.0) release. Create a working branch before saving local edits.
+
+~~~bash
+git switch -c my-viewpoint
+~~~
 
 ## 2. Build and sign
 
@@ -34,7 +40,7 @@ The public and locally signed 0.2.0 APKs share a package. Android rejects an in-
 
 ### Independent comparison
 
-Download the public [APK](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) and [ZIP](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) into one folder. This command checks their published hashes, compares the embedded APK and source files, and compares each uncompressed entry of both APKs. Different keys change the whole-file digest. Payload comparison alone does not establish signer identity.
+Download the public [APK](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) and [ZIP](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) into one folder. This command checks their published hashes, compares the embedded APK and source files, and compares each uncompressed entry of both APKs. Different keys change the whole-file digest. Payload comparison alone does not establish signer identity.
 
 ~~~bash
 python3 verify-release.py "$HOME/Downloads" --local-apk out/local/XKViewpoint-tapas208-v0.2.0.apk

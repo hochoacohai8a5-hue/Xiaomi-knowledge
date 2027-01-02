@@ -10,13 +10,19 @@ Ví dụ cho Ubuntu x86_64 có JDK 21. Dùng bản JDK đầy đủ vì bộ tes
 
 ~~~bash
 sudo apt-get install git openjdk-21-jdk-headless python3 curl unzip openssl adb
-git clone https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge.git
+git clone --branch xk-viewpoint-tapas208-v0.2.0 --single-branch https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge.git
 cd 'Xiaomi-knowledge/xiaomi modified/animation/animation viewpoint'
 java -version
 git rev-parse HEAD
 ~~~
 
 Ghi lại mã commit. Đọc [build-local.sh](build-local.sh), [script tải công cụ](source/buildtools/download.sh) và [hàm cài đặt](vp.sh) trước khi chạy. [Danh sách hash](source/buildtools/SHA256SUMS) cố định Android API 35, Xposed 82, ECJ, D8, AAPT2 và apksig. Khi nguồn tải đổi tệp, tìm lý do sai hash trước khi thay danh sách.
+
+Tag dùng để đối chiếu v0.2.0 là [xk-viewpoint-tapas208-v0.2.0](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/tag/xk-viewpoint-tapas208-v0.2.0). Khi muốn lưu thay đổi riêng, tạo nhánh bằng lệnh bên dưới.
+
+~~~bash
+git switch -c my-viewpoint
+~~~
 
 ## 2. Build và ký
 
@@ -34,7 +40,7 @@ Gói ký sẵn và bản tự build 0.2.0 cùng package. Android từ chối cà
 
 ### Kiểm chứng độc lập
 
-Tải cả [APK](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) và [ZIP](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) vào cùng một thư mục. Lệnh sau kiểm tra SHA-256 phát hành, APK trong ZIP và tệp nguồn, sau đó so từng mục giải nén trong hai APK. Hai khóa ký khác nhau tạo ra hash toàn tệp khác nhau. So sánh payload không xác nhận danh tính người ký.
+Tải cả [APK](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.apk) và [ZIP](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) vào cùng một thư mục. Lệnh sau kiểm tra SHA-256 phát hành, APK trong ZIP và tệp nguồn, sau đó so từng mục giải nén trong hai APK. Hai khóa ký khác nhau tạo ra hash toàn tệp khác nhau. So sánh payload không xác nhận danh tính người ký.
 
 ~~~bash
 python3 verify-release.py "$HOME/Downloads" --local-apk out/local/XKViewpoint-tapas208-v0.2.0.apk

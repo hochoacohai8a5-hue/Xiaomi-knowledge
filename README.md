@@ -46,7 +46,7 @@ Independent modifications beyond the controls in shipping Xiaomi software. [Ti�
 
 **[Animation Viewpoint](xiaomi%20modified/animation/animation%20viewpoint/README.md)** · Change the unlock-to-app zoom live on Redmi Note 12 4G, tapas Global 208. Choose stock, RN11S 4G, Mi 9 or a custom scale, pivot and curve. The owner confirmed the three original presets on 0.1.0. Version 0.2.0 is an experimental build with offline tests.
 
-[Download the 0.2.0 kit](https://raw.githubusercontent.com/hochoacohai8a5-hue/Xiaomi-knowledge/7ae88f04d99f444b440fa8495e9f9beada2e2d0a/releases/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) · [Local kitchen](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.md) · [Cài đặt](xiaomi%20modified/animation/animation%20viewpoint/README.vi.md) · [Tự build](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.vi.md)
+[GitHub Release](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/tag/xk-viewpoint-tapas208-v0.2.0) · [Download the 0.2.0 kit](https://github.com/hochoacohai8a5-hue/Xiaomi-knowledge/releases/download/xk-viewpoint-tapas208-v0.2.0/XKViewpoint-tapas208-v0.2.0.zip) · [Local kitchen](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.md) · [Cài đặt](xiaomi%20modified/animation/animation%20viewpoint/README.vi.md) · [Tự build](xiaomi%20modified/animation/animation%20viewpoint/KITCHEN.vi.md)
 
 ## Animation History
 
