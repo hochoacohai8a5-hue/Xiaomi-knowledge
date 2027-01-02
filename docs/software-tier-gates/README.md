@@ -8,6 +8,7 @@ A **software tier gate** is a decision a component makes using a device rating, 
 
 | Topic | Question |
 | --- | --- |
+| [Xiaomi 14T · HyperOS 4](degas.md) · [Tiếng Việt](degas.vi.md) | Why can a phone show blur yet lack landscape rotation and Stack? [Recordings and ARM64 checks](../../data/software-tier-gates/degas/README.md) |
 | [Redmi Note 12 4G](tapas.md) · [Tiếng Việt](tapas.vi.md) | Why can Home recover a fly-in and lose the icon on a settled swipe? [Trace and verification](../../data/software-tier-gates/tapas/README.md) |
 | [Tapas Kitchen](../../tools/tapas-kitchen/README.md) · [Tiếng Việt](../../tools/tapas-kitchen/README.vi.md) | Build, scope, verify and remove separate 11727 and 11770 profiles. Experimental source only. |
 | [Animation](animation.md) | Did Launcher accept the event and which transition did it choose? |

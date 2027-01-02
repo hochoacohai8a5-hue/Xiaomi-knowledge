@@ -34,6 +34,12 @@ The 26 Global builds include 11 predicted grids and 15 predicted sliders. The [e
 | [cases.tsv](software-tier-gates/cases.tsv) | 250 isolated trials per library. A dash in an output means no write. |
 | [methods.tsv](software-tier-gates/methods.tsv), [packages.tsv](software-tier-gates/packages.tsv) | 28 reference DEX signatures on Global 14T and the shared 29-package HyperOS 4 fallback with five material bits. |
 
+### Xiaomi 14T on HyperOS 4
+
+[English](../docs/software-tier-gates/degas.md) · [Tiếng Việt](../docs/software-tier-gates/degas.vi.md) · [Evidence guide](software-tier-gates/degas/README.md)
+
+[Source register](software-tier-gates/degas/sources.tsv) for the public comparison and private observations, plus [64 ARM64 sites](software-tier-gates/degas/arm64-1383.tsv) across two libraries. The [single-APK check](../tools/check_degas_1383.py) verifies the V2 key, instruction bytes and 25 direct calls in 1383.
+
 ### Redmi Note 12 4G on HyperOS 2
 
 [English](../docs/software-tier-gates/tapas.md) · [Tiếng Việt](../docs/software-tier-gates/tapas.vi.md) · [Evidence guide](software-tier-gates/tapas/README.md)

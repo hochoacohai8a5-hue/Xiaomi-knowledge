@@ -1,0 +1,8 @@
+id	reviewed	kind	source	bytes	sha256	scope
+T	2027-01-02	public edit	https://www.tiktok.com/@howtoputpictureon/video/7726163693360221492			Home blur in two excerpts. No paired settings or APK hashes.
+L	2027-01-02	private clip	1000164959.mp4	112762706	5a282b850589ab7eed50dbb98eddd2713111b81888246c9bb70b1e69040e6285	Zalith with two floating windows at 6.202 s. About phone at 14.012 s.
+S	2027-01-02	private clip	1000164960.mp4	33651822	32132479056a1a5d8ab49845b80629b495745ba34de6f3de7d8b6b35d1269b55	Zalith alone at 2.195 s. Tilted icon at 5.354 s.
+R	2027-01-02	private screenshot	Recents settings (JPEG review copy)	22068	a3d4bf5e609585469691ab329d2b8893710be61691339546fd2d2bb294b1bb49	Stack selected in the chooser. No scrolling test.
+C	2027-01-02	archived report	Xiaomi-17T-vs-14T-HyperOS4.html	231901	58b1ad20c494da4ec555474a88d107f6d260fa51f8c738b7754346d62d9f81e0	Sections 02 and 05. Stock values and bundled Stack checks, including 17T.
+A	2027-01-02	reference APK	RELEASE-8.01.03.1383-261207-12101349-R	63782756	d3237f513c8002f4d5b617ea8ba381afe2ae501aa397540132911ea06c392030	Standalone com.miui.home sample. Installed version reported, device APK not pulled.
+P	2027-01-02	reference APK	RELEASE-6.01.05.2408-07091047	28213290	5a1a7d5f022f2fada49cb2140dee9a81912b3c3ffbcf8f253ccbb85247b45f43	Earlier comparison only. No claim of an exact match to the previous device APK.

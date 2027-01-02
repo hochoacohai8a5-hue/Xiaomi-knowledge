@@ -1,0 +1,65 @@
+lib	start	caller	site	bytes_le	instruction	operands	target
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4c4	e0bfff90	adrp	x0, 0x269000	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4c8	00341991	add	x0, x0, #1613	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4cc	a1048052	mov	w1, #37	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4d0	02008012	mov	w2, #-1	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4d4	23b91194	bl	0xedb960	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4e0	09040051	sub	w9, w0, #1	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4e8	3f110071	cmp	w9, #4	-
+R	0xa6d458	device_level::v2::INSTANCE (closure)	0xa6d4ec	1b309f5a	csinv	w27, w0, wzr, lo	-
+D	0x1f5bb7c	DeviceLevelV2.initialize	0x1f5bc14	7e38ec97	bl	0x1a69e0c	deviceLevelV2Level
+D	0x1f5bb7c	DeviceLevelV2.initialize	0x1f5bc8c	203001b8	stur	w0, [x1, #19]	-
+D	0x1f5bb7c	DeviceLevelV2.initialize	0x1f5bccc	6a37ec97	bl	0x1a69a74	deviceLevelV2ComputilityLevel
+D	0x1f5bb7c	DeviceLevelV2.initialize	0x1f5bcec	61f001f8	stur	x1, [x3, #31]	-
+D	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled	0xa5b13c	013041b8	ldur	w1, [x0, #19]	-
+D	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled	0xa5b158	09000094	bl	0xa5b17c	DeviceLevelV2._check
+D	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled	0xa5b160	3f0c00f1	cmp	x1, #3	-
+D	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled	0xa5b16c	00a2919a	csel	x0, x16, x17, ge	-
+D	0xa5b0f4	LandscapeRotationUtils.sfRotationAnimationEnabled	0xa5b0fc	05000094	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0xa5b0f4	LandscapeRotationUtils.sfRotationAnimationEnabled	0xa5b100	c0c20091	add	x0, x22, #48	-
+D	0x1b98804	FolmeAnimationDriver.startPush	0x1b98b30	d51f0094	bl	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled
+D	0x1bac1c8	FolmeAnimationDriver.reversePushToPop	0x1bac3cc	aed1ff97	bl	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled
+D	0x1bad7c4	FolmeAnimationDriver.reversePopToPush	0x1bada78	03ccff97	bl	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled
+D	0x1f87bb4	FolmeAnimationDriver.startPop	0x1f880c0	7162f097	bl	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled
+D	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled	0x1ba0ac8	71010094	bl	0x1ba108c	LandscapeRotationUtils.isHeroRotationAnimationEnabled
+D	0x1ba108c	LandscapeRotationUtils.isHeroRotationAnimationEnabled	0x1ba10d0	10e8ba97	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0x1ba108c	LandscapeRotationUtils.isHeroRotationAnimationEnabled	0x1ba10d4	c0032036	tbz	w0, #4, 0x1ba114c	-
+D	0x1ba0a84	FolmeAnimationDriver._updateAnimationPropertiesRotationEnabled	0x1ba0b10	023007b8	stur	w2, [x0, #115]	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b9571c	c03047b8	ldur	w0, [x6, #115]	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b95724	60022037	tbnz	w0, #4, 0x1b95770	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b95768	8b62f797	bl	0x196e194	LandscapeRotationUtils.calculateSurfaceRotationDegree
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b95770	001c206e	eor	v0.16b, v0.16b, v0.16b	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b9577c	203006fc	stur	d0, [x1, #99]	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b9578c	813047b8	ldur	w1, [x4, #115]	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b95794	c1022037	tbnz	w1, #4, 0x1b957ec	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b957e4	b15ff797	bl	0x196d6a8	LandscapeRotationUtils.calculateIconRotationDegree
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b957ec	001c206e	eor	v0.16b, v0.16b, v0.16b	-
+D	0x1b955ac	FolmeAnimationDriver._updateAnimationProperties	0x1b957f4	20b006fc	stur	d0, [x1, #107]	-
+D	0x196d6a8	LandscapeRotationUtils.calculateIconRotationDegree	0x196d6e4	0208611e	fmul	d2, d0, d1	-
+D	0x196e194	LandscapeRotationUtils.calculateSurfaceRotationDegree	0x196e1d4	4338601e	fsub	d3, d2, d0	-
+D	0x196e194	LandscapeRotationUtils.calculateSurfaceRotationDegree	0x196e1d8	6008611e	fmul	d0, d3, d1	-
+D	0x1f9f62c	SmallWindowCropAnimation._startFollowAnim	0x1f9f6ec	6e8ef197	bl	0x1c030a4	TopWindowCropController.setTargetParams
+D	0x1f9f62c	SmallWindowCropAnimation._startFollowAnim	0x1f9fb0c	fd8cf197	bl	0x1c02f00	LandscapeRotationUtils.calculateSmallWindowRectAfterRotation
+D	0x1f9f62c	SmallWindowCropAnimation._startFollowAnim	0x1f9fbb8	e18bf197	bl	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree
+D	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree	0x1c02b58	1ff000b8	stur	wzr, [x0, #15]	-
+D	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree	0x1c02b5c	6d61b997	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree	0x1c02b60	c0132037	tbnz	w0, #4, 0x1c02dd8	-
+D	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree	0x1c02c70	500b80d2	mov	x16, #90	-
+D	0x1c02b3c	LandscapeRotationUtils.calculateSmallWindowRotationDegree	0x1c02c74	a67c109b	mul	x6, x5, x16	-
+D	0x1c02f00	LandscapeRotationUtils.calculateSmallWindowRectAfterRotation	0x1c02f58	6e60b997	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0x1c02f00	LandscapeRotationUtils.calculateSmallWindowRectAfterRotation	0x1c02f5c	a0002036	tbz	w0, #4, 0x1c02f70	-
+D	0x1c02f00	LandscapeRotationUtils.calculateSmallWindowRectAfterRotation	0x1c02f60	a0835ff8	ldur	x0, [x29, #-8]	-
+D	0x1c030a4	TopWindowCropController.setTargetParams	0x1c0315c	ed5fb997	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0x1c030a4	TopWindowCropController.setTargetParams	0x1c03308	825fb997	bl	0xa5b110	LandscapeRotationUtils.isLandscapeAppRotationEnabled
+D	0xa7d764	DeviceConfig.supportsStackStyle	0xa7d798	15000094	bl	0xa7d7ec	DeviceLevelV2.isHighOrAbove
+D	0xa7d764	DeviceConfig.supportsStackStyle	0xa7d79c	00022037	tbnz	w0, #4, 0xa7d7dc	-
+D	0xa7d764	DeviceConfig.supportsStackStyle	0xa7d7a4	89d3fe97	bl	0xa325c8	DeviceConfig.isPhone
+D	0xa7d7ec	DeviceLevelV2.isHighOrAbove	0xa7d7f8	203041b8	ldur	w0, [x1, #19]	-
+D	0xa7d7ec	DeviceLevelV2.isHighOrAbove	0xa7d814	5a76ff97	bl	0xa5b17c	DeviceLevelV2._check
+D	0xa7d7ec	DeviceLevelV2.isHighOrAbove	0xa7d81c	3f0c00f1	cmp	x1, #3	-
+D	0xa7d7ec	DeviceLevelV2.isHighOrAbove	0xa7d828	00a2919a	csel	x0, x16, x17, ge	-
+D	0x1ccb184	LauncherStateManager._normalizeTaskStackViewLayoutStyle	0x1ccb2d0	1f100071	cmp	w0, #4	-
+D	0x1ccb184	LauncherStateManager._normalizeTaskStackViewLayoutStyle	0x1ccb320	11c9b697	bl	0xa7d764	DeviceConfig.supportsStackStyle
+D	0x1ccb184	LauncherStateManager._normalizeTaskStackViewLayoutStyle	0x1ccb324	80032036	tbz	w0, #4, 0x1ccb394	-
+D	0x1ccb184	LauncherStateManager._normalizeTaskStackViewLayoutStyle	0x1ccb378	230080d2	mov	x3, #1	-
+D	0x1ccb184	LauncherStateManager._normalizeTaskStackViewLayoutStyle	0x1ccb37c	0a000094	bl	0x1ccb3a4	Settings.putInt

@@ -2,12 +2,13 @@
 
 [Project](../README.md) · [Methods](methods.md) · [Data index](../data/README.md)
 
-Review date · 31 December 2026. Links can change. The package identifiers, selected line numbers and digests in this repository describe the research snapshot.
+Initial review · 31 December 2026. Later additions carry their own review dates. Links can change. The package identifiers, selected line numbers and digests in this repository describe the research snapshot.
 
 ## Primary material
 
 | Material | Scope and use |
 | --- | --- |
+| [Xiaomi 14T on HyperOS 4](software-tier-gates/degas.md) · [Tiếng Việt](software-tier-gates/degas.vi.md) · [Evidence and sources](../data/software-tier-gates/degas/README.md) | 2 January 2027 follow-up. Public TikTok comparison, two private captures of landscape transitions, a Recents screenshot, a 14T/17T ROM comparison and APKs 1383 and 2408. |
 | [Animation Viewpoint](../data/animation-history/viewpoint/README.md) · [95 recovery OTAs](../data/animation-history/viewpoint/roms.tsv) | Four complete Global ZIPs and 91 range-read builds. The [resource matrix](../data/animation-history/viewpoint/resources.tsv) and [code locations](../data/animation-history/viewpoint/methods.tsv) distinguish XML contents from eligible app transitions. |
 | [Six APK identities](../data/launcher/builds.tsv) and [native library hashes](../data/launcher/libraries.tsv) | Input identity, manifest SDKs, versions, ABIs and certificate SHA-256. The supplied APKs determine the code findings. |
 | [Ten Xiaomi OTA URLs](../data/roms/ota.tsv) and [file manifest](../data/roms/files.tsv) | Global `degas`. See [operation records](../data/roms/payload-ops.tsv) for the exact verified payload ranges. |

@@ -13,6 +13,7 @@ Start by identifying what went missing. A tap can be discarded before a transiti
 | A quick second Home or Recents action does nothing | Event ID, elapsed time and Launcher build | [G106](../launcher/catalog.md#g106) and [G107](../launcher/catalog.md#g107) |
 | Opening an app changes the source tag or spring behavior | Dart open/close branch and its startup checks | [G016](../launcher/catalog.md#g016) and [G021](../launcher/catalog.md#g021) |
 | Fast launch is unavailable | Internal Rust open/close result, window context and shortcut type | [G017](../launcher/catalog.md#g017) and [G022](../launcher/catalog.md#g022) |
+| A landscape app opens without rotating from its icon | V2 device level, task and Home orientation, transitions during gesture reversal | [G041](../launcher/catalog.md#g041) · [14T recordings and 1383 code](degas.md) · [Tiếng Việt](degas.vi.md) |
 | A phone loses stacked Recents | V2 device level, form factor, Lite rules and the stored selection | [G028](../launcher/catalog.md#g028) and [G029](../launcher/catalog.md#g029) |
 | Only download progress on an icon is missing | MAML progress checks, platform and build | [G055](../launcher/catalog.md#g055) and [G136](../launcher/catalog.md#g136) |
 

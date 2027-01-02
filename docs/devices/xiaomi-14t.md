@@ -69,6 +69,10 @@ This shipped APK has a different hash from 1383. In its `libapp.so`, `_deviceLev
 
 The standalone APKs show additional `degas` treatment. Build 8367 recognizes its digest for gesture hit areas, 2408/2372 for the MediaTek download-icon filter, and 1383 contains the name in region lists. None supplies the missing framework resource entry. See [G135–G136](../launcher/catalog.md#g135) and [G064](../launcher/catalog.md#g064).
 
+### HyperOS 4 with the 1383 update
+
+The [14T recording study](../software-tier-gates/degas.md) · [Tiếng Việt](../software-tier-gates/degas.vi.md) separates a two-phone blur comparison from landscape launches and a selected Stack layout after a reported V2 change to 4/4/4. The two rating checks in standalone 1383 already pass at device level 3. A saved Stack preference can be rewritten when eligibility is lost. The earlier legacy CPU/GPU experiment on this page does not test these decisions.
+
 ## Field reports and unresolved causes
 
 Reports describe a loss of 3/3 after resets, differences across batches and an alleged second provisioning of 3/3 using an internal tool. Those reports motivate the comparison. The OTA contents cannot identify a factory process, establish a second write or prove a company-wide minimum animation rule for the Xiaomi series. The change in pair 21 also leaves the reason for the edit unresolved.
